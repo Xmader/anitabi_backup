@@ -6,6 +6,186 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.712926,
+          36.344536
+        ]
+      },
+      "properties": {
+        "point_id": "mgdoz8p",
+        "point_name": "大平町立図書館",
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "location": "大平町",
+        "ep_cut": 11,
+        "remark": "漫画中名为「神峯町立図書館」。大平町在漫画完结后的2010年合并至栃木市，图书馆也已改名为「栃木市大平図書館」。",
+        "image_url": "https://w.junreimap.com/images/points/22757/mgdoz8p_1795890029619.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.712647,
+          36.344538
+        ]
+      },
+      "properties": {
+        "point_id": "mgdmkvf",
+        "point_name": "大平町立図書館",
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "location": "大平町",
+        "ep_cut": 11,
+        "remark": "漫画中名为「神峯町立図書館」。大平町在漫画完结后的2010年合并至栃木市，图书馆也已改名为「栃木市大平図書館」。",
+        "image_url": "https://w.junreimap.com/images/points/22757/mgdmkvf_1795890008245.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.712911,
+          36.344482
+        ]
+      },
+      "properties": {
+        "point_id": "mgdsgt2",
+        "point_name": "大平町立図書館",
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "location": "大平町",
+        "ep_cut": 15,
+        "remark": "漫画中名为「神峯町立図書館」。大平町在漫画完结后的2010年合并至栃木市，图书馆也已改名为「栃木市大平図書館」。",
+        "image_url": "https://w.junreimap.com/images/points/22757/mgdsgt2_1795890197098.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.712928,
+          36.344506
+        ]
+      },
+      "properties": {
+        "point_id": "mgdssqt",
+        "point_name": "大平町立図書館",
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "location": "大平町",
+        "ep_cut": 15,
+        "remark": "漫画中名为「神峯町立図書館」。大平町在漫画完结后的2010年合并至栃木市，图书馆也已改名为「栃木市大平図書館」。",
+        "image_url": "https://w.junreimap.com/images/points/22757/mgdssqt_1795890210411.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.702263,
+          36.338382
+        ]
+      },
+      "properties": {
+        "point_id": "mgevy7z",
+        "point_name": "新大平下駅 東口",
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "location": "太平町",
+        "ep_cut": 27,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/22757/mgevy7z_1795892068213.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.702016,
+          36.338342
+        ]
+      },
+      "properties": {
+        "point_id": "mgey0hc",
+        "point_name": "新大平下駅 東口",
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "location": "太平町",
+        "ep_cut": 27,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/22757/mgey0hc_1795892129903.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.730718,
+          36.382981
+        ]
+      },
+      "properties": {
+        "point_id": "mgemgqc",
+        "point_name": "栃木県立栃木高等学校",
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "location": "栃木县立栃木高",
+        "ep_cut": 27,
+        "remark": "漫画中提及的一高的原型，也是作者熊仓隆敏的母校。静流曾拜访过在此就读的学姐，不过她最终并未入学一高。",
+        "image_url": "https://w.junreimap.com/images/points/22757/mgemgqc_1795891619488.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.703898,
+          36.364463
+        ]
+      },
+      "properties": {
+        "point_id": "mgec3ei",
+        "point_name": "國學院大學栃木中学校・高等学校",
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "location": "国学院大学栃木学院",
+        "ep_cut": 35,
+        "remark": "静流入学的宣心女高的原型。",
+        "image_url": "https://w.junreimap.com/images/points/22757/mgec3ei_1795891159804.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.711316,
+          36.382076
+        ]
+      },
+      "properties": {
+        "point_id": "mgfngwr",
+        "point_name": "栃木市市民プール",
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "location": "栃木市市民泳池",
+        "ep_cut": 40,
+        "remark": "1971年开业的市营室外游泳池，在21世纪初停业拆除，已无任何痕迹留存。作者本人推特曾发布过相关照片：https://x.com/kmakra/status/1431880509303390210",
+        "image_url": "https://w.junreimap.com/images/points/22757/mgfngwr_1795893422196.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.671171,
           35.643516
         ]
@@ -15,10 +195,10 @@
         "point_name": "三軒茶屋駅",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "三軒茶屋",
         "ep_cut": "",
         "remark": "注意是東急田園都市線，而不是東急世田谷線",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/kqig88e03-1749478473052.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/kqig88e03_1795838047923.webp"
       }
     },
     {
@@ -26,8 +206,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.669366,
-          35.642732
+          139.669279,
+          35.642563
+        ]
+      },
+      "properties": {
+        "point_id": "mfixn62",
+        "point_name": "RAIN ON THE ROOF",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "三軒茶屋",
+        "ep_cut": "",
+        "remark": "卢布朗的实际原型（建筑/阁楼灵感来源）。入口不明显，咖喱和咖啡据说都很好吃",
+        "image_url": "https://w.junreimap.com/images/points/278949/mfixn62_1795838558695.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.669385,
+          35.642747
         ]
       },
       "properties": {
@@ -35,10 +235,90 @@
         "point_name": "スナック　ニューマリーナ",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "三軒茶屋",
         "ep_cut": "",
-        "remark": "卢布朗咖啡店原型。\n预约制酒吧，详见店内公告/谷歌地图评论区，禁止仅拍照不消费（巡礼的人太多了）。台位费4400日元/人次，饮品600日元/杯起。\n一般晚7点后营业，具体日期见店铺ins。店员们只会日语，不建议使用翻译器。可能会偶遇常客ATLUS社员工？\n如果只是想吃午餐的话可以去隔壁たこはる吃咖喱（不过那边就没有P5元素了）",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/k212285yy-1717425192785.jpg"
+        "remark": "卢布朗位置原型左侧。\n预约制酒吧，详见店内公告/谷歌地图评论区，禁止仅拍照不消费（巡礼的人太多了）。会员费4400日元/人。一般晚7点后营业，详见店铺ins。店员们只会日语，不建议使用翻译器。想吃午餐的话可以去隔壁たこはる吃咖喱（不过那边没有P5元素）",
+        "image_url": "https://w.junreimap.com/images/points/278949/k212285yy_1795837974078.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.669395,
+          35.642772
+        ]
+      },
+      "properties": {
+        "point_id": "mfibvg4",
+        "point_name": "たこはる",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "三軒茶屋",
+        "ep_cut": "",
+        "remark": "卢布朗位置原型。游戏里使用了这家的位置，并且合并了它和New Marina的空间",
+        "image_url": "https://w.junreimap.com/images/points/278949/mfibvg4_1795837814115.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.669491,
+          35.64295
+        ]
+      },
+      "properties": {
+        "point_id": "mfjmlp6",
+        "point_name": "三軒茶屋串揚げ流",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "三軒茶屋",
+        "ep_cut": "",
+        "remark": "游戏里卢布朗附近的小空地",
+        "image_url": "https://w.junreimap.com/images/points/278949/mfjmlp6_1795839540948.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.669419,
+          35.642861
+        ]
+      },
+      "properties": {
+        "point_id": "mfjlny0",
+        "point_name": "タイ食市場 サイアム・タラート",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "三軒茶屋",
+        "ep_cut": "",
+        "remark": "游戏内“外国特色餐厅”",
+        "image_url": "https://w.junreimap.com/images/points/278949/mfjlny0_1795839514999.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.669409,
+          35.642795
+        ]
+      },
+      "properties": {
+        "point_id": "mfjisws",
+        "point_name": "虎龍 仁左ヱ門",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "三軒茶屋",
+        "ep_cut": "",
+        "remark": "游戏内卢布朗旁的餐厅酒吧",
+        "image_url": "https://w.junreimap.com/images/points/278949/mfjisws_1795839440742.webp"
       }
     },
     {
@@ -55,10 +335,10 @@
         "point_name": "千代の汤",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "三軒茶屋",
         "ep_cut": "",
         "remark": "已于2021年9月停业，据说是老板干不动了",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/l0hrxpewa-1717425392288.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/l0hrxpewa_1795838005550.webp"
       }
     },
     {
@@ -75,10 +355,10 @@
         "point_name": "変電設備",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "三軒茶屋",
         "ep_cut": "",
-        "remark": "游戏内为超市旁边破旧的公寓。\n原型为公寓，于2016年前后改造为变电站+自行车停车场",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14tswjo-1749479163291.jpg"
+        "remark": "游戏内为超市旁边破旧的公寓。原型为公寓，于2016年前后改造为变电站+自行车停车场",
+        "image_url": "https://w.junreimap.com/images/points/278949/14tswjo_1795839033000.webp"
       }
     },
     {
@@ -95,10 +375,10 @@
         "point_name": "KYO",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "三軒茶屋",
         "ep_cut": "",
         "remark": "游戏内武见诊所旁",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14tx63y-1749479261627.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/14tx63y_1795838066029.webp"
       }
     },
     {
@@ -115,10 +395,30 @@
         "point_name": "肉のハナマサ",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "三軒茶屋",
         "ep_cut": "",
-        "remark": "游戏内四轩茶屋的超市。楼上有击球场，但是开不开诸说不一",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14tybp0-1749479325388.jpg"
+        "remark": "游戏内四轩茶屋的超市。",
+        "image_url": "https://w.junreimap.com/images/points/278949/14tybp0_1795838081516.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.669036,
+          35.64296
+        ]
+      },
+      "properties": {
+        "point_id": "mfjaskp",
+        "point_name": "三軒茶屋バッティングセンター",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "三軒茶屋",
+        "ep_cut": "",
+        "remark": "已停业",
+        "image_url": "https://w.junreimap.com/images/points/278949/mfjaskp_1795839061586.webp"
       }
     },
     {
@@ -135,10 +435,10 @@
         "point_name": "ぷくいち",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "三軒茶屋",
         "ep_cut": "",
         "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4fgdaqq-1756652083031.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/4fgdaqq_1795838100257.webp"
       }
     },
     {
@@ -155,10 +455,10 @@
         "point_name": "カラオケ ベスト１０",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "三軒茶屋",
         "ep_cut": "",
         "remark": "原三轩茶屋电影院，于2013年前后改造为卡拉OK店",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14whcji-1749483633666.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/14whcji_1795838109895.webp"
       }
     },
     {
@@ -175,10 +475,10 @@
         "point_name": "ファッション​ビル​第2",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "三軒茶屋",
         "ep_cut": "",
         "remark": "武见诊所原型",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14tz0ze-1749479372939.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/14tz0ze_1795838119870.webp"
       }
     },
     {
@@ -195,7 +495,7 @@
         "point_name": "三軒​茶​屋​お​の​整骨院​はり灸​マッサージ​院",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "三軒茶屋",
         "ep_cut": "",
         "remark": "",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14u4oe7-1749479611675.jpg"
@@ -215,7 +515,7 @@
         "point_name": "銀座線 青山一丁目",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "青山一丁目",
         "ep_cut": "",
         "remark": "",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qvpjdq-1757342889830.jpg"
@@ -235,7 +535,7 @@
         "point_name": "赤坂消防署発祥之地碑",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "青山一丁目",
         "ep_cut": "",
         "remark": "Joker背后的大圆球。实际位于大厦南侧的绿地，是一个“又方又圆”的小型雕塑",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qvg117-1757342547475.jpg"
@@ -255,50 +555,10 @@
         "point_name": "港区立青葉公園",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "青山一丁目",
         "ep_cut": "",
         "remark": "通过对比周边环境可知，游戏中的秀尽学园在现实中位于青叶公园的位置。也是剧情里出现的学校附近的小公园。附近为普通民宅，请不要造成困扰",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/mxjmquz3u-1722836480903.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.700923,
-          35.658995
-        ]
-      },
-      "properties": {
-        "point_id": "4qw2bxm",
-        "point_name": "渋谷駅A8口",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "涩谷站站房大范围拆除改造，图上景色已消失，工地被围挡。目前仅保留地下出口和八公像一小片广场地区",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qw2bxm-1757343459550.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.700728,
-          35.659061
-        ]
-      },
-      "properties": {
-        "point_id": "4qvrvk2",
-        "point_name": "青ガエル",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "2020年该电车被移动到秋田县大管市的“秋田犬の里”。涩谷地下步行街处有一角专门介绍涩谷站的历史，可以看到绿色电车的照片",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qvrvk2-1757343005957.jpg"
       }
     },
     {
@@ -315,30 +575,10 @@
         "point_name": "東京メトロ銀座線",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
         "remark": "（2025.9）因涩谷站改造工程，导致此处广场被围挡无法进入。青汁小店也一并撤除。位置大概是A7出口附近",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/njf2dtftb-1724550757564.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.700176,
-          35.659448
-        ]
-      },
-      "properties": {
-        "point_id": "4qy3a12",
-        "point_name": "しぶちか",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "与游戏内装修有大量差异，但是街道布局整体没动。花店和游戏内位置一致。",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qy3a12-1757346914026.jpg"
       }
     },
     {
@@ -355,7 +595,7 @@
         "point_name": "銀座線と井の頭線連絡通路",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
         "remark": "原地点位于旧东急百货楼内，已于2020年拆除，银座线站房也一并搬迁。\n涩谷站内「明日の神話」壁画附近可以拍出类似原作的效果",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14w1rpf-1749482909207.jpg"
@@ -375,10 +615,90 @@
         "point_name": "涩谷秘密基地",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
         "remark": "位于京王井之头线2楼连接通道，搜索“岡本太郎「明日の神話」”也可到达，在这幅画正对面，面向涩谷十字路口即游戏中的秘密基地。2026.1.20此地在装修改造变数较多。",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/a7j1y7n-1769233501507.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700923,
+          35.658995
+        ]
+      },
+      "properties": {
+        "point_id": "4qw2bxm",
+        "point_name": "渋谷駅A8口",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "渋谷",
+        "ep_cut": "",
+        "remark": "涩谷站站房大范围拆除改造，图上景色已消失，工地被围挡。目前仅保留地下出口和八公像一小片广场地区",
+        "image_url": "https://w.junreimap.com/images/points/278949/4qw2bxm_1795839859729.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700921,
+          35.658754
+        ]
+      },
+      "properties": {
+        "point_id": "4qyiksf",
+        "point_name": "東急百貨店東横店（閉店）",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "渋谷",
+        "ep_cut": "",
+        "remark": "解包发现位于帝急百货（现实中的东急百货）楼内。目前该楼已拆除，功能性移给了渋谷ヒカリエ",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qyiksf-1757347606977.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700728,
+          35.659061
+        ]
+      },
+      "properties": {
+        "point_id": "4qvrvk2",
+        "point_name": "青ガエル",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "渋谷",
+        "ep_cut": "",
+        "remark": "2020年该电车被移动到秋田县大管市的“秋田犬の里”。涩谷地下步行街处有一角专门介绍涩谷站的历史，可以看到绿色电车的照片",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qvrvk2-1757343005957.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700176,
+          35.659448
+        ]
+      },
+      "properties": {
+        "point_id": "4qy3a12",
+        "point_name": "しぶちか",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "渋谷",
+        "ep_cut": "",
+        "remark": "与游戏内装修有大量差异，但是街道布局整体没动。花店和游戏内位置一致。",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qy3a12-1757346914026.jpg"
       }
     },
     {
@@ -395,10 +715,10 @@
         "point_name": "忠犬ハチ公",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
         "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/kqiynmhfw-1716644200196.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/kqiynmhfw_1795839877410.webp"
       }
     },
     {
@@ -415,10 +735,10 @@
         "point_name": "太盛堂书店",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
         "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/k214qkh03-1716644160667.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/k214qkh03_1795839883404.webp"
       }
     },
     {
@@ -435,7 +755,7 @@
         "point_name": "iPhone​修理​救急​便",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
         "remark": "涩谷天鹅绒房间/生存游戏专卖店小街入口。现实为各个商铺后门与仓库；街口有显著的“此处仅通过用”告示牌。不建议进入小街巡礼，可能会引起困扰。",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14wokd4-1749483895261.jpg"
@@ -455,10 +775,10 @@
         "point_name": "ファミリー​マート\nスバル​渋谷​センター​街​店",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
         "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14wq1lg-1749483975879.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/14wq1lg_1795839895509.webp"
       }
     },
     {
@@ -475,10 +795,10 @@
         "point_name": "松屋\n渋谷​センター​街​店",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
         "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14wqnmu-1749484000071.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/14wqnmu_1795840600533.webp"
       }
     },
     {
@@ -495,70 +815,10 @@
         "point_name": "バーガーキング 渋谷センター街店",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
         "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14wrh17-1749484046491.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.701036,
-          35.661275
-        ]
-      },
-      "properties": {
-        "point_id": "14wtt42",
-        "point_name": "パセラ渋谷店",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14wtt42-1749484185733.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.703534,
-          35.65897
-        ]
-      },
-      "properties": {
-        "point_id": "4qyiksf",
-        "point_name": "渋谷ヒカリエ",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "游戏中仅说明“班目的个人展览在车站前的商场”。可能是该点的涩谷HIKARIE，也可能是已经被拆除的旧东急百货楼内。",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qyiksf-1757347606977.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.697106,
-          35.659937
-        ]
-      },
-      "properties": {
-        "point_id": "4qxetz0",
-        "point_name": "ホテルインディゴ 東京渋谷",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "无印版最终战的场地附近（空中）",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qxetz0-1757345730525.jpg"
+        "image_url": "https://w.junreimap.com/images/points/278949/14wrh17_1795839913594.webp"
       }
     },
     {
@@ -575,7 +835,7 @@
         "point_name": "ドン・キホーテ 渋谷店（旧址）",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
         "remark": "游戏无印版制作时的位置。已搬迁到马路斜对面",
         "image_url": "https://w.junreimap.com/images/points/278949/mepw9va_1795789683080.webp"
@@ -595,10 +855,290 @@
         "point_name": "MEGAドン・キホーテ 渋谷本店",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
+        "location": "渋谷",
         "ep_cut": "",
-        "remark": "donki现址，更是游戏中取景的样子",
+        "remark": "donki现址，更像游戏中取景的样子",
         "image_url": "https://w.junreimap.com/images/points/278949/mepyyjb_1795789716558.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.701036,
+          35.661275
+        ]
+      },
+      "properties": {
+        "point_id": "14wtt42",
+        "point_name": "パセラ渋谷店",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "渋谷",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/14wtt42-1749484185733.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.698859,
+          35.659183
+        ]
+      },
+      "properties": {
+        "point_id": "mfhqhxp",
+        "point_name": "TOHOシネマズ 渋谷",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "渋谷",
+        "ep_cut": "",
+        "remark": "游戏里被挪到了中央街一带",
+        "image_url": "https://w.junreimap.com/images/points/278949/mfhqhxp_1795837308973.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.697106,
+          35.659937
+        ]
+      },
+      "properties": {
+        "point_id": "4qxetz0",
+        "point_name": "ホテルインディゴ 東京渋谷",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "渋谷",
+        "ep_cut": "",
+        "remark": "无印版最终战的场地附近（空中）",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/4qxetz0-1757345730525.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.701461,
+          35.694966
+        ]
+      },
+      "properties": {
+        "point_id": "qdgcnupay",
+        "point_name": "新宿東宝ビル",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "新宿",
+        "ep_cut": "",
+        "remark": "需参考2009年谷歌地图街景，这一侧为电影院正门。2024年后商场外侧装修，可以绕一圈找比较还原的机位",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/qdgcnupay-1732546482640.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70256,
+          35.694634
+        ]
+      },
+      "properties": {
+        "point_id": "qdgivxepq",
+        "point_name": "新宿歌舞伎町",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "新宿",
+        "ep_cut": "",
+        "remark": "恶魔COOP酒吧附近（推测）。歌舞伎街比较乱，注意保管好人身财物安全",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/qdgivxepq-1732546887353.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.579925,
+          35.703925
+        ]
+      },
+      "properties": {
+        "point_id": "k2awi8kln",
+        "point_name": "吉祥寺町服务站",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "吉祥寺",
+        "ep_cut": "",
+        "remark": "知识+1",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/k2awi8kln-1734240789489.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.579022,
+          35.704029
+        ]
+      },
+      "properties": {
+        "point_id": "71kwnxg",
+        "point_name": "吉祥寺さとう",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "吉祥寺",
+        "ep_cut": "",
+        "remark": "炸牛肉饼真的会排队",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/71kwnxg-1787116501977.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.58043,
+          35.706067
+        ]
+      },
+      "properties": {
+        "point_id": "k2anxv9yy",
+        "point_name": "月窓寺",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "吉祥寺",
+        "ep_cut": "",
+        "remark": "吉祥寺寺庙",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/k2anxv9yy-1734240754721.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.57903,
+          35.703671
+        ]
+      },
+      "properties": {
+        "point_id": "71l8ljp",
+        "point_name": "ハモニカ横丁",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "吉祥寺",
+        "ep_cut": "",
+        "remark": "以物换物&卖香的小街",
+        "image_url": "https://w.junreimap.com/images/points/278949/71l8ljp_1795851918804.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.578656,
+          35.704641
+        ]
+      },
+      "properties": {
+        "point_id": "71lcox0",
+        "point_name": "ダーツカフェデルタ 吉祥寺店",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "吉祥寺",
+        "ep_cut": "",
+        "remark": "台球&飞镖馆",
+        "image_url": "https://w.junreimap.com/images/points/278949/71lcox0_1795851997370.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.580148,
+          35.704742
+        ]
+      },
+      "properties": {
+        "point_id": "71ldzz9",
+        "point_name": "サムタイム",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "吉祥寺",
+        "ep_cut": "",
+        "remark": "爵士酒吧，台位费约2500日元/人（不含餐点饮料）",
+        "image_url": "https://w.junreimap.com/images/points/278949/71ldzz9_1795852001566.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.771046,
+          35.633091
+        ]
+      },
+      "properties": {
+        "point_id": "qz4e7qzvp",
+        "point_name": "台場公園",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "台場",
+        "ep_cut": "",
+        "remark": "桥下没有对应的机位和临海步道，最近的点就是这里。几个大台场只有土路，推荐穿运动鞋前往",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/qz4e7qzvp-1734244422766.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.784493,
+          35.630703
+        ]
+      },
+      "properties": {
+        "point_id": "qz3rj35l8",
+        "point_name": "水の広場公園",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "台場",
+        "ep_cut": "",
+        "remark": "第三学期殿堂位置，实际为高架桥下荒地。",
+        "image_url": "https://w.junreimap.com/images/points/278949/qz3rj35l8_1795853438289.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.791209,
+          35.641877
+        ]
+      },
+      "properties": {
+        "point_id": "mfryoct",
+        "point_name": "有明GYM-EX",
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "location": "台場",
+        "ep_cut": "",
+        "remark": "第三学期殿堂的原型。2019年落成，用于东京2020奥运会。赛后作为展示场地，每年会举办世界格斗游戏赛事EVO。解包发现游戏中的工地门口面向河边。",
+        "image_url": "https://w.junreimap.com/images/points/278949/mfryoct_1795853702616.webp"
       }
     },
     {
@@ -639,46 +1179,6 @@
         "ep_cut": "",
         "remark": "",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/qdfv1yznf-1732545377214.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.701461,
-          35.694966
-        ]
-      },
-      "properties": {
-        "point_id": "qdgcnupay",
-        "point_name": "新宿東宝ビル",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "需参考2009年谷歌地图街景，这一侧为电影院正门。2024年后商场外侧装修，可以绕一圈找比较还原的机位",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/qdgcnupay-1732546482640.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.70256,
-          35.694634
-        ]
-      },
-      "properties": {
-        "point_id": "qdgivxepq",
-        "point_name": "新宿歌舞伎町",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "恶魔COOP酒吧附近（推测）。歌舞伎街比较乱，注意保管好人身财物安全",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/qdgivxepq-1732546887353.jpg"
       }
     },
     {
@@ -777,8 +1277,8 @@
         "bangumi_title": "女神异闻录5 皇家版",
         "location": "",
         "ep_cut": "",
-        "remark": "游戏内最后一天见穷哥们的地方",
-        "image_url": ""
+        "remark": "游戏内第三学期开头剧情见穷哥们的地方",
+        "image_url": "https://w.junreimap.com/images/points/278949/71kl7jk_1795851797361.webp"
       }
     },
     {
@@ -866,119 +1366,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.579925,
-          35.703925
+          139.645703,
+          35.443072
         ]
       },
       "properties": {
-        "point_id": "k2awi8kln",
-        "point_name": "吉祥寺町服务站",
+        "point_id": "mfq65x4",
+        "point_name": "横浜中華街 白鳳",
         "bangumi_id": 278949,
         "bangumi_title": "女神异闻录5 皇家版",
         "location": "",
         "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/k2awi8kln-1734240789489.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.58043,
-          35.706067
-        ]
-      },
-      "properties": {
-        "point_id": "k2anxv9yy",
-        "point_name": "月窓寺",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "吉祥寺寺庙",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/k2anxv9yy-1734240754721.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.579022,
-          35.704029
-        ]
-      },
-      "properties": {
-        "point_id": "71kwnxg",
-        "point_name": "吉祥寺さとう",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "炸牛肉饼真的会排队",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/71kwnxg-1787116501977.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.57903,
-          35.703671
-        ]
-      },
-      "properties": {
-        "point_id": "71l8ljp",
-        "point_name": "ハモニカ横丁",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "以物换物&卖香的小街",
-        "image_url": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.578656,
-          35.704641
-        ]
-      },
-      "properties": {
-        "point_id": "71lcox0",
-        "point_name": "ダーツカフェデルタ 吉祥寺店",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "台球&飞镖馆",
-        "image_url": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.580148,
-          35.704742
-        ]
-      },
-      "properties": {
-        "point_id": "71ldzz9",
-        "point_name": "サムタイム",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "爵士酒吧，台位费约2500日元/人（不含餐点饮料）",
-        "image_url": ""
+        "remark": "游戏内元町中华街",
+        "image_url": "https://w.junreimap.com/images/points/278949/mfq65x4_1795850558334.webp"
       }
     },
     {
@@ -999,46 +1399,6 @@
         "ep_cut": "",
         "remark": "",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/2q18mxh-1752938275964.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.771046,
-          35.633091
-        ]
-      },
-      "properties": {
-        "point_id": "qz4e7qzvp",
-        "point_name": "台場公園",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "桥下没有对应的机位和临海步道，最近的点就是这里。几个大台场只有土路，推荐穿运动鞋前往",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/qz4e7qzvp-1734244422766.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.784493,
-          35.630703
-        ]
-      },
-      "properties": {
-        "point_id": "qz3rj35l8",
-        "point_name": "水の広場公園",
-        "bangumi_id": 278949,
-        "bangumi_title": "女神异闻录5 皇家版",
-        "location": "",
-        "ep_cut": "",
-        "remark": "第三学期殿堂位置，实际为高架桥下荒地",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/278949/points/qz3rj35l8-1734243241687.jpg"
       }
     },
     {
@@ -1079,6 +1439,326 @@
         "ep_cut": "",
         "remark": "东急5000系电车，俗称“绿青蛙”。退役后其中1辆于2006年于涩谷站的八公广场展出。2020年因涩谷站重新规划，迁到了忠犬八公的家乡秋田。",
         "image_url": "https://w.junreimap.com/images/user/2195/bangumi/278949/points/f3bsd1b-1779863357164.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.480506,
+          35.300342
+        ]
+      },
+      "properties": {
+        "point_id": "g6hjsjx",
+        "point_name": "台阶（1区电梯后）",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6hjsjx_1795823762708.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.480761,
+          35.299521
+        ]
+      },
+      "properties": {
+        "point_id": "g6i7mga",
+        "point_name": "展望台広場ウッドデッキ",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "此视角也可以到展望灯台江の島シーキャンドル上拍摄，但是在展望台广场拍不用付钱。",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6i7mga_1795823501751.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.478447,
+          35.299744
+        ]
+      },
+      "properties": {
+        "point_id": "g6japzg",
+        "point_name": "江の島​シーキャンドル",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6japzg_1795823854210.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.480006,
+          35.299175
+        ]
+      },
+      "properties": {
+        "point_id": "mf9buh2",
+        "point_name": "江の島​シーキャンドル チケット販売所",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/mf9buh2_1795822231267.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.482334,
+          35.304509
+        ]
+      },
+      "properties": {
+        "point_id": "mf9u7dp",
+        "point_name": "江の島大橋",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/mf9u7dp_1795823106468.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.516498,
+          35.304085
+        ]
+      },
+      "properties": {
+        "point_id": "g6j99d6",
+        "point_name": "サンメゾンイナムラ",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6j99d6_1795823904753.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.516503,
+          35.304196
+        ]
+      },
+      "properties": {
+        "point_id": "g6itayk",
+        "point_name": "サンメゾンイナムラ",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "也有可能是相邻的踏切的楼梯。",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6itayk_1795823341122.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.516502,
+          35.304196
+        ]
+      },
+      "properties": {
+        "point_id": "mfa2dit",
+        "point_name": "サンメゾンイナムラ",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "也有可能是相邻的踏切的楼梯。",
+        "image_url": "https://w.junreimap.com/images/points/624186/mfa2dit_1795823467242.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.515511,
+          35.304073
+        ]
+      },
+      "properties": {
+        "point_id": "g6jjkie",
+        "point_name": "サンメゾンイナムラ",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "与实地差距比较大，是半虚构的，现实不存在这个踏切，左边远景的Pacific DRIVE-IN和富士山在这个点可被还原。",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6jjkie_1795823683544.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.513191,
+          35.304833
+        ]
+      },
+      "properties": {
+        "point_id": "g6jqhao",
+        "point_name": "江ノ電 300形",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "如果想拍摄另一侧全海景只有稲村ヶ崎駅到腰越駅之间可以实现，建议赶首班车，否则人非常多。",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6jqhao_1795823416294.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.522126,
+          35.304346
+        ]
+      },
+      "properties": {
+        "point_id": "g6ioq8h",
+        "point_name": "稲村ヶ崎駅",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "有展板展出，目前没说截止时间。",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6ioq8h_1782233062688.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.525,
+          35.302578
+        ]
+      },
+      "properties": {
+        "point_id": "g6irmac",
+        "point_name": "鎌倉海浜公園 稲村ヶ崎地区",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6irmac_1795823328317.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.52499,
+          35.302564
+        ]
+      },
+      "properties": {
+        "point_id": "g6irr2o",
+        "point_name": "鎌倉海浜公園 稲村ヶ崎地区",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6irr2o_1795823579790.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.551473,
+          35.320127
+        ]
+      },
+      "properties": {
+        "point_id": "g6iwvpb",
+        "point_name": "富士洋傘 小町店",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6iwvpb_1795823488703.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.551464,
+          35.320141
+        ]
+      },
+      "properties": {
+        "point_id": "g6j6q9f",
+        "point_name": "富士洋傘 小町店",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6j6q9f_1795823546448.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.55146,
+          35.320143
+        ]
+      },
+      "properties": {
+        "point_id": "g6j8by6",
+        "point_name": "富士洋傘 小町店",
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/g6j8by6_1795823555773.webp"
       }
     },
     {
@@ -539619,306 +540299,6 @@
         "ep_cut": "ep9",
         "remark": "",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/326895/points/dws1yql-1777290599997.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.480506,
-          35.300342
-        ]
-      },
-      "properties": {
-        "point_id": "g6hjsjx",
-        "point_name": "台阶（1区电梯后）",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6hjsjx_1782231311263.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.480761,
-          35.299521
-        ]
-      },
-      "properties": {
-        "point_id": "g6i7mga",
-        "point_name": "展望台広場ウッドデッキ",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "此视角也可以到展望灯台江の島シーキャンドル上拍摄，但是在展望台广场拍不用付钱。",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6i7mga_1782232277289.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.478447,
-          35.299744
-        ]
-      },
-      "properties": {
-        "point_id": "g6japzg",
-        "point_name": "江の島​シーキャンドル",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6japzg_1782234089747.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.516497,
-          35.304083
-        ]
-      },
-      "properties": {
-        "point_id": "g6im9xl",
-        "point_name": "サンメゾンイナムラ",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6im9xl_1782232965473.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.516498,
-          35.304085
-        ]
-      },
-      "properties": {
-        "point_id": "g6j99d6",
-        "point_name": "サンメゾンイナムラ",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6j99d6_1782234026453.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.516503,
-          35.304196
-        ]
-      },
-      "properties": {
-        "point_id": "g6itayk",
-        "point_name": "サンメゾンイナムラ",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "也有可能是相邻的踏切的楼梯。",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6itayk_1782233287178.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.516502,
-          35.30418
-        ]
-      },
-      "properties": {
-        "point_id": "g6ithcr",
-        "point_name": "サンメゾンイナムラ",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "也有可能是相邻的踏切的楼梯。",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6ithcr_1782233293847.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.515511,
-          35.304073
-        ]
-      },
-      "properties": {
-        "point_id": "g6jjkie",
-        "point_name": "サンメゾンイナムラ",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "与实地差距比较大，是半虚构的，现实不存在这个踏切，左边远景的Pacific DRIVE-IN和富士山在这个点可被还原。",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6jjkie_1782234495040.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.513191,
-          35.304833
-        ]
-      },
-      "properties": {
-        "point_id": "g6jqhao",
-        "point_name": "江ノ電 300形",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "如果想拍摄另一侧全海景只有稲村ヶ崎駅到腰越駅之间可以实现，建议赶首班车，否则人非常多。",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6jqhao_1782234836676.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.522126,
-          35.304346
-        ]
-      },
-      "properties": {
-        "point_id": "g6ioq8h",
-        "point_name": "稲村ヶ崎駅",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "有展板展出，目前没说截止时间。",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6ioq8h_1782233062688.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.525,
-          35.302578
-        ]
-      },
-      "properties": {
-        "point_id": "g6irmac",
-        "point_name": "鎌倉海浜公園 稲村ヶ崎地区",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6irmac_1782233251673.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.52499,
-          35.302564
-        ]
-      },
-      "properties": {
-        "point_id": "g6irr2o",
-        "point_name": "鎌倉海浜公園 稲村ヶ崎地区",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6irr2o_1782233257450.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.551473,
-          35.320127
-        ]
-      },
-      "properties": {
-        "point_id": "g6iwvpb",
-        "point_name": "富士洋傘 小町店",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6iwvpb_1782233449603.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.551464,
-          35.320141
-        ]
-      },
-      "properties": {
-        "point_id": "g6j6q9f",
-        "point_name": "富士洋傘 小町店",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6j6q9f_1782233900240.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.55146,
-          35.320143
-        ]
-      },
-      "properties": {
-        "point_id": "g6j8by6",
-        "point_name": "富士洋傘 小町店",
-        "bangumi_id": 624186,
-        "bangumi_title": "小金井庄与金色的扬羽蝶",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/624186/g6j8by6_1782233968802.webp"
       }
     },
     {
