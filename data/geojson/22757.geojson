@@ -83,6 +83,226 @@
     {
       "geometry": {
         "coordinates": [
+          136.550736,
+          35.282117
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 15,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgwq313_1795921998276.webp",
+        "location": "养老町",
+        "point_id": "mgwq313",
+        "point_name": "養老天命反転地 楕円形のフィールド",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.550433,
+          35.282004
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 15,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgwr8oa_1795922058336.webp",
+        "location": "养老町",
+        "point_id": "mgwr8oa",
+        "point_name": "養老天命反転地 もののあわれ変容器",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.551818,
+          35.282669
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 15,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgwx62q_1795922446546.webp",
+        "location": "养老町",
+        "point_id": "mgwx62q",
+        "point_name": "養老天命反転地 極限で似るものの家",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.552012,
+          35.282964
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 15,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgww22o_1795922286883.webp",
+        "location": "养老町",
+        "point_id": "mgww22o",
+        "point_name": "養老天命反転地 昆虫山脈",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.551959,
+          35.283014
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 15,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgwyfeg_1795922377672.webp",
+        "location": "养老町",
+        "point_id": "mgwyfeg",
+        "point_name": "養老天命反転地 昆虫山脈",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.551776,
+          35.282987
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 15,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgwyj1e_1795922388714.webp",
+        "location": "养老町",
+        "point_id": "mgwyj1e",
+        "point_name": "養老天命反転地 昆虫山脈",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.719245,
+          36.342116
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 17,
+        "image_url": "https://w.junreimap.com/images/points/22757/mhmfwky_1795965226717.webp",
+        "location": "大平町",
+        "point_id": "mhmfwky",
+        "point_name": "諏訪神社",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.681527,
+          36.351184
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 19,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgx7xz5_1795923054259.webp",
+        "location": "大平町",
+        "point_id": "mgx7xz5",
+        "point_name": "大平町歴史民俗資料館",
+        "remark": "漫画中称为「神峯町歴史民俗資料館」。2010年大平町合并至栃木市后改名为「栃木市おおひら歴史民俗資料館」。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.681477,
+          36.351274
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 19,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgxdqgl_1795923099943.webp",
+        "location": "大平町",
+        "point_id": "mgxdqgl",
+        "point_name": "大平町歴史民俗資料館",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.681458,
+          36.351318
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 19,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgxr57i_1795923743007.webp",
+        "location": "大平町",
+        "point_id": "mgxr57i",
+        "point_name": "大平町歴史民俗資料館",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.681432,
+          36.351327
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 19,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgxrzn5_1795923784009.webp",
+        "location": "大平町",
+        "point_id": "mgxrzn5",
+        "point_name": "大平町歴史民俗資料館",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           139.702263,
           36.338382
         ],
@@ -93,7 +313,7 @@
         "bangumi_title": "勿怪",
         "ep_cut": 27,
         "image_url": "https://w.junreimap.com/images/points/22757/mgevy7z_1795892068213.webp",
-        "location": "太平町",
+        "location": "大平町",
         "point_id": "mgevy7z",
         "point_name": "新大平下駅 東口",
         "remark": ""
@@ -113,7 +333,7 @@
         "bangumi_title": "勿怪",
         "ep_cut": 27,
         "image_url": "https://w.junreimap.com/images/points/22757/mgey0hc_1795892129903.webp",
-        "location": "太平町",
+        "location": "大平町",
         "point_id": "mgey0hc",
         "point_name": "新大平下駅 東口",
         "remark": ""
@@ -137,6 +357,106 @@
         "point_id": "mgemgqc",
         "point_name": "栃木県立栃木高等学校",
         "remark": "漫画中提及的一高的原型，也是作者熊仓隆敏的母校。静流曾拜访过在此就读的学姐，不过她最终并未入学一高。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.020779,
+          35.242661
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 28,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgydw0z_1795924798483.webp",
+        "location": "神奈川",
+        "point_id": "mgydw0z",
+        "point_name": "大涌谷",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.153638,
+          35.250699
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 28,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgyfs71_1795924903888.webp",
+        "location": "神奈川",
+        "point_id": "mgyfs71",
+        "point_name": "小田原城",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.154135,
+          35.250887
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 28,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgyid6e_1795925421908.webp",
+        "location": "神奈川",
+        "point_id": "mgyid6e",
+        "point_name": "小田原城",
+        "remark": "https://maps.app.goo.gl/vGCyTt67VwsF5NJRA"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.019884,
+          35.243702
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 28,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgyreyp_1795925436510.webp",
+        "location": "神奈川",
+        "point_id": "mgyreyp",
+        "point_name": "大涌谷",
+        "remark": "远处建筑是極楽茶屋。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.994385,
+          35.237374
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 22757,
+        "bangumi_title": "勿怪",
+        "ep_cut": 28,
+        "image_url": "https://w.junreimap.com/images/points/22757/mgyzpbp_1795925818505.webp",
+        "location": "神奈川",
+        "point_id": "mgyzpbp",
+        "point_name": "箱根海賊船 桃源台港",
+        "remark": ""
       },
       "type": "Feature"
     },

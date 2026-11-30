@@ -3,6 +3,66 @@
     {
       "geometry": {
         "coordinates": [
+          139.717701,
+          36.346359
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 1,
+        "image_url": "https://w.junreimap.com/images/points/363172/mh1og1o_1795930393248.webp",
+        "location": "栃木县栃木市大平町",
+        "point_id": "mh1og1o",
+        "point_name": "大平町",
+        "remark": "知里生活的函森町原型，作者前作《勿怪》的神峯町也为太平町。此画面大致在该点位向西北航拍。远处桥梁名为川谷桥，右侧的大棚在大平町蔵井719，中间最右侧的建筑是大平町下皆川566。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.716381,
+          36.344813
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 1,
+        "image_url": "https://w.junreimap.com/images/points/363172/mh20c2d_1795930976300.webp",
+        "location": "栃木县栃木市大平町",
+        "point_id": "mh20c2d",
+        "point_name": "栃木市立大平中学校",
+        "remark": "旧名「大平町立大平中学校」。漫画中出现的是2014年就已拆除的旧校舍。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.014649,
+          35.786578
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 1,
+        "image_url": "https://w.junreimap.com/images/points/363172/mgzzfvv_1795927463987.webp",
+        "location": "东京都西多摩郡奥多摩町",
+        "point_id": "mgzzfvv",
+        "point_name": "旧小河内小学校",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           139.014612,
           35.786461
         ],
@@ -13,7 +73,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 1,
         "image_url": "https://w.junreimap.com/images/points/363172/mby7gw8_1795622162404.webp",
-        "location": "东京都奥多摩町",
+        "location": "东京都西多摩郡奥多摩町",
         "point_id": "mby7gw8",
         "point_name": "旧小河内小学校",
         "remark": ""
@@ -33,7 +93,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 1,
         "image_url": "https://w.junreimap.com/images/points/363172/mby2rcy_1795622026047.webp",
-        "location": "东京都奥多摩町",
+        "location": "东京都西多摩郡奥多摩町",
         "point_id": "mby2rcy",
         "point_name": "旧小河内小学校",
         "remark": "面朝奥多摩湖的一所小学，已于2004年废校。原址后改造为可作为活动场地、取景地的设施奥多摩ブックフィールド。"
@@ -53,7 +113,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbyjcin_1795622720163.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbyjcin",
         "point_name": "蛇ぬけの碑",
         "remark": "谷歌地图记作じゃぬけの碑。"
@@ -73,7 +133,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbyjzrg_1795622759945.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbyjzrg",
         "point_name": "蛇ぬけの碑",
         "remark": ""
@@ -93,7 +153,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbyrpjd_1795623114273.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbyrpjd",
         "point_name": "天白公園つつじ園 展望台",
         "remark": ""
@@ -113,7 +173,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbyt849_1795623178760.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbyt849",
         "point_name": "天白公園つつじ園 展望台",
         "remark": ""
@@ -133,7 +193,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbyua3g_1795623226424.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbyua3g",
         "point_name": "天白公園つつじ園 展望台",
         "remark": ""
@@ -153,7 +213,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbyvb0p_1795623277006.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbyvb0p",
         "point_name": "天白公園つつじ園 展望台",
         "remark": ""
@@ -173,7 +233,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbyvupj_1795623309111.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbyvupj",
         "point_name": "天白公園つつじ園 展望台",
         "remark": ""
@@ -193,7 +253,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbywl9q_1795623553123.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbywl9q",
         "point_name": "桃介橋",
         "remark": ""
@@ -213,7 +273,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbywl9q_1795623374212.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbyynaa",
         "point_name": "桃介橋",
         "remark": ""
@@ -233,7 +293,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbyym6r_1795623468150.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbyym6r",
         "point_name": "桃介橋",
         "remark": ""
@@ -253,7 +313,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbz0oam_1795623511104.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbz0oam",
         "point_name": "桃介橋",
         "remark": ""
@@ -273,7 +333,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbz2i4i_1795623605815.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbz2i4i",
         "point_name": "桃介橋",
         "remark": ""
@@ -293,7 +353,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbz50p4_1795623757832.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbz50p4",
         "point_name": "ピエロ",
         "remark": "桥东侧的咖啡厅。"
@@ -313,7 +373,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbz6a3m_1795623792210.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbz6a3m",
         "point_name": "桃介橋",
         "remark": ""
@@ -333,7 +393,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbz9xyc_1795623956000.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbz9xyc",
         "point_name": "桃介橋",
         "remark": ""
@@ -353,7 +413,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbzaufh_1795623999190.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbzaufh",
         "point_name": "桃介橋",
         "remark": ""
@@ -373,7 +433,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbzuqi0_1795624940348.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbzuqi0",
         "point_name": "天白公園",
         "remark": ""
@@ -393,7 +453,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbzvo67_1795624972784.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbzvo67",
         "point_name": "天白公園",
         "remark": ""
@@ -413,7 +473,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbzwoca_1795625018861.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbzwoca",
         "point_name": "天白公園",
         "remark": ""
@@ -433,7 +493,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/points/363172/mbzy1fc_1795625081932.webp",
-        "location": "長野县南木曾町",
+        "location": "長野县木曾郡南木曾町",
         "point_id": "mbzy1fc",
         "point_name": "天白公園",
         "remark": ""
@@ -453,9 +513,9 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 4,
         "image_url": "https://w.junreimap.com/images/points/363172/mc05ir4_1795625491696.webp",
-        "location": "静岡県下田市瓜木崎",
+        "location": "静冈县下田市须崎",
         "point_id": "mc05ir4",
-        "point_name": "瓜木崎海岸 池ノ段ビーチ",
+        "point_name": "爪木崎海岸 池ノ段ビーチ",
         "remark": ""
       },
       "type": "Feature"
@@ -473,9 +533,9 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 4,
         "image_url": "https://w.junreimap.com/images/points/363172/mc07elk_1795625551582.webp",
-        "location": "静岡県下田市瓜木崎",
+        "location": "静冈县下田市须崎",
         "point_id": "mc07elk",
-        "point_name": "瓜木崎海岸 池ノ段ビーチ",
+        "point_name": "爪木崎海岸 池ノ段ビーチ",
         "remark": ""
       },
       "type": "Feature"
@@ -493,7 +553,7 @@
         "bangumi_title": "地缚之女",
         "ep_cut": 4,
         "image_url": "https://w.junreimap.com/images/points/363172/mc0azjv_1795625707401.webp",
-        "location": "静岡県下田市瓜木崎",
+        "location": "静冈县下田市须崎",
         "point_id": "mc0azjv",
         "point_name": "爪木崎俵磯",
         "remark": "https://maps.app.goo.gl/xXgeFE8rb7kmHtjG8"
@@ -516,6 +576,66 @@
         "location": "爱知县蒲郡市竹岛町",
         "point_id": "mc0vt0w",
         "point_name": "竹島水族館",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.989651,
+          35.345498
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/points/363172/mgziodx_1795926701706.webp",
+        "location": "爱知县犬山市内山",
+        "point_id": "mgziodx",
+        "point_name": "博物館明治村  聖ザビエル天主堂",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.989627,
+          35.345503
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/points/363172/mgzl6c0_1795926798553.webp",
+        "location": "爱知县犬山市内山",
+        "point_id": "mgzl6c0",
+        "point_name": "博物館明治村  聖ザビエル天主堂",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.990083,
+          35.345483
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/points/363172/mgzhsy0_1795926827875.webp",
+        "location": "爱知县犬山市内山",
+        "point_id": "mgzhsy0",
+        "point_name": "博物館明治村  聖ザビエル天主堂",
         "remark": ""
       },
       "type": "Feature"
@@ -583,6 +703,126 @@
     {
       "geometry": {
         "coordinates": [
+          139.712838,
+          36.344537
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 12,
+        "image_url": "https://w.junreimap.com/images/points/363172/mh02hq1_1795927658047.webp",
+        "location": "栃木县栃木市大平町",
+        "point_id": "mh02hq1",
+        "point_name": "栃木市大平図書館",
+        "remark": "2010年前名为「大平町立図書館」。作者前作《勿怪》出现的图书馆原型也为此处。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.712744,
+          36.344546
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 12,
+        "image_url": "https://w.junreimap.com/images/points/363172/mh03r7j_1795927677264.webp",
+        "location": "栃木县栃木市大平町",
+        "point_id": "mh03r7j",
+        "point_name": "栃木市大平図書館",
+        "remark": "2010年前名为「大平町立図書館」。作者前作《勿怪》出现的图书馆原型也为此处。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.717593,
+          36.346046
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 12,
+        "image_url": "https://w.junreimap.com/images/points/363172/mh0ocp6_1795928752746.webp",
+        "location": "栃木县栃木市大平町",
+        "point_id": "mh0ocp6",
+        "point_name": "諏訪橋",
+        "remark": "1959年建成，2019年毁于台风，2026年重建完成，新桥造型已与漫画中出现的旧桥不同。\nhttps://maps.app.goo.gl/94sQ82XjcYNJeYSc9"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.717953,
+          36.346078
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 12,
+        "image_url": "https://w.junreimap.com/images/points/363172/mh0t5ef_1795928864975.webp",
+        "location": "栃木县栃木市大平町",
+        "point_id": "mh0t5ef",
+        "point_name": "諏訪橋",
+        "remark": "知里自桥西向桥东前进并望向右侧，远处的树林是藏井诹访神社。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.718392,
+          36.346151
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 12,
+        "image_url": "https://w.junreimap.com/images/points/363172/mh0wt9q_1795929035864.webp",
+        "location": "栃木县栃木市大平町",
+        "point_id": "mh0wt9q",
+        "point_name": "諏訪橋",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.718084,
+          36.346178
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 12,
+        "image_url": "https://w.junreimap.com/images/points/363172/mh0y4jq_1795929094444.webp",
+        "location": "栃木县栃木市大平町",
+        "point_id": "mh0y4jq",
+        "point_name": "諏訪橋",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           135.888144,
           33.673762
         ],
@@ -623,6 +863,46 @@
     {
       "geometry": {
         "coordinates": [
+          144.435127,
+          43.637769
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 19,
+        "image_url": "https://w.junreimap.com/images/points/363172/mgzmwsk_1795926883368.webp",
+        "location": "北海道川上郡弟子屈町",
+        "point_id": "mgzmwsk",
+        "point_name": "川湯温泉 あし湯",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          144.43535,
+          43.637748
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 19,
+        "image_url": "https://w.junreimap.com/images/points/363172/mgznxn5_1795927003514.webp",
+        "location": "北海道川上郡弟子屈町",
+        "point_id": "mgznxn5",
+        "point_name": "川湯温泉 あし湯",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           144.435155,
           43.637792
         ],
@@ -631,12 +911,72 @@
       "properties": {
         "bangumi_id": 363172,
         "bangumi_title": "地缚之女",
-        "ep_cut": "",
+        "ep_cut": 19,
         "image_url": "https://w.junreimap.com/images/points/363172/mc1avzh_1795627379004.webp",
-        "location": "",
+        "location": "北海道川上郡弟子屈町",
         "point_id": "mc1avzh",
         "point_name": "川湯温泉 あし湯",
         "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          144.435871,
+          43.637753
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 19,
+        "image_url": "https://w.junreimap.com/images/points/363172/mgzss6b_1795927163425.webp",
+        "location": "北海道川上郡弟子屈町",
+        "point_id": "mgzss6b",
+        "point_name": "川湯温泉 あし湯",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          144.435526,
+          43.638293
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 19,
+        "image_url": "https://w.junreimap.com/images/points/363172/mgzrcnu_1795927115641.webp",
+        "location": "北海道川上郡弟子屈町",
+        "point_id": "mgzrcnu",
+        "point_name": "川湯公衆浴場 湯吉",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.711749,
+          36.35163
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 363172,
+        "bangumi_title": "地缚之女",
+        "ep_cut": 29,
+        "image_url": "https://w.junreimap.com/images/points/363172/mhn7fzp_1795966600010.webp",
+        "location": "栃木县栃木市大平町",
+        "point_id": "mhn7fzp",
+        "point_name": "東武鉄道日光線下皆川ガード",
+        "remark": "漫画中此下穿通道在暴雨中被淹没，现实中也是日本国土交通省指定的暴雨积水危险地点。\nhttps://maps.app.goo.gl/AD3KJKvxA2fEGNpCA\nhttps://www.ktr.mlit.go.jp/honkyoku/road/doro_bosaijoho_webmap/attachment/tochigiken-02-075.pdf"
       },
       "type": "Feature"
     }

@@ -2611,12 +2611,912 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "3",
+        "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/m8qajxk-1795427459245.webp",
         "location": "",
         "point_id": "m8qajxk",
         "point_name": "リーフ・テラス",
         "remark": "在这条路上有很相似的房子，但在下面的房子没有连接，大概又是制作组神游了。通过很多照片的信息可以看到取景变化很多。没招了"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.713885,
+          35.72922
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mh9mvcr-1795943690804.webp",
+        "location": "",
+        "point_id": "mh9mvcr",
+        "point_name": "東口五差路",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.71365,
+          35.729194
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mh9mzf5-1795943697197.webp",
+        "location": "",
+        "point_id": "mh9mzf5",
+        "point_name": "YAKINIKUMAFIA IKEBUKURO by WAGYUMAFIA",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.713625,
+          35.729215
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mh9nb86-1795943701833.webp",
+        "location": "",
+        "point_id": "mh9nb86",
+        "point_name": "YAKINIKUMAFIA IKEBUKURO by WAGYUMAFIA",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.713675,
+          35.729193
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mh9nbq9-1795943707849.webp",
+        "location": "",
+        "point_id": "mh9nbq9",
+        "point_name": "YAKINIKUMAFIA IKEBUKURO by WAGYUMAFIA",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.713624,
+          35.729184
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mh9ntw9-1795943718622.webp",
+        "location": "",
+        "point_id": "mh9ntw9",
+        "point_name": "YAKINIKUMAFIA IKEBUKURO by WAGYUMAFIA",
+        "remark": "由于没有名称地图上，各位根据人行道前面的位置来对比拍摄"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.712697,
+          35.729899
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mh9ink9-1795943578484.webp",
+        "location": "",
+        "point_id": "mh9ink9",
+        "point_name": "池袋駅東口",
+        "remark": "无人机视角，很难还原拍摄"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.188252,
+          36.745167
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhfu822-1795954110790.webp",
+        "location": "",
+        "point_id": "mhfu822",
+        "point_name": "霊仙寺湖",
+        "remark": "根据漫画的取景来加的位置。根据地图的筏站该湖只有这一个，各位根据现实拍摄就行，冬天也不建议上湖，没人可以保证稳固。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.185728,
+          36.745955
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhfsjhl-1795954073358.webp",
+        "location": "",
+        "point_id": "mhfsjhl",
+        "point_name": "霊仙寺湖",
+        "remark": "各位根据路边的位置来对比长焦拍摄"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.188221,
+          36.745297
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhfsl6m-1795954077197.webp",
+        "location": "",
+        "point_id": "mhfsl6m",
+        "point_name": "霊仙寺湖",
+        "remark": "这集学姐美图真多"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.196498,
+          36.807916
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhgcysk-1795954973987.webp",
+        "location": "",
+        "point_id": "mhgcysk",
+        "point_name": "黒姫",
+        "remark": "看了下导航从志贺高原到黑卧要2h30min左右。费用3400jp，相当于120rmb左右。但从另外一个车站时间比这里少40min左右"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.196503,
+          36.807836
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhgkp4r-1795955347551.webp",
+        "location": "",
+        "point_id": "mhgkp4r",
+        "point_name": "黒姫駅",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.196497,
+          36.807649
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhgkmed-1795955353096.webp",
+        "location": "",
+        "point_id": "mhgkmed",
+        "point_name": "黒姫駅",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.196403,
+          36.807727
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhgkho7-1795955325965.webp",
+        "location": "",
+        "point_id": "mhgkho7",
+        "point_name": "黒姫駅",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.196677,
+          36.807627
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhgjlv3-1795955304868.webp",
+        "location": "",
+        "point_id": "mhgjlv3",
+        "point_name": "黒姫駅",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.196638,
+          36.807905
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhgjmb6-1795955292024.webp",
+        "location": "",
+        "point_id": "mhgjmb6",
+        "point_name": "黒姫駅",
+        "remark": "出站右转"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.188702,
+          36.642977
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhd88w-1795956714922.webp",
+        "location": "",
+        "point_id": "mhhd88w",
+        "point_name": "長野",
+        "remark": "作为长野的中装站"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.188851,
+          36.642843
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhheeya-1795956723644.webp",
+        "location": "",
+        "point_id": "mhheeya",
+        "point_name": "ニュー​デイズ\nミニ​長野​3号",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.188847,
+          36.642847
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhefxe-1795956732221.webp",
+        "location": "",
+        "point_id": "mhhefxe",
+        "point_name": "ニュー​デイズ\nミニ​長野​3号",
+        "remark": "由于看不了内部结构，需要各位根据2号站台来拍摄寻找。看了下需要2h30min的路程时间"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.188053,
+          36.745351
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhuciz-1795957491650.webp",
+        "location": "",
+        "point_id": "mhhuciz",
+        "point_name": "霊仙寺湖",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.18808,
+          36.745338
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhu8dh-1795957487752.webp",
+        "location": "",
+        "point_id": "mhhu8dh",
+        "point_name": "霊仙寺湖",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.188047,
+          36.74532
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhu8qb-1795957484181.webp",
+        "location": "",
+        "point_id": "mhhu8qb",
+        "point_name": "霊仙寺湖",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.188063,
+          36.745345
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhu5yf-1795957480552.webp",
+        "location": "",
+        "point_id": "mhhu5yf",
+        "point_name": "霊仙寺湖",
+        "remark": "学姐真可爱，虽然没有可以拍摄的视角，但恨好看不是嘛。方便各位拼图的。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.188218,
+          36.74533
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhtngn-1795957436124.webp",
+        "location": "",
+        "point_id": "mhhtngn",
+        "point_name": "霊仙寺湖",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.187956,
+          36.744807
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhtfzn-1795957427222.webp",
+        "location": "",
+        "point_id": "mhhtfzn",
+        "point_name": "霊仙寺湖",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.187946,
+          36.745327
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhn886-1795957143014.webp",
+        "location": "",
+        "point_id": "mhhn886",
+        "point_name": "霊仙寺湖",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.187939,
+          36.745345
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhn70s-1795957139609.webp",
+        "location": "",
+        "point_id": "mhhn70s",
+        "point_name": "霊仙寺湖",
+        "remark": "再次警告各位，就算是冬天结冰也不要轻易尝试下湖拍摄，虽然就只有10步的距离。在外面优先保护自己。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.187957,
+          36.745357
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhn1xc-1795957135811.webp",
+        "location": "",
+        "point_id": "mhhn1xc",
+        "point_name": "霊仙寺湖",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.187954,
+          36.745331
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhhn3kp-1795957130932.webp",
+        "location": "",
+        "point_id": "mhhn3kp",
+        "point_name": "霊仙寺湖",
+        "remark": "这里看了视角大概50--85mm，可以加到120mm，有一个中长焦就可以了。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.41466,
+          36.741664
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhih6jr-1795958538861.webp",
+        "location": "",
+        "point_id": "mhih6jr",
+        "point_name": "湯田中駅",
+        "remark": "这里是首发站，根据站台拍摄就行"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.414908,
+          36.741519
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhih20a-1795958528833.webp",
+        "location": "",
+        "point_id": "mhih20a",
+        "point_name": "楓の館",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.414591,
+          36.741736
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhigvux-1795958520184.webp",
+        "location": "",
+        "point_id": "mhigvux",
+        "point_name": "湯田中",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.414579,
+          36.741738
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhie1xi-1795958464743.webp",
+        "location": "",
+        "point_id": "mhie1xi",
+        "point_name": "湯田中",
+        "remark": "看了下从jr到高原需要45min左右的公交。大部分路程在公交车上其实。jr主要是时间间隔太长了。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.492367,
+          36.719798
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhjbq1u-1795959968759.webp",
+        "location": "",
+        "point_id": "mhjbq1u",
+        "point_name": "志賀高原山の駅",
+        "remark": "看了下放假所有的滑雪场，通过官网可以看见这个有最为明显的相同雪山背景，但由于还没有找到公交车站只有60%的猜测"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.397579,
+          36.762328
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhjxr96-1795960999560.webp",
+        "location": "",
+        "point_id": "mhjxr96",
+        "point_name": "Muse Sheshige Restaurant（桥没有名称）",
+        "remark": "看了下两条河，后面的一条不满足，根据这里的位置相似度比较高，通过高山还有桥的结构。唯一可以确定的左面房子比较难识别，虽然谷歌多了一栋，我认为还是比较高的取景位置。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.199909,
+          36.57402
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhkmb3h-1795962148249.webp",
+        "location": "",
+        "point_id": "mhkmb3h",
+        "point_name": "上信越自動車道",
+        "remark": "有上传漫画的帮忙还是简单不少"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.201028,
+          36.575121
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhkl4wk-1795962071567.webp",
+        "location": "",
+        "point_id": "mhkl4wk",
+        "point_name": "長野IC",
+        "remark": "虽然站牌有不一样地方，但后面的房子完全一样"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.27442,
+          36.62769
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhkwr9p-1795962689899.webp",
+        "location": "",
+        "point_id": "mhkwr9p",
+        "point_name": "(株)​福谷​長野​(営)",
+        "remark": "左面的房子 イナバ物置長野配送センター 反正就是随便选一个就行。虽然左面被挡住但根据右面的相似性完全是正确的位置。按照自己喜好拍摄就行。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.202151,
+          36.77548
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhlnu99-1795963877064.webp",
+        "location": "",
+        "point_id": "mhlnu99",
+        "point_name": "富士里保育園",
+        "remark": "可以根据两条链接的路来无人机拍摄。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.230299,
+          36.751877
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhmhfnr-1795965268831.webp",
+        "location": "",
+        "point_id": "mhmhfnr",
+        "point_name": "牟礼小（错误）",
+        "remark": "这里位置错误。虽然在社交软件看过这个取景，但忘记具体的位置，需要各位寻找更正了。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.19786,
+          36.806431
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhmwmoq-1795965969238.webp",
+        "location": "",
+        "point_id": "mhmwmoq",
+        "point_name": "伊藤商店",
+        "remark": "虽然可以看见风格明显的桥，但旁边的围栏并没有找到相似的。左面商店的名称也不好推断。位置交给各位自己寻找了。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.202499,
+          36.77436
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhn3q23-1795966304643.webp",
+        "location": "",
+        "point_id": "mhn3q23",
+        "point_name": "JA​ながの​北部​経済​センター（错误）",
+        "remark": "这个位置应该是在这附近的，但附近没有找到相似的围栏取景，需要各位自己寻找"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.188223,
+          36.745291
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhn7c5r-1795966484801.webp",
+        "location": "",
+        "point_id": "mhn7c5r",
+        "point_name": "湖",
+        "remark": "这集很多取景没有找到，还有上集的神社。需要各位一起努力找取景了。但差不多60%的取景都找到了。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.713575,
+          35.729257
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mh9m031-1795943659057.webp",
+        "location": "",
+        "point_id": "mh9m031",
+        "point_name": "高速巴士站",
+        "remark": "看了下谷歌地图导航都是通过长野转公交或者jr到达位置，没有一次性到车站的，各位可以通过池袋车站的巴士买票位置询问一下，或者jr时间都差不多"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.207842,
+          36.802552
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhsnzgm-1795975657513.webp",
+        "location": "",
+        "point_id": "mhsnzgm",
+        "point_name": "Kitagunikaidokosen Bridge",
+        "remark": "通过群友鎧塚みぞれ的帮助找到了拍摄这个视角的摄影作者なべなべ，虽然之前找到了位置，但由于谷歌地图的原因不敢确定，现在就差作者的回应了。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.189331,
+          36.74706
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/460306/points/mhlejzj-1795963477530.webp",
+        "location": "",
+        "point_id": "mhlejzj",
+        "point_name": "飯綱​東​高原​オート​キャンプ場（错误）",
+        "remark": "虽然根据动漫的取景位置来说，这里是最合适的。但我认为不正确，有更正确的位置各位更正一下。"
       },
       "type": "Feature"
     }

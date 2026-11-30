@@ -1,5 +1,47 @@
 [
   {
+    "id": 460306,
+    "title_cn": "青之箱",
+    "title_jp": "アオのハコ",
+    "title_en": "",
+    "region": "日本",
+    "type": "TV",
+    "rating": 7.9,
+    "points_count": 136,
+    "center_lat": 35.716283,
+    "center_lng": 139.718229,
+    "cover_url": "https://w.junreimap.com/images/bangumi/460306.jpg",
+    "bgm_id": 1563
+  },
+  {
+    "id": 548156,
+    "title_cn": "青之箱 第二季",
+    "title_jp": "アオのハコ 第2期",
+    "title_en": "",
+    "region": "",
+    "type": "TV",
+    "rating": 10,
+    "points_count": 176,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f1/6c/548156_8DHwB.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 363172,
+    "title_cn": "地缚之女",
+    "title_jp": "つらねこ",
+    "title_en": "",
+    "region": "日本",
+    "type": "漫画系列",
+    "rating": 7.8,
+    "points_count": 49,
+    "center_lat": 35.786577,
+    "center_lng": 139.014648,
+    "cover_url": "https://w.junreimap.com/images/bangumi/363172.jpg",
+    "bgm_id": 24092
+  },
+  {
     "id": 22757,
     "title_cn": "勿怪",
     "title_jp": "もっけ",
@@ -7,11 +49,11 @@
     "region": "栃木県",
     "type": "漫画系列",
     "rating": 7.6,
-    "points_count": 9,
-    "center_lat": 0,
-    "center_lng": 0,
+    "points_count": 25,
+    "center_lat": 36.338698,
+    "center_lng": 139.701958,
     "cover_url": "https://w.junreimap.com/images/bangumi/22757_mgdbk6f.jpg",
-    "bgm_id": null
+    "bgm_id": 23208
   },
   {
     "id": 278949,
@@ -21,11 +63,25 @@
     "region": "东京都",
     "type": "游戏",
     "rating": 8.5,
-    "points_count": 63,
+    "points_count": 74,
     "center_lat": 35.646944,
     "center_lng": 139.672524,
     "cover_url": "https://w.junreimap.com/images/bangumi/278949.jpg",
     "bgm_id": 1045
+  },
+  {
+    "id": 210272,
+    "title_cn": "LoveLive! Sunshine!! 二期",
+    "title_jp": "ラブライブ! サンシャイン!! 二期",
+    "title_en": "",
+    "region": "沼津市",
+    "type": "TV",
+    "rating": 6.4,
+    "points_count": 210,
+    "center_lat": 35.036277,
+    "center_lng": 138.884644,
+    "cover_url": "https://w.junreimap.com/images/bangumi/210272.jpg",
+    "bgm_id": 7350
   },
   {
     "id": 624186,
@@ -138,20 +194,6 @@
     "center_lng": 138.116671,
     "cover_url": "https://w.junreimap.com/images/bangumi/412784.jpg",
     "bgm_id": 65663
-  },
-  {
-    "id": 363172,
-    "title_cn": "地缚之女",
-    "title_jp": "つらねこ",
-    "title_en": "",
-    "region": "日本",
-    "type": "漫画系列",
-    "rating": 7.8,
-    "points_count": 32,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "https://w.junreimap.com/images/bangumi/363172.jpg",
-    "bgm_id": null
   },
   {
     "id": 88290,
@@ -306,20 +348,6 @@
     "center_lng": -0.094452,
     "cover_url": "https://w.junreimap.com/images/bangumi/12426.jpg",
     "bgm_id": 4412
-  },
-  {
-    "id": 548156,
-    "title_cn": "青之箱 第二季",
-    "title_jp": "アオのハコ 第2期",
-    "title_en": "",
-    "region": "",
-    "type": "TV",
-    "rating": 10,
-    "points_count": 131,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f1/6c/548156_8DHwB.jpg",
-    "bgm_id": null
   },
   {
     "id": 545917,
@@ -712,20 +740,6 @@
     "center_lng": 140.069686,
     "cover_url": "https://w.junreimap.com/images/bangumi/54433.jpg",
     "bgm_id": 7030
-  },
-  {
-    "id": 210272,
-    "title_cn": "LoveLive! Sunshine!! 二期",
-    "title_jp": "ラブライブ! サンシャイン!! 二期",
-    "title_en": "",
-    "region": "沼津市",
-    "type": "TV",
-    "rating": 6.4,
-    "points_count": 210,
-    "center_lat": 35.036277,
-    "center_lng": 138.884644,
-    "cover_url": "https://w.junreimap.com/images/bangumi/210272.jpg",
-    "bgm_id": 7350
   },
   {
     "id": 311,
@@ -1160,20 +1174,6 @@
     "center_lng": 0,
     "cover_url": "https://w.junreimap.com/images/bangumi/562430.jpg",
     "bgm_id": null
-  },
-  {
-    "id": 460306,
-    "title_cn": "青之箱",
-    "title_jp": "アオのハコ",
-    "title_en": "",
-    "region": "日本",
-    "type": "TV",
-    "rating": 7.9,
-    "points_count": 136,
-    "center_lat": 35.716283,
-    "center_lng": 139.718229,
-    "cover_url": "https://w.junreimap.com/images/bangumi/460306.jpg",
-    "bgm_id": 1563
   },
   {
     "id": 287488,
