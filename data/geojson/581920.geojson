@@ -1,0 +1,65 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          139.650895,
+          35.443947
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 581920,
+        "bangumi_title": "名侦探柯南 高速公路的堕天使",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/9d5df625-42d2-44ae-8114-487316ed3e34/uploads/8ef325b1e1f383cb0cfc940a9c9127f0e36ea97cae5dac22bb046c6af170f68c.jpg",
+        "location": "",
+        "point_id": "4fba3c4e-4e3a-5865-a20e-acccdec97120",
+        "point_name": "横浜マリンタワー",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.640105,
+          35.44315
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 581920,
+        "bangumi_title": "名侦探柯南 高速公路的堕天使",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/9d5df625-42d2-44ae-8114-487316ed3e34/uploads/07ff2ca15e5b8bc92781461e4615467bca5e1a2194a4e93f1551e3f16a803277.jpg",
+        "location": "",
+        "point_id": "11b1bf2f-6918-589d-a7b8-0f76e9ebf723",
+        "point_name": "横浜スタジアム",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.67269,
+          35.452586
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 581920,
+        "bangumi_title": "名侦探柯南 高速公路的堕天使",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/9d5df625-42d2-44ae-8114-487316ed3e34/uploads/47ea3d7697a0290982a43eea8ed3602555ee27bf25011822e129221ce71f8212.jpg",
+        "location": "",
+        "point_id": "037839ea-d094-51fb-a5d2-28a98f8fe1f2",
+        "point_name": "横浜ベイブリッジ",
+        "remark": ""
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

@@ -39,6 +39,26 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.612151,
+          35.420754
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 2042,
+        "bangumi_title": "橙路",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/2042/points/kvqsz7e-1792465802881.webp",
+        "location": "",
+        "point_id": "kvqsz7e",
+        "point_name": "百级阶梯",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

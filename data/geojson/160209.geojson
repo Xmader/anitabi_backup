@@ -2259,6 +2259,26 @@
         "remark": "该楼楼顶向东看可得原片画面，但该楼应为私人场地，进入难度大"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.499292,
+          36.068597
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 160209,
+        "bangumi_title": "你的名字",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/0cd40b0b-b636-4144-81ee-385190d2dc4f/bangumi/160209/points/mfgfisd-1795834235158.jpg",
+        "location": "",
+        "point_id": "mfgfisd",
+        "point_name": "有坂電機製作所",
+        "remark": "本町公交站河对面\n你需要中长焦镜头"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

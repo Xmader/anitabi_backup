@@ -943,6 +943,26 @@
     {
       "geometry": {
         "coordinates": [
+          139.576975,
+          35.700765
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/278949/mj0a6x5_1796048905633.webp",
+        "location": "吉祥寺",
+        "point_id": "mj0a6x5",
+        "point_name": "井の頭恩賜公園",
+        "remark": "具体位置不明，需现地考察"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           139.771046,
           35.633091
         ],

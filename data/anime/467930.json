@@ -2879,7 +2879,7 @@
       "remark": "",
       "status_code": 2187,
       "user_id": 0,
-      "zoom": 13
+      "zoom": 6
     },
     {
       "ep_cut": 5,
@@ -2963,7 +2963,7 @@
       "remark": "",
       "status_code": 2187,
       "user_id": 13,
-      "zoom": 27
+      "zoom": 12
     },
     {
       "ep_cut": 5,
@@ -3061,7 +3061,7 @@
       "remark": "",
       "status_code": 2187,
       "user_id": 4,
-      "zoom": 5
+      "zoom": 4
     },
     {
       "ep_cut": 5,
@@ -3103,7 +3103,7 @@
       "remark": "",
       "status_code": 2187,
       "user_id": 0,
-      "zoom": 11
+      "zoom": 1
     },
     {
       "ep_cut": 5,
@@ -3131,7 +3131,7 @@
       "remark": "",
       "status_code": 2187,
       "user_id": 10,
-      "zoom": 24
+      "zoom": 12
     },
     {
       "ep_cut": 6,
@@ -3792,10 +3792,10 @@
       "zoom": 240
     },
     {
-      "ep_cut": "BD",
+      "ep_cut": "BD2",
       "id": "3wn6mek",
-      "image_path": "/images/user/2187/bangumi/467930/points/3wn6mek-1755514590410.jpg",
-      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/3wn6mek-1755514590410.jpg",
+      "image_path": "/images/user/2187/bangumi/467930/points/3wn6mek-1792162885430.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/3wn6mek-1792162885430.webp",
       "lat": 35.450137,
       "lng": 139.644598,
       "location": "",
@@ -4027,7 +4027,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": 7,
-      "zoom": 73
+      "zoom": 58
     },
     {
       "ep_cut": 8,
@@ -4422,10 +4422,10 @@
       "zoom": 1024
     },
     {
-      "ep_cut": "BD",
+      "ep_cut": "BD1",
       "id": "456vyc1",
-      "image_path": "/images/points/467930/456vyc1_1756031396498.jpg",
-      "image_url": "https://w.junreimap.com/images/points/467930/456vyc1_1756031396498.jpg",
+      "image_path": "/images/user/2187/bangumi/467930/points/456vyc1-1792162827119.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/456vyc1-1792162827119.webp",
       "lat": 35.336987,
       "lng": 139.646504,
       "location": "",
@@ -5679,7 +5679,7 @@
       "remark": "",
       "status_code": 2187,
       "user_id": 74,
-      "zoom": 61
+      "zoom": 24
     },
     {
       "ep_cut": 10,
@@ -6225,7 +6225,7 @@
       "remark": "",
       "status_code": 2187,
       "user_id": 0,
-      "zoom": 28
+      "zoom": 27
     },
     {
       "ep_cut": 11,
@@ -6449,7 +6449,7 @@
       "remark": "",
       "status_code": 2187,
       "user_id": 0,
-      "zoom": 203
+      "zoom": 25
     },
     {
       "ep_cut": 12,
@@ -8018,9 +8018,177 @@
       "status_code": 0,
       "user_id": 526,
       "zoom": 24
+    },
+    {
+      "ep_cut": "BD3",
+      "id": "kqqpqwe",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqqpqwe-1792162993491.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqqpqwe-1792162993491.webp",
+      "lat": 35.443075,
+      "lng": 139.644021,
+      "location": "",
+      "name": "横浜中华街",
+      "remark": "",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 8
+    },
+    {
+      "ep_cut": "BD4",
+      "id": "kqqqzaa",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqqqzaa-1792163052192.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqqqzaa-1792163052192.webp",
+      "lat": 35.436742,
+      "lng": 139.64334,
+      "location": "",
+      "name": "山手イタリア山庭园",
+      "remark": "",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 8
+    },
+    {
+      "ep_cut": "ED1",
+      "id": "kqqwfpb",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqqwfpb-1792163306884.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqqwfpb-1792163306884.webp",
+      "lat": 35.452322,
+      "lng": 139.642191,
+      "location": "",
+      "name": "横浜赤レンガ倉庫",
+      "remark": "在红砖仓库的西南侧向西北方看",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 17
+    },
+    {
+      "ep_cut": "ED1",
+      "id": "kqr1j1g",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqr1j1g-1792163542096.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqr1j1g-1792163542096.webp",
+      "lat": 35.305151,
+      "lng": 139.509766,
+      "location": "",
+      "name": "七里ヶ浜",
+      "remark": "",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 11
+    },
+    {
+      "ep_cut": "ED2",
+      "id": "kqr22uv",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqr22uv-1792163572060.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqr22uv-1792163572060.webp",
+      "lat": 35.305191,
+      "lng": 139.50968,
+      "location": "",
+      "name": "七里ヶ浜",
+      "remark": "",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 32
+    },
+    {
+      "ep_cut": "ED2",
+      "id": "kqr3ms0",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqr3ms0-1792163648830.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqr3ms0-1792163648830.webp",
+      "lat": 35.333735,
+      "lng": 139.619382,
+      "location": "横浜市立大学",
+      "name": "市大交流プラザ（いちょうの館）东侧",
+      "remark": "",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 294
+    },
+    {
+      "ep_cut": "BD2",
+      "id": "kqr7blt",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqr7blt-1792163811506.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqr7blt-1792163811506.webp",
+      "lat": 35.445497,
+      "lng": 139.650318,
+      "location": "",
+      "name": "未来のバラ园",
+      "remark": "",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 40
+    },
+    {
+      "ep_cut": "BD2",
+      "id": "kqr9ima",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqr9ima-1792163916089.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqr9ima-1792163916089.webp",
+      "lat": 35.305179,
+      "lng": 139.509966,
+      "location": "",
+      "name": "七里ヶ浜",
+      "remark": "",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 29
+    },
+    {
+      "ep_cut": "BD3",
+      "id": "kqrbg0z",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqrbg0z-1792164002908.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqrbg0z-1792164002908.webp",
+      "lat": 35.443263,
+      "lng": 139.645073,
+      "location": "",
+      "name": "横浜中華街",
+      "remark": "左侧为老維新和京華樓",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 12
+    },
+    {
+      "ep_cut": "ED4",
+      "id": "kqrkzl2",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqrkzl2-1792164454049.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqrkzl2-1792164454049.webp",
+      "lat": 35.321427,
+      "lng": 139.553541,
+      "location": "",
+      "name": "段葛",
+      "remark": "",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 39
+    },
+    {
+      "ep_cut": "BD4",
+      "id": "kqrn09p",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqrn09p-1792164566966.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqrn09p-1792164566966.webp",
+      "lat": 43.122762,
+      "lng": 141.43083,
+      "location": "",
+      "name": "ガラスのピラミッド HIDAMARI",
+      "remark": "",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 8836
+    },
+    {
+      "ep_cut": "BD4",
+      "id": "kqrpme8",
+      "image_path": "/images/user/2187/bangumi/467930/points/kqrpme8-1792164668380.webp",
+      "image_url": "https://w.junreimap.com/images/user/2187/bangumi/467930/points/kqrpme8-1792164668380.webp",
+      "lat": 42.771077,
+      "lng": 141.403501,
+      "location": "",
+      "name": "山线鉄桥",
+      "remark": "",
+      "status_code": 2187,
+      "user_id": null,
+      "zoom": 25330
     }
   ],
-  "points_count": 572,
+  "points_count": 584,
   "rating": 6.6,
   "region": "藤沢市",
   "short_name": "",

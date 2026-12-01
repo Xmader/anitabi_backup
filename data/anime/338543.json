@@ -23,7 +23,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": null,
-      "zoom": 59
+      "zoom": 50
     },
     {
       "ep_cut": "07",
@@ -51,7 +51,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": null,
-      "zoom": 8856
+      "zoom": 56
     },
     {
       "ep_cut": "07",
@@ -65,7 +65,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": null,
-      "zoom": 13454
+      "zoom": 8813
     },
     {
       "ep_cut": "10",
@@ -164,9 +164,37 @@
       "status_code": 0,
       "user_id": null,
       "zoom": 14700
+    },
+    {
+      "ep_cut": "06",
+      "id": "me88doc",
+      "image_path": "/images/user/c7400dfe-0a19-470a-b732-031e84ead2f6/bangumi/338543/points/me88doc-1795759955981.webp",
+      "image_url": "https://w.junreimap.com/images/user/c7400dfe-0a19-470a-b732-031e84ead2f6/bangumi/338543/points/me88doc-1795759955981.webp",
+      "lat": 34.914248,
+      "lng": 136.077506,
+      "location": "",
+      "name": "たぬき村",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 10802
+    },
+    {
+      "ep_cut": "15",
+      "id": "me8f0m8",
+      "image_path": "/images/user/c7400dfe-0a19-470a-b732-031e84ead2f6/bangumi/338543/points/me8f0m8-1795760260475.webp",
+      "image_url": "https://w.junreimap.com/images/user/c7400dfe-0a19-470a-b732-031e84ead2f6/bangumi/338543/points/me8f0m8-1795760260475.webp",
+      "lat": 35.378207,
+      "lng": 136.26487,
+      "location": "",
+      "name": "長浜駅",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 120
     }
   ],
-  "points_count": 11,
+  "points_count": 13,
   "rating": 6.9,
   "region": "滋賀県",
   "short_name": "",

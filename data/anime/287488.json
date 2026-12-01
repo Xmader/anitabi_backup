@@ -138,10 +138,10 @@
       "zoom": 4861
     },
     {
-      "ep_cut": "",
+      "ep_cut": "1",
       "id": "q3ntrbw4f",
-      "image_path": "/images/user/0/bangumi/287488/points/q3ntrbw4f-1731779084040.jpg",
-      "image_url": "https://w.junreimap.com/images/user/0/bangumi/287488/points/q3ntrbw4f-1731779084040.jpg",
+      "image_path": "/images/user/0/bangumi/287488/points/q3ntrbw4f-1792242310867.webp",
+      "image_url": "https://w.junreimap.com/images/user/0/bangumi/287488/points/q3ntrbw4f-1792242310867.webp",
       "lat": 33.255541,
       "lng": 130.302738,
       "location": "",
@@ -723,7 +723,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": null,
-      "zoom": 255
+      "zoom": 11
     },
     {
       "ep_cut": 9,
@@ -807,7 +807,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": null,
-      "zoom": 23
+      "zoom": 7
     },
     {
       "ep_cut": 2,
@@ -821,7 +821,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": null,
-      "zoom": 47
+      "zoom": 3
     },
     {
       "ep_cut": 2,
@@ -835,7 +835,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": null,
-      "zoom": 163
+      "zoom": 2
     },
     {
       "ep_cut": 2,
@@ -849,10 +849,122 @@
       "remark": "",
       "status_code": 0,
       "user_id": null,
-      "zoom": 9194
+      "zoom": 41
+    },
+    {
+      "ep_cut": 1,
+      "id": "ks15yqh",
+      "image_path": "/images/user/0/bangumi/287488/points/ks15yqh-1792241069732.webp",
+      "image_url": "https://w.junreimap.com/images/user/0/bangumi/287488/points/ks15yqh-1792241069732.webp",
+      "lat": 33.327019,
+      "lng": 129.848036,
+      "location": "",
+      "name": "おつまみギャラリー伊万里",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 19078
+    },
+    {
+      "ep_cut": 2,
+      "id": "ks4c8b0",
+      "image_path": "/images/user/0/bangumi/287488/points/ks4c8b0-1792246362011.webp",
+      "image_url": "https://w.junreimap.com/images/user/0/bangumi/287488/points/ks4c8b0-1792246362011.webp",
+      "lat": 33.076058,
+      "lng": 130.108638,
+      "location": "",
+      "name": "新油屋",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 147
+    },
+    {
+      "ep_cut": 2,
+      "id": "ks4lxoe",
+      "image_path": "/images/user/0/bangumi/287488/points/ks4lxoe-1792246836217.webp",
+      "image_url": "https://w.junreimap.com/images/user/0/bangumi/287488/points/ks4lxoe-1792246836217.webp",
+      "lat": 33.077374,
+      "lng": 130.108534,
+      "location": "",
+      "name": "ムツゴロウ",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 388
+    },
+    {
+      "ep_cut": 2,
+      "id": "ks4uv4i",
+      "image_path": "/images/user/0/bangumi/287488/points/ks4uv4i-1792247276618.webp",
+      "image_url": "https://w.junreimap.com/images/user/0/bangumi/287488/points/ks4uv4i-1792247276618.webp",
+      "lat": 33.073825,
+      "lng": 130.108289,
+      "location": "",
+      "name": "祐徳稲荷神社",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 20
+    },
+    {
+      "ep_cut": 2,
+      "id": "ks4z49z",
+      "image_path": "/images/user/0/bangumi/287488/points/ks4z49z-1792247446813.webp",
+      "image_url": "https://w.junreimap.com/images/user/0/bangumi/287488/points/ks4z49z-1792247446813.webp",
+      "lat": 33.073907,
+      "lng": 130.108128,
+      "location": "",
+      "name": "岩崎社",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 49
+    },
+    {
+      "ep_cut": 2,
+      "id": "ks52zce",
+      "image_path": "/images/user/0/bangumi/287488/points/ks52zce-1792247597721.webp",
+      "image_url": "https://w.junreimap.com/images/user/0/bangumi/287488/points/ks52zce-1792247597721.webp",
+      "lat": 33.073874,
+      "lng": 130.107693,
+      "location": "",
+      "name": "御本殿",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 202
+    },
+    {
+      "ep_cut": 2,
+      "id": "ks5fawd",
+      "image_path": "/images/user/0/bangumi/287488/points/ks5fawd-1792248234793.webp",
+      "image_url": "https://w.junreimap.com/images/user/0/bangumi/287488/points/ks5fawd-1792248234793.webp",
+      "lat": 33.074377,
+      "lng": 130.105939,
+      "location": "",
+      "name": "奥の院前展望台",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 7
+    },
+    {
+      "ep_cut": 2,
+      "id": "ks5hrmb",
+      "image_path": "/images/user/0/bangumi/287488/points/ks5hrmb-1792248287976.webp",
+      "image_url": "https://w.junreimap.com/images/user/0/bangumi/287488/points/ks5hrmb-1792248287976.webp",
+      "lat": 33.074323,
+      "lng": 130.105933,
+      "location": "",
+      "name": "奥の院前展望台",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 9234
     }
   ],
-  "points_count": 60,
+  "points_count": 68,
   "rating": 7.7,
   "region": "佐贺县",
   "short_name": "",

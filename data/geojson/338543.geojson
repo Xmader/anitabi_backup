@@ -219,6 +219,46 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.077506,
+          34.914248
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 338543,
+        "bangumi_title": "聊为信步游",
+        "ep_cut": "06",
+        "image_url": "https://w.junreimap.com/images/user/c7400dfe-0a19-470a-b732-031e84ead2f6/bangumi/338543/points/me88doc-1795759955981.webp",
+        "location": "",
+        "point_id": "me88doc",
+        "point_name": "たぬき村",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.26487,
+          35.378207
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 338543,
+        "bangumi_title": "聊为信步游",
+        "ep_cut": "15",
+        "image_url": "https://w.junreimap.com/images/user/c7400dfe-0a19-470a-b732-031e84ead2f6/bangumi/338543/points/me8f0m8-1795760260475.webp",
+        "location": "",
+        "point_id": "me8f0m8",
+        "point_name": "長浜駅",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
