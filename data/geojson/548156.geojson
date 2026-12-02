@@ -3499,6 +3499,466 @@
         "remark": "虽然根据动漫的取景位置来说，这里是最合适的。但我认为不正确，有更正确的位置各位更正一下。"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655029,
+          35.853933
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlq5qdw-1796213314114.webp",
+        "location": "",
+        "point_id": "mlq5qdw",
+        "point_name": "浦和耕地整理完成記念碑",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655036,
+          35.853897
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlq7adf-1796213374010.webp",
+        "location": "",
+        "point_id": "mlq7adf",
+        "point_name": "浦和耕地整理完成記念碑",
+        "remark": "日本网友找到的位置"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655019,
+          35.853912
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlq7d1j-1796213386946.webp",
+        "location": "",
+        "point_id": "mlq7d1j",
+        "point_name": "浦和耕地整理完成記念碑",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.65603,
+          35.853994
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqc1iu-1796213592499.webp",
+        "location": "",
+        "point_id": "mlqc1iu",
+        "point_name": "プライムパナタナカ",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655029,
+          35.853935
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlq8048-1796213413197.webp",
+        "location": "",
+        "point_id": "mlq8048",
+        "point_name": "浦和耕地整理完成記念碑",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.656105,
+          35.853894
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqc5sk-1796213600395.webp",
+        "location": "",
+        "point_id": "mlqc5sk",
+        "point_name": "プライムパナタナカ",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.65612,
+          35.853893
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqc7t1-1796213616289.webp",
+        "location": "",
+        "point_id": "mlqc7t1",
+        "point_name": "プライムパナタナカ",
+        "remark": "右面没有停车场"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655039,
+          35.853384
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqgofv-1796213818749.webp",
+        "location": "",
+        "point_id": "mlqgofv",
+        "point_name": "調神社 狛兎",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655004,
+          35.853402
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqhcln-1796213844522.webp",
+        "location": "",
+        "point_id": "mlqhcln",
+        "point_name": "調神社 狛兎",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.65503,
+          35.853389
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqheng-1796213860148.webp",
+        "location": "",
+        "point_id": "mlqheng",
+        "point_name": "調神社 狛兎",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655037,
+          35.853387
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqhgeb-1796213869530.webp",
+        "location": "",
+        "point_id": "mlqhgeb",
+        "point_name": "調神社 狛兎",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655111,
+          35.853429
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqii9k-1796213895223.webp",
+        "location": "",
+        "point_id": "mlqii9k",
+        "point_name": "調神社 狛兎",
+        "remark": "在神社停车场前面的入口拍摄就可以"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655605,
+          35.853436
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqnhjo-1796214147412.webp",
+        "location": "",
+        "point_id": "mlqnhjo",
+        "point_name": "調神社の本殿",
+        "remark": "这个表情真是人画的吗"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655609,
+          35.85344
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqnkc7-1796214139783.webp",
+        "location": "",
+        "point_id": "mlqnkc7",
+        "point_name": "調神社の本殿",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655593,
+          35.853452
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqnese-1796214157458.webp",
+        "location": "",
+        "point_id": "mlqnese",
+        "point_name": "調神社の本殿",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655598,
+          35.853439
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqne9c-1796214163911.webp",
+        "location": "",
+        "point_id": "mlqne9c",
+        "point_name": "調神社の本殿",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655617,
+          35.853421
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqnalx-1796214172411.webp",
+        "location": "",
+        "point_id": "mlqnalx",
+        "point_name": "調神社の本殿",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655616,
+          35.853414
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqn7u5-1796214191545.webp",
+        "location": "",
+        "point_id": "mlqn7u5",
+        "point_name": "調神社の本殿",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655613,
+          35.853425
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqn96o-1796214197702.webp",
+        "location": "",
+        "point_id": "mlqn96o",
+        "point_name": "調神社の本殿",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655631,
+          35.853421
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqn4nq-1796214205659.webp",
+        "location": "",
+        "point_id": "mlqn4nq",
+        "point_name": "調神社の本殿",
+        "remark": "内部需要各位自己寻找拍摄了。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655619,
+          35.853442
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqn60k-1796214245635.webp",
+        "location": "",
+        "point_id": "mlqn60k",
+        "point_name": "調神社の本殿",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.654987,
+          35.853237
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqt9bn-1796214392131.webp",
+        "location": "",
+        "point_id": "mlqt9bn",
+        "point_name": "浦和​エアー​ライフル​射撃場",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.655293,
+          35.853615
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": "7",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqvqzl-1796214507320.webp",
+        "location": "",
+        "point_id": "mlqvqzl",
+        "point_name": "調神社",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

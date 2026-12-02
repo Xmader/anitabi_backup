@@ -961,7 +961,7 @@
       "remark": "千登世桥北侧与明治通平行的小路，注意背景是石制围墙和红色栏杆的分界处。",
       "status_code": 1057,
       "user_id": 39,
-      "zoom": 40
+      "zoom": 37
     },
     {
       "ep_cut": 4,
@@ -3313,7 +3313,7 @@
       "remark": "",
       "status_code": 1057,
       "user_id": 1,
-      "zoom": 52
+      "zoom": 13
     },
     {
       "ep_cut": 11,
@@ -3971,7 +3971,7 @@
       "remark": "真正的千登世桥，在动画正片中其实几乎没有出现。在桥北面朝桥南拍摄。",
       "status_code": 1057,
       "user_id": 15,
-      "zoom": 16
+      "zoom": 9
     },
     {
       "ep_cut": "ED",
@@ -4138,8 +4138,8 @@
       "name": "すずかけ通り西交差点",
       "remark": "MyGO!!!!! 5th LIVE「迷うことに迷わない」宣传图。图右前方即为举办地KT Zepp Yokohama。",
       "status_code": 1073,
-      "user_id": 19623,
-      "zoom": 529
+      "user_id": 18467,
+      "zoom": 71
     },
     {
       "ep_cut": "宣传图",
@@ -4153,7 +4153,7 @@
       "remark": "MyGO!!!!! 6th LIVE「見つけた景色、たずさえて」宣传图。图中场景是位于LIVE举办地武蔵野の森総合スポーツプラザ东北角的盲道，可通过三角形区域确定。现实中盲道造型略有不同。",
       "status_code": 1057,
       "user_id": 8699,
-      "zoom": 343
+      "zoom": 185
     },
     {
       "ep_cut": "宣传图",
@@ -4489,7 +4489,7 @@
       "remark": "",
       "status_code": 1057,
       "user_id": 7,
-      "zoom": 8
+      "zoom": 4
     },
     {
       "ep_cut": "名無声",
@@ -4811,7 +4811,7 @@
       "remark": "立希背靠的是千登世桥和千登世小桥之间的楼梯。",
       "status_code": 1057,
       "user_id": 17,
-      "zoom": 25
+      "zoom": 21
     },
     {
       "ep_cut": "碧天伴走",
@@ -4923,7 +4923,7 @@
       "remark": "素世所在位置。",
       "status_code": 1057,
       "user_id": 43,
-      "zoom": 238
+      "zoom": 221
     },
     {
       "ep_cut": "碧天伴走",
@@ -5132,8 +5132,8 @@
       "name": "千登世橋",
       "remark": "向南拍摄。",
       "status_code": 1057,
-      "user_id": 15,
-      "zoom": 31
+      "user_id": 5,
+      "zoom": 4
     },
     {
       "ep_cut": "詩超絆",
@@ -6548,9 +6548,177 @@
       "status_code": 0,
       "user_id": 3,
       "zoom": 8
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mkn2t61",
+      "image_path": "/images/user/1075/bangumi/428735/points/mkn2t61-1796147875867.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkn2t61-1796147875867.webp",
+      "lat": 35.545646,
+      "lng": 139.76943,
+      "location": "羽田国际机场",
+      "name": "第3ターミナル 展望デッキ",
+      "remark": "实际探访后发现几个展板和围栏还有灯没有能完美还原的，估计取材到成品MV之间有可能变动，只能拍一个最接近的",
+      "status_code": 1075,
+      "user_id": 12102,
+      "zoom": 374
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mknm6id",
+      "image_path": "/images/user/1075/bangumi/428735/points/mknm6id-1796148905426.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mknm6id-1796148905426.webp",
+      "lat": 35.718823,
+      "lng": 139.713444,
+      "location": "千登世步道桥",
+      "name": "千登世橋下明治通り",
+      "remark": "在千登世桥以南的路东往北拍明治通り的弯道",
+      "status_code": 1075,
+      "user_id": 5,
+      "zoom": 3
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mko9k7q",
+      "image_path": "/images/user/1075/bangumi/428735/points/mko9k7q-1796149708190.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mko9k7q-1796149708190.webp",
+      "lat": 35.718938,
+      "lng": 139.713473,
+      "location": "千登世步道桥",
+      "name": "千登世橋階段",
+      "remark": "在千登世桥北边路东的上下桥的楼梯由南向北俯拍",
+      "status_code": 1075,
+      "user_id": null,
+      "zoom": 12
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mkolyjq",
+      "image_path": "/images/user/1075/bangumi/428735/points/mkolyjq-1796150242913.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkolyjq-1796150242913.webp",
+      "lat": 35.71884,
+      "lng": 139.713457,
+      "location": "千登世步道桥",
+      "name": "千登世橋下",
+      "remark": "千登世桥南边桥下路东向北仰拍",
+      "status_code": 1075,
+      "user_id": null,
+      "zoom": 29
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mkown16",
+      "image_path": "/images/user/1075/bangumi/428735/points/mkown16-1796150790360.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkown16-1796150790360.webp",
+      "lat": 35.664911,
+      "lng": 139.524885,
+      "location": "演出场地",
+      "name": "京王アリーナTOKYO",
+      "remark": "MyGO曾经的演出场地",
+      "status_code": 1075,
+      "user_id": null,
+      "zoom": 249
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mkp350u",
+      "image_path": "/images/user/1075/bangumi/428735/points/mkp350u-1796151101488.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkp350u-1796151101488.webp",
+      "lat": 35.465122,
+      "lng": 139.630527,
+      "location": "演出场地",
+      "name": "Kアリーナ横浜",
+      "remark": "MyGO曾经的演出场地",
+      "status_code": 1075,
+      "user_id": null,
+      "zoom": 279
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mkp88vr",
+      "image_path": "/images/user/1075/bangumi/428735/points/mkp88vr-1796151291081.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkp88vr-1796151291081.webp",
+      "lat": 35.459898,
+      "lng": 139.626434,
+      "location": "演出场地",
+      "name": "KT Zepp 横浜",
+      "remark": "MyGO曾经的演出场地",
+      "status_code": 1075,
+      "user_id": null,
+      "zoom": 443
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mkpaz2a",
+      "image_path": "/images/user/1075/bangumi/428735/points/mkpaz2a-1796151466046.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkpaz2a-1796151466046.webp",
+      "lat": 35.456499,
+      "lng": 139.628517,
+      "location": "演出场地",
+      "name": "ぴあアリーナMM",
+      "remark": "MyGO曾经的演出场地",
+      "status_code": 1075,
+      "user_id": null,
+      "zoom": 311
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mkph4c5",
+      "image_path": "/images/user/1075/bangumi/428735/points/mkph4c5-1796152280175.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkph4c5-1796152280175.webp",
+      "lat": 35.732157,
+      "lng": 139.715552,
+      "location": "池袋东口",
+      "name": "イケバスHarezaいけぶくろ",
+      "remark": "池袋A店往北1个半路口，豊島区立中池袋公園东北，挨着电影院，路西，由东北方向往西南方向的站牌猫头鹰仰拍",
+      "status_code": 1075,
+      "user_id": null,
+      "zoom": 43
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mkpwsuw",
+      "image_path": "/images/user/1075/bangumi/428735/points/mkpwsuw-1796152506978.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkpwsuw-1796152506978.webp",
+      "lat": 35.72975,
+      "lng": 139.71497,
+      "location": "池袋东口",
+      "name": "サンシャイン60通り",
+      "remark": "在Round1保龄球馆旁边的SunShine60主路中央朝东北拍",
+      "status_code": 1075,
+      "user_id": null,
+      "zoom": 23
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mkqa6jm",
+      "image_path": "/images/user/1075/bangumi/428735/points/mkqa6jm-1796153103208.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkqa6jm-1796153103208.webp",
+      "lat": 35.729954,
+      "lng": 139.713113,
+      "location": "池袋东口",
+      "name": "タカセ 池袋本店",
+      "remark": "在面包店门的西北边顺着人行道方向朝东南边拍摄",
+      "status_code": 1075,
+      "user_id": null,
+      "zoom": 47
+    },
+    {
+      "ep_cut": "世点彩",
+      "id": "mkqhhrr",
+      "image_path": "/images/user/1075/bangumi/428735/points/mkqhhrr-1796153546103.webp",
+      "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkqhhrr-1796153546103.webp",
+      "lat": 35.72884,
+      "lng": 139.717965,
+      "location": "池袋东口",
+      "name": "サンシャインシティ西南",
+      "remark": "从标点位置向东北方向马路对面的SunShine City西南侧矮墙拍摄即可",
+      "status_code": 1075,
+      "user_id": null,
+      "zoom": 58
     }
   ],
-  "points_count": 467,
+  "points_count": 479,
   "rating": 7.9,
   "region": "豊島区",
   "short_name": "迷途之子!!!!!",

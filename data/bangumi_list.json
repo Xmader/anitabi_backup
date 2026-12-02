@@ -1,5 +1,19 @@
 [
   {
+    "id": 507820,
+    "title_cn": "大王饶命 第三季",
+    "title_jp": "大王饶命 第三季",
+    "title_en": "",
+    "region": "",
+    "type": "WEB",
+    "rating": 7,
+    "points_count": 30,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/32/ed/507820_nLOH8.jpg",
+    "bgm_id": null
+  },
+  {
     "id": 548156,
     "title_cn": "青之箱 第二季",
     "title_jp": "アオのハコ 第2期",
@@ -7,10 +21,108 @@
     "region": "",
     "type": "TV",
     "rating": 10,
-    "points_count": 175,
+    "points_count": 198,
     "center_lat": 0,
     "center_lng": 0,
     "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f1/6c/548156_8DHwB.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 428735,
+    "title_cn": "",
+    "title_jp": "BanG Dream! It's MyGO!!!!!",
+    "title_en": "BanG Dream! It's MyGO!!!!!",
+    "region": "豊島区",
+    "type": "TV",
+    "rating": 7.9,
+    "points_count": 479,
+    "center_lat": 35.730117,
+    "center_lng": 139.716309,
+    "cover_url": "https://w.junreimap.com/images/bangumi/428735.jpg",
+    "bgm_id": 41
+  },
+  {
+    "id": 208559,
+    "title_cn": "碧蓝航线",
+    "title_jp": "碧蓝航线",
+    "title_en": "",
+    "region": "",
+    "type": "游戏",
+    "rating": 6.6,
+    "points_count": 113,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/56/33/208559_6jzc1.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 287488,
+    "title_cn": "佐贺偶像是传奇 复仇",
+    "title_jp": "ゾンビランドサガ リベンジ",
+    "title_en": "",
+    "region": "佐賀県",
+    "type": "TV",
+    "rating": 7.7,
+    "points_count": 68,
+    "center_lat": 33.372977,
+    "center_lng": 130.185367,
+    "cover_url": "https://w.junreimap.com/images/bangumi/287488.jpg",
+    "bgm_id": 35451
+  },
+  {
+    "id": 252655,
+    "title_cn": "佐贺偶像是传奇",
+    "title_jp": "ゾンビランドサガ",
+    "title_en": "",
+    "region": "佐賀県",
+    "type": "TV",
+    "rating": 7.9,
+    "points_count": 101,
+    "center_lat": 33.283851,
+    "center_lng": 130.116254,
+    "cover_url": "https://w.junreimap.com/images/bangumi/252655.jpg",
+    "bgm_id": 12519
+  },
+  {
+    "id": 413567,
+    "title_cn": "保龄球少女！",
+    "title_jp": "Turkey!",
+    "title_en": "",
+    "region": "千曲市",
+    "type": "TV",
+    "rating": 6,
+    "points_count": 36,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bb/dc/413567_2h5kq.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 219200,
+    "title_cn": "擅长捉弄的高木同学",
+    "title_jp": "からかい上手の高木さん",
+    "title_en": "",
+    "region": "香川县",
+    "type": "TV",
+    "rating": 7.4,
+    "points_count": 154,
+    "center_lat": 34.510179,
+    "center_lng": 134.20335,
+    "cover_url": "https://w.junreimap.com/images/bangumi/219200.jpg",
+    "bgm_id": 21330
+  },
+  {
+    "id": 148099,
+    "title_cn": "刀剑神域 序列之争",
+    "title_jp": "劇場版 ソードアート・オンライン -オーディナル・スケール-",
+    "title_en": "",
+    "region": "",
+    "type": "剧场版",
+    "rating": 6.8,
+    "points_count": 89,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a7/db/148099_EPbSE.jpg",
     "bgm_id": null
   },
   {
@@ -54,34 +166,6 @@
     "center_lng": 136.213767,
     "cover_url": "https://w.junreimap.com/images/bangumi/160209.jpg",
     "bgm_id": null
-  },
-  {
-    "id": 287488,
-    "title_cn": "佐贺偶像是传奇 复仇",
-    "title_jp": "ゾンビランドサガ リベンジ",
-    "title_en": "",
-    "region": "佐贺县",
-    "type": "TV",
-    "rating": 7.7,
-    "points_count": 68,
-    "center_lat": 33.372977,
-    "center_lng": 130.185367,
-    "cover_url": "https://w.junreimap.com/images/bangumi/287488.jpg",
-    "bgm_id": 35451
-  },
-  {
-    "id": 252655,
-    "title_cn": "佐贺偶像是传奇",
-    "title_jp": "ゾンビランドサガ",
-    "title_en": "",
-    "region": "佐贺县",
-    "type": "TV",
-    "rating": 7.9,
-    "points_count": 101,
-    "center_lat": 33.283851,
-    "center_lng": 130.116254,
-    "cover_url": "https://w.junreimap.com/images/bangumi/252655.jpg",
-    "bgm_id": 12519
   },
   {
     "id": 467930,
@@ -504,20 +588,6 @@
     "bgm_id": 473
   },
   {
-    "id": 148099,
-    "title_cn": "刀剑神域 序列之争",
-    "title_jp": "劇場版 ソードアート・オンライン -オーディナル・スケール-",
-    "title_en": "",
-    "region": "",
-    "type": "剧场版",
-    "rating": 6.8,
-    "points_count": 89,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a7/db/148099_EPbSE.jpg",
-    "bgm_id": null
-  },
-  {
     "id": 604826,
     "title_cn": "超时空辉夜姬！",
     "title_jp": "超かぐや姫！",
@@ -852,20 +922,6 @@
     "center_lng": 121.843829,
     "cover_url": "https://w.junreimap.com/images/bangumi/311.jpg",
     "bgm_id": null
-  },
-  {
-    "id": 219200,
-    "title_cn": "擅长捉弄的高木同学",
-    "title_jp": "からかい上手の高木さん",
-    "title_en": "",
-    "region": "香川县",
-    "type": "TV",
-    "rating": 7.4,
-    "points_count": 154,
-    "center_lat": 34.510179,
-    "center_lng": 134.20335,
-    "cover_url": "https://w.junreimap.com/images/bangumi/219200.jpg",
-    "bgm_id": 21330
   },
   {
     "id": 65659,
@@ -1526,20 +1582,6 @@
     "bgm_id": 1963
   },
   {
-    "id": 208559,
-    "title_cn": "碧蓝航线",
-    "title_jp": "碧蓝航线",
-    "title_en": "",
-    "region": "",
-    "type": "游戏",
-    "rating": 6.6,
-    "points_count": 111,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/56/33/208559_6jzc1.jpg",
-    "bgm_id": null
-  },
-  {
     "id": 570583,
     "title_cn": "Grow Up Show ～向日葵马戏团～",
     "title_jp": "グロウアップショウ ～ひまわりのサーカス団～",
@@ -1986,20 +2028,6 @@
     "center_lng": 139.712643,
     "cover_url": "https://w.junreimap.com/images/bangumi/454684.jpg",
     "bgm_id": 445
-  },
-  {
-    "id": 428735,
-    "title_cn": "",
-    "title_jp": "BanG Dream! It's MyGO!!!!!",
-    "title_en": "BanG Dream! It's MyGO!!!!!",
-    "region": "豊島区",
-    "type": "TV",
-    "rating": 7.9,
-    "points_count": 467,
-    "center_lat": 35.730117,
-    "center_lng": 139.716309,
-    "cover_url": "https://w.junreimap.com/images/bangumi/428735.jpg",
-    "bgm_id": 41
   },
   {
     "id": 278826,
@@ -8244,20 +8272,6 @@
     "center_lng": 139.712302,
     "cover_url": "https://w.junreimap.com/images/bangumi/100403.jpg",
     "bgm_id": 1159
-  },
-  {
-    "id": 413567,
-    "title_cn": "保龄球少女！",
-    "title_jp": "Turkey!",
-    "title_en": "",
-    "region": "千曲市",
-    "type": "TV",
-    "rating": 6,
-    "points_count": 36,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bb/dc/413567_2h5kq.jpg",
-    "bgm_id": null
   },
   {
     "id": 1941,

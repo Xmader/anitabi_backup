@@ -2219,6 +2219,46 @@
         "remark": "让巴尔号战列舰的船锚陈列于其外的草坪上\n"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          10.7243,
+          59.908485
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 208559,
+        "bangumi_title": "碧蓝航线",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/1073/bangumi/208559/points/mk4jea0-1796117126955.webp",
+        "location": "铁血",
+        "point_id": "mk4jea0",
+        "point_name": "German cruiser \" Blücher\" anchor",
+        "remark": "布吕歇尔号的两个船锚，其中一个在阿克尔码头（Aker Brygge）展示，另一个在德勒巴克（Drøbak）。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          5.631412,
+          58.89772
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 208559,
+        "bangumi_title": "碧蓝航线",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/1073/bangumi/208559/points/mk6dzvt-1796119643204.webp",
+        "location": "铁血",
+        "point_id": "mk6dzvt",
+        "point_name": "Flyhistorisk museum Sola",
+        "remark": "一架Arado Ar 196A-2水上侦察机残骸存于斯塔万格的航空史博物馆，于1940年4月随布吕歇尔号一同沉没，1994年打捞"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

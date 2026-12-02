@@ -1339,7 +1339,7 @@
       "remark": "格奈森瑙号战列舰的一门主炮，在被解除武装后用作岸防炮",
       "status_code": 2212,
       "user_id": 987743,
-      "zoom": 436677
+      "zoom": 436212
     },
     {
       "ep_cut": "",
@@ -1564,9 +1564,37 @@
       "status_code": 2212,
       "user_id": 270121,
       "zoom": 169736
+    },
+    {
+      "ep_cut": "",
+      "id": "mk4jea0",
+      "image_path": "/images/user/1073/bangumi/208559/points/mk4jea0-1796117126955.webp",
+      "image_url": "https://w.junreimap.com/images/user/1073/bangumi/208559/points/mk4jea0-1796117126955.webp",
+      "lat": 59.908485,
+      "lng": 10.7243,
+      "location": "铁血",
+      "name": "German cruiser \" Blücher\" anchor",
+      "remark": "布吕歇尔号的两个船锚，其中一个在阿克尔码头（Aker Brygge）展示，另一个在德勒巴克（Drøbak）。",
+      "status_code": 1073,
+      "user_id": null,
+      "zoom": 2870
+    },
+    {
+      "ep_cut": "",
+      "id": "mk6dzvt",
+      "image_path": "/images/user/1073/bangumi/208559/points/mk6dzvt-1796119643204.webp",
+      "image_url": "https://w.junreimap.com/images/user/1073/bangumi/208559/points/mk6dzvt-1796119643204.webp",
+      "lat": 58.89772,
+      "lng": 5.631412,
+      "location": "铁血",
+      "name": "Flyhistorisk museum Sola",
+      "remark": "一架Arado Ar 196A-2水上侦察机残骸存于斯塔万格的航空史博物馆，于1940年4月随布吕歇尔号一同沉没，1994年打捞",
+      "status_code": 1073,
+      "user_id": null,
+      "zoom": 579192
     }
   ],
-  "points_count": 111,
+  "points_count": 113,
   "rating": 6.6,
   "region": "",
   "short_name": "",

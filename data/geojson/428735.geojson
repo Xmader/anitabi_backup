@@ -9339,6 +9339,246 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.76943,
+          35.545646
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkn2t61-1796147875867.webp",
+        "location": "羽田国际机场",
+        "point_id": "mkn2t61",
+        "point_name": "第3ターミナル 展望デッキ",
+        "remark": "实际探访后发现几个展板和围栏还有灯没有能完美还原的，估计取材到成品MV之间有可能变动，只能拍一个最接近的"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.713444,
+          35.718823
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mknm6id-1796148905426.webp",
+        "location": "千登世步道桥",
+        "point_id": "mknm6id",
+        "point_name": "千登世橋下明治通り",
+        "remark": "在千登世桥以南的路东往北拍明治通り的弯道"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.713473,
+          35.718938
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mko9k7q-1796149708190.webp",
+        "location": "千登世步道桥",
+        "point_id": "mko9k7q",
+        "point_name": "千登世橋階段",
+        "remark": "在千登世桥北边路东的上下桥的楼梯由南向北俯拍"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.713457,
+          35.71884
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkolyjq-1796150242913.webp",
+        "location": "千登世步道桥",
+        "point_id": "mkolyjq",
+        "point_name": "千登世橋下",
+        "remark": "千登世桥南边桥下路东向北仰拍"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.524885,
+          35.664911
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkown16-1796150790360.webp",
+        "location": "演出场地",
+        "point_id": "mkown16",
+        "point_name": "京王アリーナTOKYO",
+        "remark": "MyGO曾经的演出场地"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.630527,
+          35.465122
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkp350u-1796151101488.webp",
+        "location": "演出场地",
+        "point_id": "mkp350u",
+        "point_name": "Kアリーナ横浜",
+        "remark": "MyGO曾经的演出场地"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.626434,
+          35.459898
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkp88vr-1796151291081.webp",
+        "location": "演出场地",
+        "point_id": "mkp88vr",
+        "point_name": "KT Zepp 横浜",
+        "remark": "MyGO曾经的演出场地"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.628517,
+          35.456499
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkpaz2a-1796151466046.webp",
+        "location": "演出场地",
+        "point_id": "mkpaz2a",
+        "point_name": "ぴあアリーナMM",
+        "remark": "MyGO曾经的演出场地"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.715552,
+          35.732157
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkph4c5-1796152280175.webp",
+        "location": "池袋东口",
+        "point_id": "mkph4c5",
+        "point_name": "イケバスHarezaいけぶくろ",
+        "remark": "池袋A店往北1个半路口，豊島区立中池袋公園东北，挨着电影院，路西，由东北方向往西南方向的站牌猫头鹰仰拍"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.71497,
+          35.72975
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkpwsuw-1796152506978.webp",
+        "location": "池袋东口",
+        "point_id": "mkpwsuw",
+        "point_name": "サンシャイン60通り",
+        "remark": "在Round1保龄球馆旁边的SunShine60主路中央朝东北拍"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.713113,
+          35.729954
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkqa6jm-1796153103208.webp",
+        "location": "池袋东口",
+        "point_id": "mkqa6jm",
+        "point_name": "タカセ 池袋本店",
+        "remark": "在面包店门的西北边顺着人行道方向朝东南边拍摄"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.717965,
+          35.72884
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 428735,
+        "bangumi_title": "BanG Dream! It's MyGO!!!!!",
+        "ep_cut": "世点彩",
+        "image_url": "https://w.junreimap.com/images/user/1075/bangumi/428735/points/mkqhhrr-1796153546103.webp",
+        "location": "池袋东口",
+        "point_id": "mkqhhrr",
+        "point_name": "サンシャインシティ西南",
+        "remark": "从标点位置向东北方向马路对面的SunShine City西南侧矮墙拍摄即可"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
