@@ -5819,6 +5819,26 @@
         "remark": "堵人第二视角"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.854541,
+          35.638516
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 583729,
+        "bangumi_title": "BanG Dream! YUME∞MITA",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/1bbca162-577d-47dc-95b9-166e8f0c97a8/uploads/834f19eaf70bf549a3fb453580eeae3fb5f772ce6a9f792216a277b95e95b166.jpg",
+        "location": "",
+        "point_id": "117c1ef5-0faa-56ea-bd71-c11a628d441c",
+        "point_name": "第10话 封面",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

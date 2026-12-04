@@ -6323,7 +6323,7 @@
       "remark": "是私人住宅，请文明巡礼，不要进入私有地，不要影响到住户",
       "status_code": 1093,
       "user_id": 11,
-      "zoom": 12
+      "zoom": 7
     },
     {
       "ep_cut": 10,
@@ -6449,7 +6449,7 @@
       "remark": "是私人住宅，请文明巡礼，不要进入私有地，不要影响到住户",
       "status_code": 1093,
       "user_id": 11,
-      "zoom": 4431
+      "zoom": 6
     },
     {
       "ep_cut": 10,
@@ -9684,9 +9684,51 @@
       "status_code": 1111,
       "user_id": 1207,
       "zoom": 2884
+    },
+    {
+      "ep_cut": "",
+      "id": "mlrn6uv",
+      "image_path": "/images/user/202a203e-73d3-4d83-ab5e-84d20e8575bc/bangumi/431767/points/mlrn6uv-1796215846698.webp",
+      "image_url": "https://w.junreimap.com/images/user/202a203e-73d3-4d83-ab5e-84d20e8575bc/bangumi/431767/points/mlrn6uv-1796215846698.webp",
+      "lat": 32.852249,
+      "lng": 130.774154,
+      "location": "",
+      "name": "井芹老家",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 2
+    },
+    {
+      "ep_cut": "",
+      "id": "mlrr06z",
+      "image_path": "/images/user/202a203e-73d3-4d83-ab5e-84d20e8575bc/bangumi/431767/points/mlrr06z-1796215971423.webp",
+      "image_url": "https://w.junreimap.com/images/user/202a203e-73d3-4d83-ab5e-84d20e8575bc/bangumi/431767/points/mlrr06z-1796215971423.webp",
+      "lat": 32.852233,
+      "lng": 130.774153,
+      "location": "",
+      "name": "井芹老家",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 0
+    },
+    {
+      "ep_cut": "",
+      "id": "mlrrk7r",
+      "image_path": "/images/user/202a203e-73d3-4d83-ab5e-84d20e8575bc/bangumi/431767/points/mlrrk7r-1796215994376.webp",
+      "image_url": "https://w.junreimap.com/images/user/202a203e-73d3-4d83-ab5e-84d20e8575bc/bangumi/431767/points/mlrrk7r-1796215994376.webp",
+      "lat": 32.852233,
+      "lng": 130.774153,
+      "location": "",
+      "name": "井芹老家",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 5998
     }
   ],
-  "points_count": 691,
+  "points_count": 694,
   "rating": 7.6,
   "region": "川崎市",
   "short_name": "",

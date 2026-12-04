@@ -402,9 +402,37 @@
       "status_code": 0,
       "user_id": null,
       "zoom": 26850
+    },
+    {
+      "ep_cut": "EP28",
+      "id": "mgy7y5e",
+      "image_path": "/images/user/104e6292-7fd2-4df5-9fc8-001f87e21348/bangumi/599997/points/mgy7y5e-1795924862013.webp",
+      "image_url": "https://w.junreimap.com/images/user/104e6292-7fd2-4df5-9fc8-001f87e21348/bangumi/599997/points/mgy7y5e-1795924862013.webp",
+      "lat": 35.004464,
+      "lng": 135.769058,
+      "location": "",
+      "name": "河原町 OPA",
+      "remark": "三楼扶梯的里侧。\n受日网巡礼记录启发，缩小范围后寻得。",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 39
+    },
+    {
+      "ep_cut": "EP28",
+      "id": "mgyueic",
+      "image_path": "/images/user/104e6292-7fd2-4df5-9fc8-001f87e21348/bangumi/599997/points/mgyueic-1795925563297.webp",
+      "image_url": "https://w.junreimap.com/images/user/104e6292-7fd2-4df5-9fc8-001f87e21348/bangumi/599997/points/mgyueic-1795925563297.webp",
+      "lat": 35.004328,
+      "lng": 135.769375,
+      "location": "",
+      "name": "河原町 OPA",
+      "remark": "受日网巡礼记录启发，缩小搜索范围和寻得。",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 61
     }
   ],
-  "points_count": 28,
+  "points_count": 30,
   "rating": 7.5,
   "region": "京丹波町",
   "short_name": "",

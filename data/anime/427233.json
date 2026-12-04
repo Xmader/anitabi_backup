@@ -214,7 +214,7 @@
       "image_url": "https://w.junreimap.com/images/user/2090/bangumi/427233/points/p14djswdb-1728758890267.jpg",
       "lat": 34.669143,
       "lng": 135.202788,
-      "location": "兵库县神户市",
+      "location": "兵库县神户市 神户学院大学港岛第1校区Cafeteria BREATH",
       "name": "Cafeteria BREATH",
       "remark": "",
       "status_code": 2090,
@@ -256,7 +256,7 @@
       "image_url": "https://w.junreimap.com/images/user/2090/bangumi/427233/points/p14e9mx1j-1728758935652.jpg",
       "lat": 34.669145,
       "lng": 135.202787,
-      "location": "兵库县神户市",
+      "location": "兵库县神户市 神户学院大学港岛第1校区Cafeteria BREATH",
       "name": "Cafeteria BREATH",
       "remark": "",
       "status_code": 2090,
@@ -270,7 +270,7 @@
       "image_url": "https://w.junreimap.com/images/user/2090/bangumi/427233/points/p14evul3t-1728758982220.jpg",
       "lat": 34.669138,
       "lng": 135.202802,
-      "location": "兵库县神户市",
+      "location": "兵库县神户市 神户学院大学港岛第1校区Cafeteria BREATH",
       "name": "Cafeteria BREATH",
       "remark": "",
       "status_code": 2090,
@@ -358,7 +358,7 @@
       "name": "ThePeninsula东京 客房",
       "remark": "图11",
       "status_code": 2090,
-      "user_id": 211175,
+      "user_id": 20461,
       "zoom": 88
     },
     {
@@ -998,7 +998,7 @@
       "image_url": "https://w.junreimap.com/images/user/2090/bangumi/427233/points/p1901b7ge-1728768967454.jpg",
       "lat": 34.669136,
       "lng": 135.20279,
-      "location": "兵库县神户市",
+      "location": "兵库县神户市 神户学院大学港岛第1校区Cafeteria BREATH",
       "name": "Cafeteria BREATH",
       "remark": "",
       "status_code": 2090,
@@ -1044,7 +1044,7 @@
       "name": "日本环球影城公园大酒店",
       "remark": "",
       "status_code": 2090,
-      "user_id": 26066,
+      "user_id": 18639,
       "zoom": 258
     },
     {
@@ -1119,6 +1119,20 @@
     },
     {
       "ep_cut": 2,
+      "id": "mml7fh9",
+      "image_path": "/images/points/427233/mml7fh9_1796265444178.webp",
+      "image_url": "https://w.junreimap.com/images/points/427233/mml7fh9_1796265444178.webp",
+      "lat": 35.705089,
+      "lng": 139.578902,
+      "location": "东京都武藏野市",
+      "name": "Cocomaru Theater Café",
+      "remark": "",
+      "status_code": "2090",
+      "user_id": 20461,
+      "zoom": 144
+    },
+    {
+      "ep_cut": 2,
       "id": "p19jgneqo",
       "image_path": "/images/user/2090/bangumi/427233/points/p19jgneqo-1728770128029.jpg",
       "image_url": "https://w.junreimap.com/images/user/2090/bangumi/427233/points/p19jgneqo-1728770128029.jpg",
@@ -1144,14 +1158,28 @@
       "status_code": 2090,
       "user_id": 1,
       "zoom": 4
+    },
+    {
+      "ep_cut": 2,
+      "id": "mmknf8v",
+      "image_path": "/images/points/427233/mmknf8v_1796264707034.webp",
+      "image_url": "https://w.junreimap.com/images/points/427233/mmknf8v_1796264707034.webp",
+      "lat": 34.729496,
+      "lng": 135.281362,
+      "location": "兵库县神户市 本山北町公园",
+      "name": "本山北町公园东侧的铁路道口",
+      "remark": "",
+      "status_code": "2090",
+      "user_id": 10997,
+      "zoom": 3339
     }
   ],
-  "points_count": 81,
+  "points_count": 83,
   "rating": 6.7,
   "region": "桑名市",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/427233_100_76.webp?v=hphv5",
+    "/images/ptheme/427233_100_76.webp?v=hto4e",
     [
       "p12dl5cfo",
       "p12fx40kw",
@@ -1232,10 +1260,12 @@
       "p19ar7w7b",
       "p19c009p6",
       "p19dnklla",
+      "mml7fh9",
       "p19jgneqo",
-      "p19mzdwqp"
+      "p19mzdwqp",
+      "mmknf8v"
     ],
-    1784581511257,
+    1796265496311,
     100,
     76
   ],

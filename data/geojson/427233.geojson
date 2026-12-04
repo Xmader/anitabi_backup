@@ -293,7 +293,7 @@
         "bangumi_title": "五等分的新娘∽",
         "ep_cut": 1,
         "image_url": "https://w.junreimap.com/images/user/2090/bangumi/427233/points/p14djswdb-1728758890267.jpg",
-        "location": "兵库县神户市",
+        "location": "兵库县神户市 神户学院大学港岛第1校区Cafeteria BREATH",
         "point_id": "p14djswdb",
         "point_name": "Cafeteria BREATH",
         "remark": ""
@@ -353,7 +353,7 @@
         "bangumi_title": "五等分的新娘∽",
         "ep_cut": 1,
         "image_url": "https://w.junreimap.com/images/user/2090/bangumi/427233/points/p14e9mx1j-1728758935652.jpg",
-        "location": "兵库县神户市",
+        "location": "兵库县神户市 神户学院大学港岛第1校区Cafeteria BREATH",
         "point_id": "p14e9mx1j",
         "point_name": "Cafeteria BREATH",
         "remark": ""
@@ -373,7 +373,7 @@
         "bangumi_title": "五等分的新娘∽",
         "ep_cut": 1,
         "image_url": "https://w.junreimap.com/images/user/2090/bangumi/427233/points/p14evul3t-1728758982220.jpg",
-        "location": "兵库县神户市",
+        "location": "兵库县神户市 神户学院大学港岛第1校区Cafeteria BREATH",
         "point_id": "p14evul3t",
         "point_name": "Cafeteria BREATH",
         "remark": ""
@@ -1413,7 +1413,7 @@
         "bangumi_title": "五等分的新娘∽",
         "ep_cut": 2,
         "image_url": "https://w.junreimap.com/images/user/2090/bangumi/427233/points/p1901b7ge-1728768967454.jpg",
-        "location": "兵库县神户市",
+        "location": "兵库县神户市 神户学院大学港岛第1校区Cafeteria BREATH",
         "point_id": "p1901b7ge",
         "point_name": "Cafeteria BREATH",
         "remark": ""
@@ -1583,6 +1583,26 @@
     {
       "geometry": {
         "coordinates": [
+          139.578902,
+          35.705089
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 427233,
+        "bangumi_title": "五等分的新娘∽",
+        "ep_cut": 2,
+        "image_url": "https://w.junreimap.com/images/points/427233/mml7fh9_1796265444178.webp",
+        "location": "东京都武藏野市",
+        "point_id": "mml7fh9",
+        "point_name": "Cocomaru Theater Café",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           136.733796,
           35.029874
         ],
@@ -1616,6 +1636,26 @@
         "location": "爱知县名古屋市",
         "point_id": "p19mzdwqp",
         "point_name": "ザ・​ライオンズミッドキャピタルタワー",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.281362,
+          34.729496
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 427233,
+        "bangumi_title": "五等分的新娘∽",
+        "ep_cut": 2,
+        "image_url": "https://w.junreimap.com/images/points/427233/mmknf8v_1796264707034.webp",
+        "location": "兵库县神户市 本山北町公园",
+        "point_id": "mmknf8v",
+        "point_name": "本山北町公园东侧的铁路道口",
         "remark": ""
       },
       "type": "Feature"

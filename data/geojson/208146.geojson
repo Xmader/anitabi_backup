@@ -11719,6 +11719,26 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.811168,
+          35.342299
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 208146,
+        "bangumi_title": "五等分的新娘",
+        "ep_cut": "",
+        "image_url": "",
+        "location": "",
+        "point_id": "mmjwqyx",
+        "point_name": "DouzeAvril",
+        "remark": "应该是风哥打工的蛋糕店的原型。这地方涉及的分镜有亿点多，先放个点在这里等后面有空慢慢修吧。。。"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

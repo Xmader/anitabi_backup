@@ -559,6 +559,46 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.769058,
+          35.004464
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 599997,
+        "bangumi_title": "二人巴士",
+        "ep_cut": "EP28",
+        "image_url": "https://w.junreimap.com/images/user/104e6292-7fd2-4df5-9fc8-001f87e21348/bangumi/599997/points/mgy7y5e-1795924862013.webp",
+        "location": "",
+        "point_id": "mgy7y5e",
+        "point_name": "河原町 OPA",
+        "remark": "三楼扶梯的里侧。\n受日网巡礼记录启发，缩小范围后寻得。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.769375,
+          35.004328
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 599997,
+        "bangumi_title": "二人巴士",
+        "ep_cut": "EP28",
+        "image_url": "https://w.junreimap.com/images/user/104e6292-7fd2-4df5-9fc8-001f87e21348/bangumi/599997/points/mgyueic-1795925563297.webp",
+        "location": "",
+        "point_id": "mgyueic",
+        "point_name": "河原町 OPA",
+        "remark": "受日网巡礼记录启发，缩小搜索范围和寻得。"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

@@ -13819,6 +13819,66 @@
         "remark": "ガールズバンドクライ×住𠮷 コラボ決定"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          130.774154,
+          32.852249
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 431767,
+        "bangumi_title": "哭泣少女乐队",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/202a203e-73d3-4d83-ab5e-84d20e8575bc/bangumi/431767/points/mlrn6uv-1796215846698.webp",
+        "location": "",
+        "point_id": "mlrn6uv",
+        "point_name": "井芹老家",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          130.774153,
+          32.852233
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 431767,
+        "bangumi_title": "哭泣少女乐队",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/202a203e-73d3-4d83-ab5e-84d20e8575bc/bangumi/431767/points/mlrr06z-1796215971423.webp",
+        "location": "",
+        "point_id": "mlrr06z",
+        "point_name": "井芹老家",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          130.774153,
+          32.852233
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 431767,
+        "bangumi_title": "哭泣少女乐队",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/202a203e-73d3-4d83-ab5e-84d20e8575bc/bangumi/431767/points/mlrrk7r-1796215994376.webp",
+        "location": "",
+        "point_id": "mlrrk7r",
+        "point_name": "井芹老家",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
