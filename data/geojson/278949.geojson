@@ -343,6 +343,46 @@
     {
       "geometry": {
         "coordinates": [
+          139.724628,
+          35.671371
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/278949/moqir6i_1796395352279.webp",
+        "location": "青山一丁目",
+        "point_id": "moqir6i",
+        "point_name": "歩道橋",
+        "remark": "游戏中用于过场动画。现实中从十字路口处拍摄这里效果较好"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.724815,
+          35.671559
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/278949/moqeqex_1796395123235.webp",
+        "location": "青山一丁目",
+        "point_id": "moqeqex",
+        "point_name": "お食事処 asatte 青山一丁目店",
+        "remark": "过场动画里鸭志田把杏接走的地方。游戏制作时期是“紫金飯店(丼専門) 青山店”，疫情前后闭店。解包可发现这里的店名叫“E bunsan oranyaroka”。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           139.724577,
           35.671968
         ],
@@ -356,7 +396,7 @@
         "location": "青山一丁目",
         "point_id": "4qvg117",
         "point_name": "赤坂消防署発祥之地碑",
-        "remark": "Joker背后的大圆球。实际位于大厦南侧的绿地，是一个“又方又圆”的小型雕塑"
+        "remark": "Joker背后的大圆球。实际位于大厦南侧的绿地，是一个“又方又圆”的小型雕塑。解包可发现这个雕像的名字叫“嘆きの玉”，是FC女神转生2的彩蛋。"
       },
       "type": "Feature"
     },
@@ -377,6 +417,26 @@
         "point_id": "mxjmquz3u",
         "point_name": "港区立青葉公園",
         "remark": "通过对比周边环境可知，游戏中的秀尽学园在现实中位于青叶公园的位置。也是剧情里出现的学校附近的小公园。附近为普通民宅，请不要造成困扰"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.724166,
+          35.673067
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 278949,
+        "bangumi_title": "女神异闻录5 皇家版",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/278949/moprglq_1796394653609.webp",
+        "location": "青山一丁目",
+        "point_id": "moprglq",
+        "point_name": "赤坂警察署 青山一丁目交番",
+        "remark": "游戏中被搬到了十字路口南边。"
       },
       "type": "Feature"
     },

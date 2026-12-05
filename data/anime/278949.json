@@ -246,8 +246,36 @@
       "name": "銀座線 青山一丁目",
       "remark": "",
       "status_code": 0,
-      "user_id": 119,
-      "zoom": 119
+      "user_id": 34,
+      "zoom": 35
+    },
+    {
+      "ep_cut": "",
+      "id": "moqir6i",
+      "image_path": "/images/points/278949/moqir6i_1796395352279.webp",
+      "image_url": "https://w.junreimap.com/images/points/278949/moqir6i_1796395352279.webp",
+      "lat": 35.671371,
+      "lng": 139.724628,
+      "location": "青山一丁目",
+      "name": "歩道橋",
+      "remark": "游戏中用于过场动画。现实中从十字路口处拍摄这里效果较好",
+      "status_code": "2195",
+      "user_id": 29,
+      "zoom": 30
+    },
+    {
+      "ep_cut": "",
+      "id": "moqeqex",
+      "image_path": "/images/points/278949/moqeqex_1796395123235.webp",
+      "image_url": "https://w.junreimap.com/images/points/278949/moqeqex_1796395123235.webp",
+      "lat": 35.671559,
+      "lng": 139.724815,
+      "location": "青山一丁目",
+      "name": "お食事処 asatte 青山一丁目店",
+      "remark": "过场动画里鸭志田把杏接走的地方。游戏制作时期是“紫金飯店(丼専門) 青山店”，疫情前后闭店。解包可发现这里的店名叫“E bunsan oranyaroka”。",
+      "status_code": "2195",
+      "user_id": 29,
+      "zoom": 53
     },
     {
       "ep_cut": "",
@@ -258,9 +286,9 @@
       "lng": 139.724577,
       "location": "青山一丁目",
       "name": "赤坂消防署発祥之地碑",
-      "remark": "Joker背后的大圆球。实际位于大厦南侧的绿地，是一个“又方又圆”的小型雕塑",
+      "remark": "Joker背后的大圆球。实际位于大厦南侧的绿地，是一个“又方又圆”的小型雕塑。解包可发现这个雕像的名字叫“嘆きの玉”，是FC女神转生2的彩蛋。",
       "status_code": 2195,
-      "user_id": 119,
+      "user_id": 53,
       "zoom": 121
     },
     {
@@ -274,8 +302,22 @@
       "name": "港区立青葉公園",
       "remark": "通过对比周边环境可知，游戏中的秀尽学园在现实中位于青叶公园的位置。也是剧情里出现的学校附近的小公园。附近为普通民宅，请不要造成困扰",
       "status_code": 0,
-      "user_id": 120,
-      "zoom": 440
+      "user_id": 64,
+      "zoom": 251
+    },
+    {
+      "ep_cut": "",
+      "id": "moprglq",
+      "image_path": "/images/points/278949/moprglq_1796394653609.webp",
+      "image_url": "https://w.junreimap.com/images/points/278949/moprglq_1796394653609.webp",
+      "lat": 35.673067,
+      "lng": 139.724166,
+      "location": "青山一丁目",
+      "name": "赤坂警察署 青山一丁目交番",
+      "remark": "游戏中被搬到了十字路口南边。",
+      "status_code": "2195",
+      "user_id": 34,
+      "zoom": 522
     },
     {
       "ep_cut": "",
@@ -1062,12 +1104,12 @@
       "zoom": 29558
     }
   ],
-  "points_count": 75,
+  "points_count": 78,
   "rating": 8.5,
   "region": "东京都",
   "short_name": "女神异闻录5",
   "theme_meta": [
-    "/images/ptheme/278949_100_76.webp?v=htlc5",
+    "/images/ptheme/278949_100_76.webp?v=htpsk",
     [
       "kqig88e03",
       "mfixn62",
@@ -1086,8 +1128,10 @@
       "14tz0ze",
       "14u4oe7",
       "4qvpjdq",
+      "moqeqex",
       "4qvg117",
       "mxjmquz3u",
+      "moprglq",
       "njf2dtftb",
       "14w1rpf",
       "a7j1y7n",
@@ -1144,7 +1188,7 @@
       "4qxzc4n",
       "f3bsd1b"
     ],
-    1796048945516,
+    1796395489949,
     100,
     76
   ],

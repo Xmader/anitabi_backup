@@ -5839,6 +5839,26 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.857984,
+          35.639305
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 583729,
+        "bangumi_title": "BanG Dream! YUME∞MITA",
+        "ep_cut": "10",
+        "image_url": "https://w.junreimap.com/images/user/1bbca162-577d-47dc-95b9-166e8f0c97a8/uploads/a65c797959b6bd02035e107605c03d771cae2b1d33908e5eea480f630ef78bd5.jpg",
+        "location": "",
+        "point_id": "6f4f5a10-2dee-5448-828d-ff65130954c7",
+        "point_name": "葛西渚橋",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

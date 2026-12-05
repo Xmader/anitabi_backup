@@ -1,5 +1,33 @@
 [
   {
+    "id": 278949,
+    "title_cn": "女神异闻录5 皇家版",
+    "title_jp": "ペルソナ5 ザ・ロイヤル",
+    "title_en": "Persona 5 Royal",
+    "region": "东京都",
+    "type": "游戏",
+    "rating": 8.5,
+    "points_count": 78,
+    "center_lat": 35.646944,
+    "center_lng": 139.672524,
+    "cover_url": "https://w.junreimap.com/images/bangumi/278949.jpg",
+    "bgm_id": 1045
+  },
+  {
+    "id": 583729,
+    "title_cn": "BanG Dream! YUME∞MITA",
+    "title_jp": "BanG Dream! ゆめ∞みた",
+    "title_en": "BanG Dream! YUME∞MITA",
+    "region": "千代田区",
+    "type": "TV",
+    "rating": 4.8,
+    "points_count": 293,
+    "center_lat": 35.702393,
+    "center_lng": 139.77221,
+    "cover_url": "https://w.junreimap.com/images/bangumi/583729.jpg",
+    "bgm_id": 2198
+  },
+  {
     "id": 293133,
     "title_cn": "随兴旅 -That's Journey-",
     "title_jp": "ざつ旅-That's Journey-",
@@ -12,20 +40,6 @@
     "center_lng": 0,
     "cover_url": "https://w.junreimap.com/images/bangumi/293133_fbzzy84.jpg",
     "bgm_id": null
-  },
-  {
-    "id": 583729,
-    "title_cn": "BanG Dream! YUME∞MITA",
-    "title_jp": "BanG Dream! ゆめ∞みた",
-    "title_en": "BanG Dream! YUME∞MITA",
-    "region": "千代田区",
-    "type": "TV",
-    "rating": 4.8,
-    "points_count": 292,
-    "center_lat": 35.702393,
-    "center_lng": 139.77221,
-    "cover_url": "https://w.junreimap.com/images/bangumi/583729.jpg",
-    "bgm_id": 2198
   },
   {
     "id": 599997,
@@ -208,20 +222,6 @@
     "center_lng": 0,
     "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a7/db/148099_EPbSE.jpg",
     "bgm_id": null
-  },
-  {
-    "id": 278949,
-    "title_cn": "女神异闻录5 皇家版",
-    "title_jp": "ペルソナ5 ザ・ロイヤル",
-    "title_en": "Persona 5 Royal",
-    "region": "东京都",
-    "type": "游戏",
-    "rating": 8.5,
-    "points_count": 75,
-    "center_lat": 35.646944,
-    "center_lng": 139.672524,
-    "cover_url": "https://w.junreimap.com/images/bangumi/278949.jpg",
-    "bgm_id": 1045
   },
   {
     "id": 363172,
