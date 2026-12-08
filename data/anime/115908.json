@@ -6001,7 +6001,7 @@
       "remark": "",
       "status_code": 1000,
       "user_id": 27,
-      "zoom": 20
+      "zoom": 19
     },
     {
       "ep_cut": 5,
@@ -8158,9 +8158,23 @@
       "status_code": 0,
       "user_id": null,
       "zoom": 30
+    },
+    {
+      "ep_cut": 5,
+      "id": "mr6vbmz",
+      "image_path": "/images/user/61b9d2d6-4035-484b-813a-aa90edb55357/bangumi/115908/points/mr6vbmz-1796543789532.webp",
+      "image_url": "https://w.junreimap.com/images/user/61b9d2d6-4035-484b-813a-aa90edb55357/bangumi/115908/points/mr6vbmz-1796543789532.webp",
+      "lat": 34.870733,
+      "lng": 135.805249,
+      "location": "",
+      "name": "京都府立山城综合运动公园田径赛场",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 16
     }
   ],
-  "points_count": 582,
+  "points_count": 583,
   "rating": 8.3,
   "region": "宇治市",
   "short_name": "京吹",

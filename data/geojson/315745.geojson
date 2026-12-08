@@ -119,6 +119,26 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.483984,
+          35.306485
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 315745,
+        "bangumi_title": "租借女友 2期",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/62edf936-ef9c-4af0-80c1-fbe0f23a84b8/bangumi/315745/points/mramcws-1796550059370.webp",
+        "location": "",
+        "point_id": "mramcws",
+        "point_name": "片瀨東濱海水浴場",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

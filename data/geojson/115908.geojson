@@ -11639,6 +11639,26 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.805249,
+          34.870733
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 115908,
+        "bangumi_title": "吹响吧！上低音号",
+        "ep_cut": 5,
+        "image_url": "https://w.junreimap.com/images/user/61b9d2d6-4035-484b-813a-aa90edb55357/bangumi/115908/points/mr6vbmz-1796543789532.webp",
+        "location": "",
+        "point_id": "mr6vbmz",
+        "point_name": "京都府立山城综合运动公园田径赛场",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

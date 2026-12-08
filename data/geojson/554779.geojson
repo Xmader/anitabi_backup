@@ -32,10 +32,10 @@
         "bangumi_id": 554779,
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 5,
-        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/554779/points/lf0jkhc-1793630723108.webp",
+        "image_url": "https://w.junreimap.com/images/points/554779/lf0jkhc_1796648321501.jpg",
         "location": "",
         "point_id": "lf0jkhc",
-        "point_name": "下高井戸駅",
+        "point_name": "改札",
         "remark": ""
       },
       "type": "Feature"
@@ -52,7 +52,7 @@
         "bangumi_id": 554779,
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 5,
-        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/554779/points/lf0jl6d-1793630711319.webp",
+        "image_url": "https://w.junreimap.com/images/points/554779/lf0jl6d_1796648363028.jpg",
         "location": "",
         "point_id": "lf0jl6d",
         "point_name": "下高井戸駅",
@@ -75,7 +75,7 @@
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/554779/points/lf0jn6u-1793630717553.webp",
         "location": "",
         "point_id": "lf0jn6u",
-        "point_name": "下高井戸駅",
+        "point_name": "西口前",
         "remark": ""
       },
       "type": "Feature"
@@ -83,8 +83,8 @@
     {
       "geometry": {
         "coordinates": [
-          139.772934,
-          35.715947
+          139.773012,
+          35.715903
         ],
         "type": "Point"
       },
@@ -96,7 +96,7 @@
         "location": "",
         "point_id": "mrme833",
         "point_name": "上野動物園",
-        "remark": ""
+        "remark": "此门在2022年被翻新过，故动画播出时的样式与2022年前的图片或街景不一样。"
       },
       "type": "Feature"
     },
@@ -116,15 +116,15 @@
         "location": "",
         "point_id": "mrmpvof",
         "point_name": "正門の券売所",
-        "remark": ""
+        "remark": "截至播出当天，动画和现实中动物园的普通票价格一样，均为600円／枚。画面尽头的半球形建筑为综合服务中心。"
       },
       "type": "Feature"
     },
     {
       "geometry": {
         "coordinates": [
-          139.771858,
-          35.7162
+          139.77198,
+          35.716293
         ],
         "type": "Point"
       },
@@ -136,14 +136,14 @@
         "location": "",
         "point_id": "mrkbwai",
         "point_name": "リトルトランク",
-        "remark": ""
+        "remark": "东园象舍旁的卖店，“Trunk”既有“象鼻”也有“行李架”的意思。"
       },
       "type": "Feature"
     },
     {
       "geometry": {
         "coordinates": [
-          139.769499,
+          139.769511,
           35.71414
         ],
         "type": "Point"
@@ -156,7 +156,47 @@
         "location": "",
         "point_id": "mrnc4oc",
         "point_name": "西園 ペンギン舎",
-        "remark": "动画中这里的是麦哲伦企鹅。上野动物园虽曾饲养过麦哲伦企鹅，但现在只有斑嘴环企鹅。"
+        "remark": "作品中这里的是麦哲伦企鹅。上野动物园虽曾饲养过麦哲伦企鹅，但现在只有斑嘴环企鹅。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.769354,
+          35.714524
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/points/554779/ms7vuew_1796605881853.jpg",
+        "location": "",
+        "point_id": "ms7vuew",
+        "point_name": "トイレ（小獣館付近）",
+        "remark": "在熊猫森林和小动物馆之间。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.768985,
+          35.714603
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/points/554779/ms8jz5g_1796606989649.jpg",
+        "location": "",
+        "point_id": "ms8jz5g",
+        "point_name": "フードショップ西園休憩所",
+        "remark": ""
       },
       "type": "Feature"
     }

@@ -9691,8 +9691,8 @@
       "properties": {
         "bangumi_id": 293133,
         "bangumi_title": "随兴旅 -That's Journey-",
-        "ep_cut": "",
-        "image_url": "",
+        "ep_cut": "39",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/2505e1c5-1796653236455.webp",
         "location": "第39旅〔静岡・伊豆半島〕",
         "point_id": "2505e1c5",
         "point_name": "真鶴PA",
@@ -9711,8 +9711,8 @@
       "properties": {
         "bangumi_id": 293133,
         "bangumi_title": "随兴旅 -That's Journey-",
-        "ep_cut": "",
-        "image_url": "",
+        "ep_cut": "39",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/75389f22-1796653328910.webp",
         "location": "第39旅〔静岡・伊豆半島〕",
         "point_id": "75389f22",
         "point_name": "海の味処 笑ぎょ",
@@ -9732,7 +9732,7 @@
         "bangumi_id": 293133,
         "bangumi_title": "随兴旅 -That's Journey-",
         "ep_cut": "",
-        "image_url": "",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/60f49889-1796653544310.webp",
         "location": "第39旅〔静岡・伊豆半島〕",
         "point_id": "60f49889",
         "point_name": "りりさん休憩場所",
@@ -9752,7 +9752,7 @@
         "bangumi_id": 293133,
         "bangumi_title": "随兴旅 -That's Journey-",
         "ep_cut": "",
-        "image_url": "",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/aa271ebc-1796653780831.webp",
         "location": "第39旅〔静岡・伊豆半島〕",
         "point_id": "aa271ebc",
         "point_name": "城ケ崎の碑",
@@ -9772,7 +9772,7 @@
         "bangumi_id": 293133,
         "bangumi_title": "随兴旅 -That's Journey-",
         "ep_cut": "",
-        "image_url": "",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/e1004cc4-1796653862862.webp",
         "location": "第39旅〔静岡・伊豆半島〕",
         "point_id": "e1004cc4",
         "point_name": "門脇つり橋",
@@ -9792,7 +9792,7 @@
         "bangumi_id": 293133,
         "bangumi_title": "随兴旅 -That's Journey-",
         "ep_cut": "",
-        "image_url": "",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/034fbc0e-1796653852485.webp",
         "location": "第39旅〔静岡・伊豆半島〕",
         "point_id": "034fbc0e",
         "point_name": "城ヶ崎海岸展望所",
@@ -9812,7 +9812,7 @@
         "bangumi_id": 293133,
         "bangumi_title": "随兴旅 -That's Journey-",
         "ep_cut": "",
-        "image_url": "",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/fe303666-1796653934443.webp",
         "location": "第39旅〔静岡・伊豆半島〕",
         "point_id": "fe303666",
         "point_name": "向山高架橋",
@@ -9832,7 +9832,7 @@
         "bangumi_id": 293133,
         "bangumi_title": "随兴旅 -That's Journey-",
         "ep_cut": "",
-        "image_url": "",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/b6672cb9-1796653945330.webp",
         "location": "第39旅〔静岡・伊豆半島〕",
         "point_id": "b6672cb9",
         "point_name": "なんか門閉まってるーっ！",
@@ -10657,6 +10657,46 @@
         "point_id": "bu0pq1v",
         "point_name": "角川​第2​本社​ビル",
         "remark": "动画改编到原作第四卷中间（前13旅），漫画点位从第四卷后半第14旅开始（目前已售第十四卷，点位暂更新至12卷第40旅，附加角色姓氏由来）（先上传了点位后续缓慢补传截图）"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.669889,
+          35.58591
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 293133,
+        "bangumi_title": "随兴旅 -That's Journey-",
+        "ep_cut": "39",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/mszkhgv-1796652423269.webp",
+        "location": "",
+        "point_id": "mszkhgv",
+        "point_name": "丸子橋",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.63225,
+          35.518369
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 293133,
+        "bangumi_title": "随兴旅 -That's Journey-",
+        "ep_cut": "39",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/mszoyez-1796652633098.webp",
+        "location": "",
+        "point_id": "mszoyez",
+        "point_name": "大豆戸交差点",
+        "remark": ""
       },
       "type": "Feature"
     }
