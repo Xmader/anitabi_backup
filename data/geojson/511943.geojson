@@ -1,0 +1,25 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          139.849841,
+          35.644769
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 511943,
+        "bangumi_title": "LOOPERS+",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/bb7dee7d-136c-44f5-8bfc-b2342c02f8cc/bangumi/511943/points/mtqelou-1796697653766.webp",
+        "location": "",
+        "point_id": "mtqelou",
+        "point_name": "葛西臨海公園",
+        "remark": ""
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

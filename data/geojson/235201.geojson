@@ -1,0 +1,165 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          118.85905,
+          32.052881
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvihnyu-1796805471283.webp",
+        "location": "",
+        "point_id": "mvihnyu",
+        "point_name": "流徽榭",
+        "remark": "在这里可以看到此角度的流徽榭"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          118.859281,
+          32.053469
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvirdgl-1796805548130.webp",
+        "location": "",
+        "point_id": "mvirdgl",
+        "point_name": "Liu Hui Xie",
+        "remark": "榭中景色"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          118.859825,
+          32.045079
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvit3xz-1796805657517.webp",
+        "location": "",
+        "point_id": "mvit3xz",
+        "point_name": "Qing Yang Ka Fei",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          118.858634,
+          32.041842
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvivb4s-1796805747975.webp",
+        "location": "",
+        "point_id": "mvivb4s",
+        "point_name": "苗圃桥",
+        "remark": "自陵园邮局向东可见"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          118.856601,
+          32.042017
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvixfze-1796805836292.webp",
+        "location": "",
+        "point_id": "mvixfze",
+        "point_name": "Min Guo You Zheng Bo Wu Guan - Nan…",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          118.859364,
+          32.048406
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvj017n-1796806111975.webp",
+        "location": "",
+        "point_id": "mvj017n",
+        "point_name": "苗圃工人废弃宿舍",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          118.838256,
+          32.042298
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvj69g7-1796806307808.webp",
+        "location": "",
+        "point_id": "mvj69g7",
+        "point_name": "梅花谷路口",
+        "remark": "现已变为网红打卡点，节假日非常拥挤"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          118.830117,
+          32.046731
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvj9nyw-1796806508478.webp",
+        "location": "",
+        "point_id": "mvj9nyw",
+        "point_name": "前湖城墙豁口",
+        "remark": ""
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

@@ -6,6 +6,306 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.552611,
+          35.319866
+        ]
+      },
+      "properties": {
+        "point_id": "mvybq24",
+        "point_name": "二の鳥居",
+        "bangumi_id": 643973,
+        "bangumi_title": "圆满家庭的人妻被女儿的朋友迷得神魂颠倒的故事",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "第一卷第一章『土块盼雪来』出现，鹤岗八幡宫的二之鸟居，为红色鸟居。",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.548505,
+          35.31321
+        ]
+      },
+      "properties": {
+        "point_id": "mvy9hzc",
+        "point_name": "一の鳥居",
+        "bangumi_id": 643973,
+        "bangumi_title": "圆满家庭的人妻被女儿的朋友迷得神魂颠倒的故事",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "第一卷第一章『土块盼雪来』出现，鹤岗八幡宫的一之鸟居，为石制鸟居。",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.546169,
+          35.314891
+        ]
+      },
+      "properties": {
+        "point_id": "mvyoqay",
+        "point_name": "THE BANK",
+        "bangumi_id": 643973,
+        "bangumi_title": "圆满家庭的人妻被女儿的朋友迷得神魂颠倒的故事",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "第一卷第一章『土块盼雪来』出现，由银行改造而来的酒吧，前作《人妻教师被班里的女高中生迷得神魂颠倒的故事》的户川凛的母亲在此工作。",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.546528,
+          35.314143
+        ]
+      },
+      "properties": {
+        "point_id": "mvyu2nr",
+        "point_name": "江ノ電和田塚3号踏切",
+        "bangumi_id": 643973,
+        "bangumi_title": "圆满家庭的人妻被女儿的朋友迷得神魂颠倒的故事",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700678,
+          35.659083
+        ]
+      },
+      "properties": {
+        "point_id": "mvvm9fs",
+        "point_name": "ハチ公前広場",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "涩谷站",
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/521585/mvvm9fs_1796827139630.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700743,
+          35.659141
+        ]
+      },
+      "properties": {
+        "point_id": "mvvs9g9",
+        "point_name": "ハチ公前広場",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "涩谷站",
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/521585/mvvs9g9_1796827412351.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700694,
+          35.659115
+        ]
+      },
+      "properties": {
+        "point_id": "mvvt09m",
+        "point_name": "ハチ公前広場",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "涩谷站",
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/521585/mvvt09m_1796827451208.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.695618,
+          35.658105
+        ]
+      },
+      "properties": {
+        "point_id": "mvw0ejm",
+        "point_name": "HOTEL Beat WAVE",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "圆山町",
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/521585/mvw0ejm_1796827863942.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700732,
+          35.659053
+        ]
+      },
+      "properties": {
+        "point_id": "mvvyew1",
+        "point_name": "ハチ公前広場",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "涩谷站",
+        "ep_cut": 2,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/521585/mvvyew1_1796827698020.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.695408,
+          35.658817
+        ]
+      },
+      "properties": {
+        "point_id": "mvw5gyj",
+        "point_name": "HOTEL SUNREON 1",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "圆山町",
+        "ep_cut": 2,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/521585/mvw5gyj_1796828030461.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.695444,
+          35.658915
+        ]
+      },
+      "properties": {
+        "point_id": "mvw84x7",
+        "point_name": "NEVERLAND TOKYO",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "圆山町",
+        "ep_cut": 2,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/521585/mvw84x7_1796828155907.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.695373,
+          35.658814
+        ]
+      },
+      "properties": {
+        "point_id": "mvw9433",
+        "point_name": "HOTEL SUNREON 1",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "圆山町",
+        "ep_cut": 2,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/521585/mvw9433_1796828196253.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.695373,
+          35.658822
+        ]
+      },
+      "properties": {
+        "point_id": "mvw9pnm",
+        "point_name": "HOTEL SUNREON 1",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "圆山町",
+        "ep_cut": 2,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/521585/mvw9pnm_1796828228411.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700395,
+          35.659347
+        ]
+      },
+      "properties": {
+        "point_id": "mvwbk8z",
+        "point_name": "渋谷スクランブル交差点",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "涩谷站",
+        "ep_cut": 3,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/521585/mvwbk8z_1796828313092.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.710929,
+          35.731785
+        ]
+      },
+      "properties": {
+        "point_id": "mvwopo6",
+        "point_name": "池袋北口",
+        "bangumi_id": 521585,
+        "bangumi_title": "璀璨耀眼之人",
+        "location": "池袋站",
+        "ep_cut": 26,
+        "remark": "",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.6524,
           35.57213
         ]
@@ -199,6 +499,306 @@
         "ep_cut": 9,
         "remark": "",
         "image_url": "https://w.junreimap.com/images/points/554779/ms8jz5g_1796606989649.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.85905,
+          32.052881
+        ]
+      },
+      "properties": {
+        "point_id": "mvihnyu",
+        "point_name": "流徽榭",
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "location": "",
+        "ep_cut": "",
+        "remark": "在这里可以看到此角度的流徽榭",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvihnyu-1796805471283.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.859281,
+          32.053469
+        ]
+      },
+      "properties": {
+        "point_id": "mvirdgl",
+        "point_name": "Liu Hui Xie",
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "location": "",
+        "ep_cut": "",
+        "remark": "榭中景色",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvirdgl-1796805548130.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.859825,
+          32.045079
+        ]
+      },
+      "properties": {
+        "point_id": "mvit3xz",
+        "point_name": "Qing Yang Ka Fei",
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvit3xz-1796805657517.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.858634,
+          32.041842
+        ]
+      },
+      "properties": {
+        "point_id": "mvivb4s",
+        "point_name": "苗圃桥",
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "location": "",
+        "ep_cut": "",
+        "remark": "自陵园邮局向东可见",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvivb4s-1796805747975.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.856601,
+          32.042017
+        ]
+      },
+      "properties": {
+        "point_id": "mvixfze",
+        "point_name": "Min Guo You Zheng Bo Wu Guan - Nan…",
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvixfze-1796805836292.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.859364,
+          32.048406
+        ]
+      },
+      "properties": {
+        "point_id": "mvj017n",
+        "point_name": "苗圃工人废弃宿舍",
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvj017n-1796806111975.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.838256,
+          32.042298
+        ]
+      },
+      "properties": {
+        "point_id": "mvj69g7",
+        "point_name": "梅花谷路口",
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "location": "",
+        "ep_cut": "",
+        "remark": "现已变为网红打卡点，节假日非常拥挤",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvj69g7-1796806307808.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.830117,
+          32.046731
+        ]
+      },
+      "properties": {
+        "point_id": "mvj9nyw",
+        "point_name": "前湖城墙豁口",
+        "bangumi_id": 235201,
+        "bangumi_title": "山桂贰",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/2237/bangumi/235201/points/mvj9nyw-1796806508478.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.8136,
+          32.058467
+        ]
+      },
+      "properties": {
+        "point_id": "man8m1z",
+        "point_name": "龙脖子路",
+        "bangumi_id": 184047,
+        "bangumi_title": "百曲",
+        "location": "",
+        "ep_cut": "",
+        "remark": "沿此路可上紫金山",
+        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/man8m1z-1795543613285.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.82093,
+          32.058788
+        ]
+      },
+      "properties": {
+        "point_id": "maniofb",
+        "point_name": "登山栈道",
+        "bangumi_id": 184047,
+        "bangumi_title": "百曲",
+        "location": "",
+        "ep_cut": "",
+        "remark": "机动车道旁的人行步道",
+        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/maniofb-1795543772065.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.859277,
+          32.051802
+        ]
+      },
+      "properties": {
+        "point_id": "mann7a4",
+        "point_name": "通向流徽榭的小桥",
+        "bangumi_id": 184047,
+        "bangumi_title": "百曲",
+        "location": "",
+        "ep_cut": "",
+        "remark": "经过此桥向北可达流徽榭",
+        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/mann7a4-1795543987139.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.730604,
+          31.988358
+        ]
+      },
+      "properties": {
+        "point_id": "manrs5g",
+        "point_name": "明基医院门诊大厅",
+        "bangumi_id": 184047,
+        "bangumi_title": "百曲",
+        "location": "",
+        "ep_cut": "",
+        "remark": "游戏中“明光医院”大厅原型为明基医院门诊大厅",
+        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/manrs5g-1795544201542.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.850629,
+          32.03931
+        ]
+      },
+      "properties": {
+        "point_id": "manxdfb",
+        "point_name": "铁匠营",
+        "bangumi_id": 184047,
+        "bangumi_title": "百曲",
+        "location": "",
+        "ep_cut": "",
+        "remark": "铁匠营小区",
+        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/manxdfb-1795544424395.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.847824,
+          32.037804
+        ]
+      },
+      "properties": {
+        "point_id": "mao1bww",
+        "point_name": "下马坊地铁站2号口",
+        "bangumi_id": 184047,
+        "bangumi_title": "百曲",
+        "location": "",
+        "ep_cut": "",
+        "remark": "现地铁出口附近树长高了不少，但仍可从四个圆柱结构的位置找到取景角度",
+        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/mao1bww-1795544618979.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.797003,
+          32.042281
+        ]
+      },
+      "properties": {
+        "point_id": "maodzyu",
+        "point_name": "南京图书馆",
+        "bangumi_id": 184047,
+        "bangumi_title": "百曲",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/maodzyu-1795545287308.webp"
       }
     },
     {
@@ -8257,8 +8857,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第34旅〔熊本・阿蘇〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p42",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/05f5382b-1796725554785.webp"
       }
     },
     {
@@ -8417,8 +9017,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第34旅〔熊本・阿蘇〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p63",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/bd0fb0ec-1796725647320.webp"
       }
     },
     {
@@ -8437,8 +9037,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第34旅〔熊本・阿蘇〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p68",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/c6d8e6d1-1796725714932.webp"
       }
     },
     {
@@ -8457,8 +9057,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第34旅〔熊本・阿蘇〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p72 冰淇淋400円",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/e71e920f-1796725778301.webp"
       }
     },
     {
@@ -8477,8 +9077,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第34旅〔熊本・阿蘇〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p73",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/c2fe91eb-1796725877156.webp"
       }
     },
     {
@@ -8486,7 +9086,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          131.135462,
+          131.135461,
           32.837195
         ]
       },
@@ -8497,8 +9097,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第34旅〔熊本・阿蘇〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p73",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/6730c66c-1796725891100.webp"
       }
     },
     {
@@ -8517,8 +9117,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第34旅〔熊本・阿蘇〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p75右上",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/5b14d6ca-1796726032835.webp"
       }
     },
     {
@@ -8537,8 +9137,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第34旅〔熊本・阿蘇〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p75",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/ba972623-1796725960855.webp"
       }
     },
     {
@@ -8557,8 +9157,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p85",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/1cfce7ac-1796728334849.webp"
       }
     },
     {
@@ -8577,8 +9177,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p86",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/b59d2875-1796728361427.webp"
       }
     },
     {
@@ -8597,8 +9197,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p86",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/814fa025-1796728374257.webp"
       }
     },
     {
@@ -8617,8 +9217,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p96",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/d2c14a60-1796728396675.webp"
       }
     },
     {
@@ -8637,8 +9237,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p96",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/24edf5e1-1796728418491.webp"
       }
     },
     {
@@ -8657,8 +9257,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p96",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/cb796671-1796728445425.webp"
       }
     },
     {
@@ -8677,8 +9277,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p96",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/0b9c63a9-1796728472041.webp"
       }
     },
     {
@@ -8697,8 +9297,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p97",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/32cf5f73-1796728518008.webp"
       }
     },
     {
@@ -8717,8 +9317,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p107",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/69c5b589-1796728538343.webp"
       }
     },
     {
@@ -8737,8 +9337,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p107",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/f7ca932e-1796728562624.webp"
       }
     },
     {
@@ -8757,8 +9357,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p107",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/47a9fa64-1796728575169.webp"
       }
     },
     {
@@ -8777,8 +9377,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p109",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/100a421c-1796728596536.webp"
       }
     },
     {
@@ -8797,8 +9397,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p110",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/80452328-1796728620117.webp"
       }
     },
     {
@@ -8817,8 +9417,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p112",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/692ccdec-1796728642320.webp"
       }
     },
     {
@@ -8837,8 +9437,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p114",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/516ddc5c-1796728666452.webp"
       }
     },
     {
@@ -8857,8 +9457,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第35旅〔岐阜・郡上〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p115",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/628760ae-1796728688918.webp"
       }
     },
     {
@@ -8877,8 +9477,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p117",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/ea990514-1796732325565.webp"
       }
     },
     {
@@ -8897,8 +9497,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p119",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/937fa4d2-1796732350519.webp"
       }
     },
     {
@@ -8917,8 +9517,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p119",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/62a771fe-1796732373135.webp"
       }
     },
     {
@@ -8937,8 +9537,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p124",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/f5bf2c46-1796732388730.webp"
       }
     },
     {
@@ -8957,8 +9557,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p129",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/3c1acb94-1796732414397.webp"
       }
     },
     {
@@ -8977,8 +9577,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p131",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/15203723-1796732433069.webp"
       }
     },
     {
@@ -8997,8 +9597,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p133",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/54eafe2d-1796732455034.webp"
       }
     },
     {
@@ -9017,8 +9617,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷表纸",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/b80ac5be-1796732474283.webp"
       }
     },
     {
@@ -9037,8 +9637,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p135",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/0dd3d9aa-1796732497582.webp"
       }
     },
     {
@@ -9057,8 +9657,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p136",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/c1a59625-1796732508645.webp"
       }
     },
     {
@@ -9077,8 +9677,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p138",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/6edb47d1-1796732535444.webp"
       }
     },
     {
@@ -9097,8 +9697,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p139",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/7e4dc90b-1796732547062.webp"
       }
     },
     {
@@ -9117,8 +9717,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第36旅〔東京・伊豆大島〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "11卷p139",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/c877ae85-1796732559668.webp"
       }
     },
     {
@@ -9137,8 +9737,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p6",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/f04d4d52-1796734805807.webp"
       }
     },
     {
@@ -9157,8 +9757,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p6",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/b8be2cb8-1796734842137.webp"
       }
     },
     {
@@ -9177,8 +9777,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p8",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/2076253a-1796734855733.webp"
       }
     },
     {
@@ -9197,8 +9797,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p9",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/84ad7544-1796734903582.webp"
       }
     },
     {
@@ -9217,8 +9817,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p9",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/2d0d3897-1796734927834.webp"
       }
     },
     {
@@ -9237,8 +9837,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p9",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/88d67b60-1796734970053.webp"
       }
     },
     {
@@ -9257,8 +9857,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p10",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/123179f5-1796734981699.webp"
       }
     },
     {
@@ -9277,8 +9877,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p15",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/3912d0ba-1796735009472.webp"
       }
     },
     {
@@ -9297,8 +9897,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p15",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/31293384-1796735020747.webp"
       }
     },
     {
@@ -9317,8 +9917,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p16",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/a478144a-1796735031614.webp"
       }
     },
     {
@@ -9337,8 +9937,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p16",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/fe7c6461-1796735076369.webp"
       }
     },
     {
@@ -9346,7 +9946,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          133.34112,
+          133.341119,
           35.447649
         ]
       },
@@ -9357,8 +9957,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p16",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/08ccb2bb-1796735088180.webp"
       }
     },
     {
@@ -9377,8 +9977,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p17",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/69b395b5-1796735101704.webp"
       }
     },
     {
@@ -9397,8 +9997,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p17",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/6539aff4-1796735128351.webp"
       }
     },
     {
@@ -9417,8 +10017,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p18",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/14c0bc37-1796735140628.webp"
       }
     },
     {
@@ -9426,7 +10026,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          133.32725,
+          133.327249,
           35.426546
         ]
       },
@@ -9437,8 +10037,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p22",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/27ec6154-1796735155419.webp"
       }
     },
     {
@@ -9457,8 +10057,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p24",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/75f589a0-1796735178182.webp"
       }
     },
     {
@@ -9477,8 +10077,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p28",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/59ce71bd-1796735189370.webp"
       }
     },
     {
@@ -9497,8 +10097,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第37旅〔鳥取・米子〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p29",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/f34cf8f0-1796735200164.webp"
       }
     },
     {
@@ -9517,8 +10117,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p33",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/d0de0d19-1796737848862.webp"
       }
     },
     {
@@ -9537,8 +10137,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p37",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/1a749fa9-1796737882558.webp"
       }
     },
     {
@@ -9557,8 +10157,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p38",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/d598b31a-1796737988772.webp"
       }
     },
     {
@@ -9577,8 +10177,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p39",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/13d68ca3-1796738056477.webp"
       }
     },
     {
@@ -9597,8 +10197,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p40",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/efce042e-1796738082112.webp"
       }
     },
     {
@@ -9617,8 +10217,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p41",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/69c3dd1d-1796738110241.webp"
       }
     },
     {
@@ -9637,8 +10237,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p41",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/faec1432-1796738123989.webp"
       }
     },
     {
@@ -9657,8 +10257,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p42",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/d1f02272-1796738136155.webp"
       }
     },
     {
@@ -9677,8 +10277,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p46",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/dfb0fa3b-1796738199461.webp"
       }
     },
     {
@@ -9697,8 +10297,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p50",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/67a0f302-1796738217626.webp"
       }
     },
     {
@@ -9717,8 +10317,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p50",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/c3861fd7-1796738257421.webp"
       }
     },
     {
@@ -9737,8 +10337,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p51",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/6e6a60e6-1796738292610.webp"
       }
     },
     {
@@ -9757,8 +10357,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p52",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/c971ea28-1796738304073.webp"
       }
     },
     {
@@ -9777,8 +10377,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p53",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/dd60c98d-1796738338574.webp"
       }
     },
     {
@@ -9797,8 +10397,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p57",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/6683369c-1796738574526.webp"
       }
     },
     {
@@ -9817,8 +10417,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p58",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/0b432d72-1796738453052.webp"
       }
     },
     {
@@ -9837,8 +10437,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第38旅〔山形・鶴岡・出羽三山〕",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p58",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/91f78078-1796738467321.webp"
       }
     },
     {
@@ -9857,8 +10457,8 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "12巻　番外旅",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p62",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/898dfe15-1796733389526.webp"
       }
     },
     {
@@ -9877,8 +10477,48 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "12巻　番外旅",
         "ep_cut": "",
-        "remark": "",
-        "image_url": ""
+        "remark": "12卷p62",
+        "image_url": "https://w.junreimap.com/images/user/2216/bangumi/293133/points/918f2211-1796733404195.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.669889,
+          35.58591
+        ]
+      },
+      "properties": {
+        "point_id": "mszkhgv",
+        "point_name": "丸子橋",
+        "bangumi_id": 293133,
+        "bangumi_title": "随兴旅 -That's Journey-",
+        "location": "第39旅〔静岡・伊豆半島〕",
+        "ep_cut": "",
+        "remark": "12卷p75",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/mszkhgv-1796652423269.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.63225,
+          35.518369
+        ]
+      },
+      "properties": {
+        "point_id": "mszoyez",
+        "point_name": "大豆戸交差点",
+        "bangumi_id": 293133,
+        "bangumi_title": "随兴旅 -That's Journey-",
+        "location": "第39旅〔静岡・伊豆半島〕",
+        "ep_cut": "",
+        "remark": "12卷p75",
+        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/mszoyez-1796652633098.webp"
       }
     },
     {
@@ -9896,8 +10536,8 @@
         "bangumi_id": 293133,
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第39旅〔静岡・伊豆半島〕",
-        "ep_cut": "39",
-        "remark": "",
+        "ep_cut": 39,
+        "remark": "12卷p77",
         "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/2505e1c5-1796653236455.webp"
       }
     },
@@ -9916,8 +10556,8 @@
         "bangumi_id": 293133,
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第39旅〔静岡・伊豆半島〕",
-        "ep_cut": "39",
-        "remark": "",
+        "ep_cut": "",
+        "remark": "12卷p78",
         "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/75389f22-1796653328910.webp"
       }
     },
@@ -9937,7 +10577,7 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第39旅〔静岡・伊豆半島〕",
         "ep_cut": "",
-        "remark": "",
+        "remark": "12卷p81",
         "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/60f49889-1796653544310.webp"
       }
     },
@@ -9957,7 +10597,7 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第39旅〔静岡・伊豆半島〕",
         "ep_cut": "",
-        "remark": "",
+        "remark": "12卷p87",
         "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/aa271ebc-1796653780831.webp"
       }
     },
@@ -9977,7 +10617,7 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第39旅〔静岡・伊豆半島〕",
         "ep_cut": "",
-        "remark": "",
+        "remark": "12卷p88",
         "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/e1004cc4-1796653862862.webp"
       }
     },
@@ -9997,7 +10637,7 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第39旅〔静岡・伊豆半島〕",
         "ep_cut": "",
-        "remark": "",
+        "remark": "12卷p88",
         "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/034fbc0e-1796653852485.webp"
       }
     },
@@ -10017,7 +10657,7 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第39旅〔静岡・伊豆半島〕",
         "ep_cut": "",
-        "remark": "",
+        "remark": "12卷p90",
         "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/fe303666-1796653934443.webp"
       }
     },
@@ -10037,7 +10677,7 @@
         "bangumi_title": "随兴旅 -That's Journey-",
         "location": "第39旅〔静岡・伊豆半島〕",
         "ep_cut": "",
-        "remark": "",
+        "remark": "12卷p91",
         "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/b6672cb9-1796653945330.webp"
       }
     },
@@ -10866,39 +11506,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.669889,
-          35.58591
+          139.849841,
+          35.644769
         ]
       },
       "properties": {
-        "point_id": "mszkhgv",
-        "point_name": "丸子橋",
-        "bangumi_id": 293133,
-        "bangumi_title": "随兴旅 -That's Journey-",
+        "point_id": "mtqelou",
+        "point_name": "葛西臨海公園",
+        "bangumi_id": 511943,
+        "bangumi_title": "LOOPERS+",
         "location": "",
-        "ep_cut": "39",
+        "ep_cut": "",
         "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/mszkhgv-1796652423269.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.63225,
-          35.518369
-        ]
-      },
-      "properties": {
-        "point_id": "mszoyez",
-        "point_name": "大豆戸交差点",
-        "bangumi_id": 293133,
-        "bangumi_title": "随兴旅 -That's Journey-",
-        "location": "",
-        "ep_cut": "39",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/146a382b-c45b-47ac-a2f2-4adde45e6ff2/bangumi/293133/points/mszoyez-1796652633098.webp"
+        "image_url": "https://w.junreimap.com/images/user/bb7dee7d-136c-44f5-8bfc-b2342c02f8cc/bangumi/511943/points/mtqelou-1796697653766.webp"
       }
     },
     {
@@ -109419,146 +110039,6 @@
         "ep_cut": "1",
         "remark": "",
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/176518/points/uj4lds-1748856467562.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          118.8136,
-          32.058467
-        ]
-      },
-      "properties": {
-        "point_id": "man8m1z",
-        "point_name": "龙脖子路",
-        "bangumi_id": 184047,
-        "bangumi_title": "百曲",
-        "location": "",
-        "ep_cut": "",
-        "remark": "沿此路可上紫金山",
-        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/man8m1z-1795543613285.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          118.82093,
-          32.058788
-        ]
-      },
-      "properties": {
-        "point_id": "maniofb",
-        "point_name": "登山栈道",
-        "bangumi_id": 184047,
-        "bangumi_title": "百曲",
-        "location": "",
-        "ep_cut": "",
-        "remark": "机动车道旁的人行步道",
-        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/maniofb-1795543772065.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          118.859277,
-          32.051802
-        ]
-      },
-      "properties": {
-        "point_id": "mann7a4",
-        "point_name": "通向流徽榭的小桥",
-        "bangumi_id": 184047,
-        "bangumi_title": "百曲",
-        "location": "",
-        "ep_cut": "",
-        "remark": "经过此桥向北可达流徽榭",
-        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/mann7a4-1795543987139.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          118.730604,
-          31.988358
-        ]
-      },
-      "properties": {
-        "point_id": "manrs5g",
-        "point_name": "明基医院门诊大厅",
-        "bangumi_id": 184047,
-        "bangumi_title": "百曲",
-        "location": "",
-        "ep_cut": "",
-        "remark": "游戏中“明光医院”大厅原型为明基医院门诊大厅",
-        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/manrs5g-1795544201542.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          118.850629,
-          32.03931
-        ]
-      },
-      "properties": {
-        "point_id": "manxdfb",
-        "point_name": "铁匠营",
-        "bangumi_id": 184047,
-        "bangumi_title": "百曲",
-        "location": "",
-        "ep_cut": "",
-        "remark": "铁匠营小区",
-        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/manxdfb-1795544424395.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          118.847824,
-          32.037804
-        ]
-      },
-      "properties": {
-        "point_id": "mao1bww",
-        "point_name": "下马坊地铁站2号口",
-        "bangumi_id": 184047,
-        "bangumi_title": "百曲",
-        "location": "",
-        "ep_cut": "",
-        "remark": "现地铁出口附近树长高了不少，但仍可从四个圆柱结构的位置找到取景角度",
-        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/mao1bww-1795544618979.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          118.797003,
-          32.042281
-        ]
-      },
-      "properties": {
-        "point_id": "maodzyu",
-        "point_name": "南京图书馆",
-        "bangumi_id": 184047,
-        "bangumi_title": "百曲",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/fae31fe4-0b77-4ccd-b235-f71eff11172c/bangumi/184047/points/maodzyu-1795545287308.webp"
       }
     },
     {
