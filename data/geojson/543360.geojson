@@ -4679,6 +4679,26 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.326156,
+          38.249187
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 543360,
+        "bangumi_title": "上伊那牡丹，酒醉身姿似百合花般",
+        "ep_cut": "4",
+        "image_url": "https://w.junreimap.com/images/user/ac15a8b1-d615-474f-87ef-cf0618a55492/bangumi/543360/points/mvq5uif-1796817966669.jpg",
+        "location": "",
+        "point_id": "mvq5uif",
+        "point_name": "山形駅西口駅前広場",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
