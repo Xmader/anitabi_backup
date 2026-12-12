@@ -1,0 +1,76 @@
+{
+  "abbreviation": "",
+  "bgm_id": null,
+  "center_lat": 0,
+  "center_lng": 0,
+  "center_zoom": 0,
+  "color": "#68a278",
+  "cover_path": "https://bgm-api.anitabi.cn/img/pic/cover/l/41/27/697977_BtI22.jpg",
+  "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/41/27/697977_BtI22.jpg",
+  "icon_path": "",
+  "icon_url": "",
+  "id": 697977,
+  "points": [
+    {
+      "ep_cut": "",
+      "id": "myyb7sh",
+      "image_path": "/images/points/697977/myyb7sh_1797013125024.webp",
+      "image_url": "https://w.junreimap.com/images/points/697977/myyb7sh_1797013125024.webp",
+      "lat": 31.318694,
+      "lng": 120.628985,
+      "location": "",
+      "name": "猫的天空之城概念书店（苏州平江路丁香店）",
+      "remark": "苏苏的画室",
+      "status_code": "1073",
+      "user_id": 82,
+      "zoom": 83
+    },
+    {
+      "ep_cut": "",
+      "id": "myyf031",
+      "image_path": "/images/points/697977/myyf031_1797013237975.webp",
+      "image_url": "https://w.junreimap.com/images/points/697977/myyf031_1797013237975.webp",
+      "lat": 31.317965,
+      "lng": 120.629123,
+      "location": "",
+      "name": "朱马交桥",
+      "remark": "老城的街道和桥",
+      "status_code": "1073",
+      "user_id": 82,
+      "zoom": 3082
+    },
+    {
+      "ep_cut": "",
+      "id": "myympnt",
+      "image_path": "/images/points/697977/myympnt_1797013592273.webp",
+      "image_url": "https://w.junreimap.com/images/points/697977/myympnt_1797013592273.webp",
+      "lat": 31.333633,
+      "lng": 120.60621,
+      "location": "",
+      "name": "苏州站北广场",
+      "remark": "男主赶火车",
+      "status_code": "1073",
+      "user_id": 3023,
+      "zoom": 96398
+    }
+  ],
+  "points_count": 3,
+  "rating": 0,
+  "region": "江苏省",
+  "short_name": "",
+  "theme_meta": [
+    "/images/ptheme/697977_100_76.webp?v=htxqs",
+    [
+      "myyb7sh",
+      "myyf031",
+      "myympnt"
+    ],
+    1797013731473,
+    100,
+    76
+  ],
+  "title_cn": "姑苏恋语",
+  "title_en": "",
+  "title_jp": "姑苏恋语",
+  "type": "游戏"
+}

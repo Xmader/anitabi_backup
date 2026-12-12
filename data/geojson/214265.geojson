@@ -5339,6 +5339,66 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          100.704581,
+          13.864359
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": 3,
+        "image_url": "https://w.junreimap.com/images/points/214265/myqnd5q_1797000233455.webp",
+        "location": "",
+        "point_id": "myqnd5q",
+        "point_name": "Safari World Giraffe Feeding Station",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.401537,
+          35.652656
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": 12,
+        "image_url": "https://w.junreimap.com/images/points/214265/myqyvr2_1797000759864.webp",
+        "location": "",
+        "point_id": "myqyvr2",
+        "point_name": "多摩动物公园キリン舎",
+        "remark": "背后的建筑已经于2022年拆除，长颈鹿迁入新舍"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.800607,
+          35.260445
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/points/214265/myradjz_1797001273214.webp",
+        "location": "",
+        "point_id": "myradjz",
+        "point_name": "富士サファリパーク 一般草食ゾーン",
+        "remark": "可能的位置，总之大致就在这个区域。背景为富士野生动物园的专用四驱车「ナビゲーションカー」"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

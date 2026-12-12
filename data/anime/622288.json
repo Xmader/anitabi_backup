@@ -24,9 +24,23 @@
       "status_code": 0,
       "user_id": null,
       "zoom": 45
+    },
+    {
+      "ep_cut": "11",
+      "id": "my2pqsc",
+      "image_path": "/images/user/2264/bangumi/622288/points/my2pqsc-1796960111911.webp",
+      "image_url": "https://w.junreimap.com/images/user/2264/bangumi/622288/points/my2pqsc-1796960111911.webp",
+      "lat": 35.630209,
+      "lng": 139.793297,
+      "location": "",
+      "name": "東京ビッグサイト エントランスプラザ",
+      "remark": "",
+      "status_code": 2264,
+      "user_id": null,
+      "zoom": 47
     }
   ],
-  "points_count": 1,
+  "points_count": 2,
   "rating": 6.9,
   "region": "",
   "short_name": "",

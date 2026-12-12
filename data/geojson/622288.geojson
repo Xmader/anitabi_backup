@@ -19,6 +19,26 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.793297,
+          35.630209
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622288,
+        "bangumi_title": "FX战士久留美",
+        "ep_cut": "11",
+        "image_url": "https://w.junreimap.com/images/user/2264/bangumi/622288/points/my2pqsc-1796960111911.webp",
+        "location": "",
+        "point_id": "my2pqsc",
+        "point_name": "東京ビッグサイト エントランスプラザ",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

@@ -1,0 +1,65 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          120.628985,
+          31.318694
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 697977,
+        "bangumi_title": "姑苏恋语",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/697977/myyb7sh_1797013125024.webp",
+        "location": "",
+        "point_id": "myyb7sh",
+        "point_name": "猫的天空之城概念书店（苏州平江路丁香店）",
+        "remark": "苏苏的画室"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.629123,
+          31.317965
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 697977,
+        "bangumi_title": "姑苏恋语",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/697977/myyf031_1797013237975.webp",
+        "location": "",
+        "point_id": "myyf031",
+        "point_name": "朱马交桥",
+        "remark": "老城的街道和桥"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.60621,
+          31.333633
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 697977,
+        "bangumi_title": "姑苏恋语",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/697977/myympnt_1797013592273.webp",
+        "location": "",
+        "point_id": "myympnt",
+        "point_name": "苏州站北广场",
+        "remark": "男主赶火车"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

@@ -3748,14 +3748,56 @@
       "status_code": 2176,
       "user_id": 1667,
       "zoom": 6
+    },
+    {
+      "ep_cut": 3,
+      "id": "myqnd5q",
+      "image_path": "/images/points/214265/myqnd5q_1797000233455.webp",
+      "image_url": "https://w.junreimap.com/images/points/214265/myqnd5q_1797000233455.webp",
+      "lat": 13.864359,
+      "lng": 100.704581,
+      "location": "",
+      "name": "Safari World Giraffe Feeding Station",
+      "remark": "",
+      "status_code": "2176",
+      "user_id": 4493231,
+      "zoom": 23296
+    },
+    {
+      "ep_cut": 12,
+      "id": "myqyvr2",
+      "image_path": "/images/points/214265/myqyvr2_1797000759864.webp",
+      "image_url": "https://w.junreimap.com/images/points/214265/myqyvr2_1797000759864.webp",
+      "lat": 35.652656,
+      "lng": 139.401537,
+      "location": "",
+      "name": "多摩动物公园キリン舎",
+      "remark": "背后的建筑已经于2022年拆除，长颈鹿迁入新舍",
+      "status_code": "2176",
+      "user_id": 10215,
+      "zoom": 184
+    },
+    {
+      "ep_cut": 10,
+      "id": "myradjz",
+      "image_path": "/images/points/214265/myradjz_1797001273214.webp",
+      "image_url": "https://w.junreimap.com/images/points/214265/myradjz_1797001273214.webp",
+      "lat": 35.260445,
+      "lng": 138.800607,
+      "location": "",
+      "name": "富士サファリパーク 一般草食ゾーン",
+      "remark": "可能的位置，总之大致就在这个区域。背景为富士野生动物园的专用四驱车「ナビゲーションカー」",
+      "status_code": "2176",
+      "user_id": 79653,
+      "zoom": 6025
     }
   ],
-  "points_count": 267,
+  "points_count": 270,
   "rating": 7.9,
   "region": "东京都",
   "short_name": "少女歌剧",
   "theme_meta": [
-    "/images/ptheme/214265_100_76.webp?v=hlxyo",
+    "/images/ptheme/214265_100_76.webp?v=htxlb",
     [
       "ogoywb759",
       "oh847fa95",
@@ -4023,9 +4065,12 @@
       "onfuff4bh",
       "onffy2wz3",
       "sfwe6f2tt",
-      "143pzm0"
+      "143pzm0",
+      "myqnd5q",
+      "myqyvr2",
+      "myradjz"
     ],
-    1774635861025,
+    1797001884208,
     100,
     76
   ],
