@@ -5343,6 +5343,26 @@
     {
       "geometry": {
         "coordinates": [
+          139.76857,
+          35.714309
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": 1,
+        "image_url": "https://w.junreimap.com/images/points/214265/n1jpp7e_1797170073675.webp",
+        "location": "",
+        "point_id": "n1jpp7e",
+        "point_name": "上野动物园",
+        "remark": "长颈鹿名叫ヒナタ，背景左边的楼是Renaissance Tower"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           100.704581,
           13.864359
         ],
@@ -5356,6 +5376,126 @@
         "location": "",
         "point_id": "myqnd5q",
         "point_name": "Safari World Giraffe Feeding Station",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          141.306386,
+          43.050043
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": 5,
+        "image_url": "https://w.junreimap.com/images/points/214265/n1alyyt_1797154879756.webp",
+        "location": "",
+        "point_id": "n1alyyt",
+        "point_name": "アフリカゾーン キリン館",
+        "remark": "第5、6、9话为同一只长颈鹿"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          141.306382,
+          43.050064
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/214265/n1adp3u_1797154267815.webp",
+        "location": "",
+        "point_id": "n1adp3u",
+        "point_name": "アフリカゾーン キリン館",
+        "remark": "第5、6、9话为同一只长颈鹿"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          141.306406,
+          43.050053
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/points/214265/n1arcpb_1797154887174.webp",
+        "location": "",
+        "point_id": "n1arcpb",
+        "point_name": "アフリカゾーン キリン館",
+        "remark": "第5、6、9话为同一只长颈鹿"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.178977,
+          35.359696
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": 7,
+        "image_url": "https://w.junreimap.com/images/points/214265/n1b5f5k_1797155840584.webp",
+        "location": "",
+        "point_id": "n1b5f5k",
+        "point_name": "ANIMAL WONDER REZOURT～サユリワールド",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.800607,
+          35.260445
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/points/214265/myradjz_1797001273214.webp",
+        "location": "",
+        "point_id": "myradjz",
+        "point_name": "富士サファリパーク 一般草食ゾーン",
+        "remark": "可能的位置，总之大致就在这个区域。背景为富士野生动物园的专用四驱车「ナビゲーションカー」"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.785263,
+          35.012384
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": 11,
+        "image_url": "https://w.junreimap.com/images/points/214265/n1betyu_1797156020987.webp",
+        "location": "",
+        "point_id": "n1betyu",
+        "point_name": "京都市動物園 アフリカの草原",
         "remark": ""
       },
       "type": "Feature"
@@ -5377,26 +5517,6 @@
         "point_id": "myqyvr2",
         "point_name": "多摩动物公园キリン舎",
         "remark": "背后的建筑已经于2022年拆除，长颈鹿迁入新舍"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          138.800607,
-          35.260445
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "bangumi_id": 214265,
-        "bangumi_title": "少女☆歌剧 Revue Starlight",
-        "ep_cut": 10,
-        "image_url": "https://w.junreimap.com/images/points/214265/myradjz_1797001273214.webp",
-        "location": "",
-        "point_id": "myradjz",
-        "point_name": "富士サファリパーク 一般草食ゾーン",
-        "remark": "可能的位置，总之大致就在这个区域。背景为富士野生动物园的专用四驱车「ナビゲーションカー」"
       },
       "type": "Feature"
     }

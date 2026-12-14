@@ -306,7 +306,7 @@
       "zoom": 279
     },
     {
-      "ep_cut": "第1集",
+      "ep_cut": 1,
       "id": "ufvtnnosb",
       "image_path": "/images/user/1468/bangumi/272510/points/ufvtnnosb-1744021329776.jpg",
       "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/ufvtnnosb-1744021329776.jpg",
@@ -316,11 +316,11 @@
       "name": "女子学院 中学校･高等学校",
       "remark": "",
       "status_code": 1468,
-      "user_id": null,
+      "user_id": 8458,
       "zoom": 13
     },
     {
-      "ep_cut": "第2集",
+      "ep_cut": 2,
       "id": "utg22js39",
       "image_path": "/images/user/1468/bangumi/272510/points/utg22js39-1745084083830.jpg",
       "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/utg22js39-1745084083830.jpg",
@@ -330,11 +330,11 @@
       "name": "奥多摩駅",
       "remark": "",
       "status_code": 1468,
-      "user_id": null,
+      "user_id": 37748,
       "zoom": 2
     },
     {
-      "ep_cut": "12集",
+      "ep_cut": 12,
       "id": "utgn0478x",
       "image_path": "/images/user/1468/bangumi/272510/points/utgn0478x-1745085410355.jpg",
       "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/utgn0478x-1745085410355.jpg",
@@ -344,11 +344,11 @@
       "name": "武蔵小山商店街 パルム",
       "remark": "",
       "status_code": 1468,
-      "user_id": null,
+      "user_id": 28,
       "zoom": 28
     },
     {
-      "ep_cut": "第5集",
+      "ep_cut": 5,
       "id": "utgsghjho",
       "image_path": "/images/user/1468/bangumi/272510/points/utgsghjho-1745085705897.jpg",
       "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/utgsghjho-1745085705897.jpg",
@@ -358,7 +358,7 @@
       "name": "武蔵小山商店街 パルム",
       "remark": "",
       "status_code": 1468,
-      "user_id": null,
+      "user_id": 28,
       "zoom": 50
     }
   ],
@@ -367,7 +367,7 @@
   "region": "多摩市",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/272510.webp?v=h3v5s",
+    "/images/ptheme/272510_100_76.webp?v=htzty",
     [
       "39zlm4io",
       "39zlm4fj",
@@ -389,9 +389,15 @@
       "39zlm4sj",
       "39zlm559",
       "39zlm58z",
-      "39zlm5ih"
+      "39zlm5ih",
+      "ufvtnnosb",
+      "utg22js39",
+      "utgn0478x",
+      "utgsghjho"
     ],
-    1724029488889
+    1797176042093,
+    100,
+    76
   ],
   "title_cn": "街角魔族",
   "title_en": "Machikado Mazoku",

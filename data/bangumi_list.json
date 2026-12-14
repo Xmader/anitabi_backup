@@ -1,5 +1,33 @@
 [
   {
+    "id": 272510,
+    "title_cn": "街角魔族",
+    "title_jp": "まちカドまぞく",
+    "title_en": "Machikado Mazoku",
+    "region": "多摩市",
+    "type": "TV",
+    "rating": 7.4,
+    "points_count": 25,
+    "center_lat": 35.649933,
+    "center_lng": 139.448171,
+    "cover_url": "https://w.junreimap.com/images/bangumi/272510.jpg",
+    "bgm_id": 770
+  },
+  {
+    "id": 214265,
+    "title_cn": "少女☆歌剧 Revue Starlight",
+    "title_jp": "少女☆歌劇レヴュースタァライト",
+    "title_en": "Revue Starlight",
+    "region": "东京都",
+    "type": "TV",
+    "rating": 7.9,
+    "points_count": 276,
+    "center_lat": 35.615795,
+    "center_lng": 139.735801,
+    "cover_url": "https://w.junreimap.com/images/bangumi/214265.jpg",
+    "bgm_id": 1273
+  },
+  {
     "id": 697977,
     "title_cn": "姑苏恋语",
     "title_jp": "姑苏恋语",
@@ -12,20 +40,6 @@
     "center_lng": 0,
     "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/41/27/697977_BtI22.jpg",
     "bgm_id": null
-  },
-  {
-    "id": 214265,
-    "title_cn": "少女☆歌剧 Revue Starlight",
-    "title_jp": "少女☆歌劇レヴュースタァライト",
-    "title_en": "Revue Starlight",
-    "region": "东京都",
-    "type": "TV",
-    "rating": 7.9,
-    "points_count": 270,
-    "center_lat": 35.615795,
-    "center_lng": 139.735801,
-    "cover_url": "https://w.junreimap.com/images/bangumi/214265.jpg",
-    "bgm_id": 1273
   },
   {
     "id": 622288,
@@ -14740,20 +14754,6 @@
     "center_lng": 129.717925,
     "cover_url": "https://w.junreimap.com/images/bangumi/29426.jpg",
     "bgm_id": 1721
-  },
-  {
-    "id": 272510,
-    "title_cn": "街角魔族",
-    "title_jp": "まちカドまぞく",
-    "title_en": "Machikado Mazoku",
-    "region": "多摩市",
-    "type": "TV",
-    "rating": 7.4,
-    "points_count": 25,
-    "center_lat": 35.649933,
-    "center_lng": 139.448171,
-    "cover_url": "https://w.junreimap.com/images/bangumi/272510.jpg",
-    "bgm_id": 770
   },
   {
     "id": 2741,

@@ -6,19 +6,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.628985,
-          31.318694
+          139.45498,
+          35.651931
         ]
       },
       "properties": {
-        "point_id": "myyb7sh",
-        "point_name": "猫的天空之城概念书店（苏州平江路丁香店）",
-        "bangumi_id": 697977,
-        "bangumi_title": "姑苏恋语",
+        "point_id": "39zlm4io",
+        "point_name": "関戸橋南からの多摩川北側遠景",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
         "location": "",
-        "ep_cut": "",
-        "remark": "苏苏的画室",
-        "image_url": "https://w.junreimap.com/images/points/697977/myyb7sh_1797013125024.webp"
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4io.jpg"
       }
     },
     {
@@ -26,19 +26,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.629123,
-          31.317965
+          139.43999,
+          35.647827
         ]
       },
       "properties": {
-        "point_id": "myyf031",
-        "point_name": "朱马交桥",
-        "bangumi_id": 697977,
-        "bangumi_title": "姑苏恋语",
+        "point_id": "39zlm4fj",
+        "point_name": "大栗川 飛び石",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
         "location": "",
-        "ep_cut": "",
-        "remark": "老城的街道和桥",
-        "image_url": "https://w.junreimap.com/images/points/697977/myyf031_1797013237975.webp"
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4fj.jpg"
       }
     },
     {
@@ -46,19 +46,459 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.60621,
-          31.333633
+          139.411818,
+          35.613478
         ]
       },
       "properties": {
-        "point_id": "myympnt",
-        "point_name": "苏州站北广场",
-        "bangumi_id": 697977,
-        "bangumi_title": "姑苏恋语",
+        "point_id": "39zlm4mj",
+        "point_name": "エコにこセンター前",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
         "location": "",
-        "ep_cut": "",
-        "remark": "男主赶火车",
-        "image_url": "https://w.junreimap.com/images/points/697977/myympnt_1797013592273.webp"
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4mj.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.446207,
+          35.647498
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm48f",
+        "point_name": "霞ヶ関橋（参考）",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm48f.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.446483,
+          35.647536
+        ]
+      },
+      "properties": {
+        "point_id": "ncacmvjeo",
+        "point_name": "霞ヶ関橋",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": "EP2",
+        "remark": "动画里叫多摩川，实际上这里是大栗川，背景的桥是霞ヶ関橋",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/272510/points/ncacmvjeo-1723991694557.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.438716,
+          35.648848
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm45q",
+        "point_name": "明神橋（参考）",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm45q.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.413358,
+          35.615434
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm467",
+        "point_name": "多摩市立唐木田図書館",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 3,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm467.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.453674,
+          35.651789
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm442",
+        "point_name": "多摩川 南側堤防",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 3,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm442.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.453206,
+          35.652221
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm49j",
+        "point_name": "多摩川 南側堤防",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 3,
+        "remark": "3,12話",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm49j.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.412496,
+          35.683103
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm4qm",
+        "point_name": "立日橋",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 4,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4qm.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.420334,
+          35.644964
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm4kt",
+        "point_name": "おふろの王様 多摩百草店",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 4,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4kt.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.445412,
+          35.646039
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm4qf",
+        "point_name": "いろは坂",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 6,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4qf.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.440424,
+          35.647997
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm4jq",
+        "point_name": "大栗川側の階段",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 9,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4jq.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.443297,
+          35.648496
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm3zl",
+        "point_name": "東寺方1丁目",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm3zl.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.442631,
+          35.645675
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm5hu",
+        "point_name": "桜ヶ丘4丁目",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm5hu.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.454569,
+          35.652013
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm4zg",
+        "point_name": "関戸橋下",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4zg.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.455437,
+          35.655281
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm4tj",
+        "point_name": "関戸橋北",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4tj.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.457336,
+          35.654993
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm4sj",
+        "point_name": "関戸橋北階段",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4sj.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.45388,
+          35.652022
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm559",
+        "point_name": "多摩川南側堤防",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm559.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.447844,
+          35.64793
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm58z",
+        "point_name": "霞ヶ関橋東",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm58z.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.454483,
+          35.651958
+        ]
+      },
+      "properties": {
+        "point_id": "39zlm5ih",
+        "point_name": "多摩川河川標識",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/272510/39zlm5ih.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.73801,
+          35.687562
+        ]
+      },
+      "properties": {
+        "point_id": "ufvtnnosb",
+        "point_name": "女子学院 中学校･高等学校",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/ufvtnnosb-1744021329776.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.09667,
+          35.809221
+        ]
+      },
+      "properties": {
+        "point_id": "utg22js39",
+        "point_name": "奥多摩駅",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 2,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/utg22js39-1745084083830.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.703676,
+          35.619261
+        ]
+      },
+      "properties": {
+        "point_id": "utgn0478x",
+        "point_name": "武蔵小山商店街 パルム",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/utgn0478x-1745085410355.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.703804,
+          35.619476
+        ]
+      },
+      "properties": {
+        "point_id": "utgsghjho",
+        "point_name": "武蔵小山商店街 パルム",
+        "bangumi_id": 272510,
+        "bangumi_title": "街角魔族",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/utgsghjho-1745085705897.jpg"
       }
     },
     {
@@ -5406,6 +5846,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.76857,
+          35.714309
+        ]
+      },
+      "properties": {
+        "point_id": "n1jpp7e",
+        "point_name": "上野动物园",
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "长颈鹿名叫ヒナタ，背景左边的楼是Renaissance Tower",
+        "image_url": "https://w.junreimap.com/images/points/214265/n1jpp7e_1797170073675.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           100.704581,
           13.864359
         ]
@@ -5419,6 +5879,126 @@
         "ep_cut": 3,
         "remark": "",
         "image_url": "https://w.junreimap.com/images/points/214265/myqnd5q_1797000233455.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.306386,
+          43.050043
+        ]
+      },
+      "properties": {
+        "point_id": "n1alyyt",
+        "point_name": "アフリカゾーン キリン館",
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "第5、6、9话为同一只长颈鹿",
+        "image_url": "https://w.junreimap.com/images/points/214265/n1alyyt_1797154879756.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.306382,
+          43.050064
+        ]
+      },
+      "properties": {
+        "point_id": "n1adp3u",
+        "point_name": "アフリカゾーン キリン館",
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "location": "",
+        "ep_cut": 6,
+        "remark": "第5、6、9话为同一只长颈鹿",
+        "image_url": "https://w.junreimap.com/images/points/214265/n1adp3u_1797154267815.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.306406,
+          43.050053
+        ]
+      },
+      "properties": {
+        "point_id": "n1arcpb",
+        "point_name": "アフリカゾーン キリン館",
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "location": "",
+        "ep_cut": 9,
+        "remark": "第5、6、9话为同一只长颈鹿",
+        "image_url": "https://w.junreimap.com/images/points/214265/n1arcpb_1797154887174.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.178977,
+          35.359696
+        ]
+      },
+      "properties": {
+        "point_id": "n1b5f5k",
+        "point_name": "ANIMAL WONDER REZOURT～サユリワールド",
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "location": "",
+        "ep_cut": 7,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/214265/n1b5f5k_1797155840584.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.800607,
+          35.260445
+        ]
+      },
+      "properties": {
+        "point_id": "myradjz",
+        "point_name": "富士サファリパーク 一般草食ゾーン",
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "location": "",
+        "ep_cut": 10,
+        "remark": "可能的位置，总之大致就在这个区域。背景为富士野生动物园的专用四驱车「ナビゲーションカー」",
+        "image_url": "https://w.junreimap.com/images/points/214265/myradjz_1797001273214.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.785263,
+          35.012384
+        ]
+      },
+      "properties": {
+        "point_id": "n1betyu",
+        "point_name": "京都市動物園 アフリカの草原",
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "location": "",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/214265/n1betyu_1797156020987.webp"
       }
     },
     {
@@ -5446,19 +6026,59 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          138.800607,
-          35.260445
+          120.628985,
+          31.318694
         ]
       },
       "properties": {
-        "point_id": "myradjz",
-        "point_name": "富士サファリパーク 一般草食ゾーン",
-        "bangumi_id": 214265,
-        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "point_id": "myyb7sh",
+        "point_name": "猫的天空之城概念书店（苏州平江路丁香店）",
+        "bangumi_id": 697977,
+        "bangumi_title": "姑苏恋语",
         "location": "",
-        "ep_cut": 10,
-        "remark": "可能的位置，总之大致就在这个区域。背景为富士野生动物园的专用四驱车「ナビゲーションカー」",
-        "image_url": "https://w.junreimap.com/images/points/214265/myradjz_1797001273214.webp"
+        "ep_cut": "",
+        "remark": "苏苏的画室",
+        "image_url": "https://w.junreimap.com/images/points/697977/myyb7sh_1797013125024.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.629123,
+          31.317965
+        ]
+      },
+      "properties": {
+        "point_id": "myyf031",
+        "point_name": "朱马交桥",
+        "bangumi_id": 697977,
+        "bangumi_title": "姑苏恋语",
+        "location": "",
+        "ep_cut": "",
+        "remark": "老城的街道和桥",
+        "image_url": "https://w.junreimap.com/images/points/697977/myyf031_1797013237975.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60621,
+          31.333633
+        ]
+      },
+      "properties": {
+        "point_id": "myympnt",
+        "point_name": "苏州站北广场",
+        "bangumi_id": 697977,
+        "bangumi_title": "姑苏恋语",
+        "location": "",
+        "ep_cut": "",
+        "remark": "男主赶火车",
+        "image_url": "https://w.junreimap.com/images/points/697977/myympnt_1797013592273.webp"
       }
     },
     {
@@ -913379,506 +913999,6 @@
         "ep_cut": 12,
         "remark": "最終話の場所",
         "image_url": "https://w.junreimap.com/images/points/29426/ukare8jow_1745237004006.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.45498,
-          35.651931
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm4io",
-        "point_name": "関戸橋南からの多摩川北側遠景",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4io.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.43999,
-          35.647827
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm4fj",
-        "point_name": "大栗川 飛び石",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4fj.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.411818,
-          35.613478
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm4mj",
-        "point_name": "エコにこセンター前",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4mj.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.446207,
-          35.647498
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm48f",
-        "point_name": "霞ヶ関橋（参考）",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm48f.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.446483,
-          35.647536
-        ]
-      },
-      "properties": {
-        "point_id": "ncacmvjeo",
-        "point_name": "霞ヶ関橋",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": "EP2",
-        "remark": "动画里叫多摩川，实际上这里是大栗川，背景的桥是霞ヶ関橋",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/272510/points/ncacmvjeo-1723991694557.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.438716,
-          35.648848
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm45q",
-        "point_name": "明神橋（参考）",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm45q.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.413358,
-          35.615434
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm467",
-        "point_name": "多摩市立唐木田図書館",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 3,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm467.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.453674,
-          35.651789
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm442",
-        "point_name": "多摩川 南側堤防",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 3,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm442.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.453206,
-          35.652221
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm49j",
-        "point_name": "多摩川 南側堤防",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 3,
-        "remark": "3,12話",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm49j.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.412496,
-          35.683103
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm4qm",
-        "point_name": "立日橋",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 4,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4qm.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.420334,
-          35.644964
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm4kt",
-        "point_name": "おふろの王様 多摩百草店",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 4,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4kt.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.445412,
-          35.646039
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm4qf",
-        "point_name": "いろは坂",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 6,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4qf.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.440424,
-          35.647997
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm4jq",
-        "point_name": "大栗川側の階段",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 9,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4jq.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.443297,
-          35.648496
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm3zl",
-        "point_name": "東寺方1丁目",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm3zl.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.442631,
-          35.645675
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm5hu",
-        "point_name": "桜ヶ丘4丁目",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm5hu.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.454569,
-          35.652013
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm4zg",
-        "point_name": "関戸橋下",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4zg.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.455437,
-          35.655281
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm4tj",
-        "point_name": "関戸橋北",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4tj.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.457336,
-          35.654993
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm4sj",
-        "point_name": "関戸橋北階段",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm4sj.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.45388,
-          35.652022
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm559",
-        "point_name": "多摩川南側堤防",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm559.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.447844,
-          35.64793
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm58z",
-        "point_name": "霞ヶ関橋東",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm58z.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.454483,
-          35.651958
-        ]
-      },
-      "properties": {
-        "point_id": "39zlm5ih",
-        "point_name": "多摩川河川標識",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/272510/39zlm5ih.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.73801,
-          35.687562
-        ]
-      },
-      "properties": {
-        "point_id": "ufvtnnosb",
-        "point_name": "女子学院 中学校･高等学校",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": "第1集",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/ufvtnnosb-1744021329776.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.09667,
-          35.809221
-        ]
-      },
-      "properties": {
-        "point_id": "utg22js39",
-        "point_name": "奥多摩駅",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": "第2集",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/utg22js39-1745084083830.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.703676,
-          35.619261
-        ]
-      },
-      "properties": {
-        "point_id": "utgn0478x",
-        "point_name": "武蔵小山商店街 パルム",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": "12集",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/utgn0478x-1745085410355.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.703804,
-          35.619476
-        ]
-      },
-      "properties": {
-        "point_id": "utgsghjho",
-        "point_name": "武蔵小山商店街 パルム",
-        "bangumi_id": 272510,
-        "bangumi_title": "街角魔族",
-        "location": "",
-        "ep_cut": "第5集",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/1468/bangumi/272510/points/utgsghjho-1745085705897.jpg"
       }
     },
     {
