@@ -3263,26 +3263,6 @@
     {
       "geometry": {
         "coordinates": [
-          138.492367,
-          36.719798
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "bangumi_id": 548156,
-        "bangumi_title": "青之箱 第二季",
-        "ep_cut": 8,
-        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhjbq1u-1795959968759.webp",
-        "location": "",
-        "point_id": "mhjbq1u",
-        "point_name": "志賀高原山の駅",
-        "remark": "看了下放假所有的滑雪场，通过官网可以看见这个有最为明显的相同雪山背景，但由于还没有找到公交车站只有60%的猜测"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
           138.397579,
           36.762328
         ],
@@ -3383,26 +3363,6 @@
     {
       "geometry": {
         "coordinates": [
-          138.19786,
-          36.806431
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "bangumi_id": 548156,
-        "bangumi_title": "青之箱 第二季",
-        "ep_cut": 8,
-        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mhmwmoq-1795965969238.webp",
-        "location": "",
-        "point_id": "mhmwmoq",
-        "point_name": "伊藤商店",
-        "remark": "虽然可以看见风格明显的桥，但旁边的围栏并没有找到相似的。左面商店的名称也不好推断。位置交给各位自己寻找了。"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
           138.202499,
           36.77436
         ],
@@ -3483,26 +3443,6 @@
     {
       "geometry": {
         "coordinates": [
-          138.189331,
-          36.74706
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "bangumi_id": 548156,
-        "bangumi_title": "青之箱 第二季",
-        "ep_cut": 8,
-        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/460306/points/mhlejzj-1795963477530.webp",
-        "location": "",
-        "point_id": "mhlejzj",
-        "point_name": "飯綱​東​高原​オート​キャンプ場（错误）",
-        "remark": "虽然根据动漫的取景位置来说，这里是最合适的。但我认为不正确，有更正确的位置各位更正一下。"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
           139.655029,
           35.853933
         ],
@@ -3511,7 +3451,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlq5qdw-1796213314114.webp",
         "location": "",
         "point_id": "mlq5qdw",
@@ -3531,7 +3471,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlq7adf-1796213374010.webp",
         "location": "",
         "point_id": "mlq7adf",
@@ -3551,7 +3491,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlq7d1j-1796213386946.webp",
         "location": "",
         "point_id": "mlq7d1j",
@@ -3571,7 +3511,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqc1iu-1796213592499.webp",
         "location": "",
         "point_id": "mlqc1iu",
@@ -3591,7 +3531,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlq8048-1796213413197.webp",
         "location": "",
         "point_id": "mlq8048",
@@ -3611,7 +3551,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqc5sk-1796213600395.webp",
         "location": "",
         "point_id": "mlqc5sk",
@@ -3631,7 +3571,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqc7t1-1796213616289.webp",
         "location": "",
         "point_id": "mlqc7t1",
@@ -3651,7 +3591,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqgofv-1796213818749.webp",
         "location": "",
         "point_id": "mlqgofv",
@@ -3671,7 +3611,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqhcln-1796213844522.webp",
         "location": "",
         "point_id": "mlqhcln",
@@ -3691,7 +3631,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqheng-1796213860148.webp",
         "location": "",
         "point_id": "mlqheng",
@@ -3711,7 +3651,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqhgeb-1796213869530.webp",
         "location": "",
         "point_id": "mlqhgeb",
@@ -3731,7 +3671,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqii9k-1796213895223.webp",
         "location": "",
         "point_id": "mlqii9k",
@@ -3751,7 +3691,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqnhjo-1796214147412.webp",
         "location": "",
         "point_id": "mlqnhjo",
@@ -3771,7 +3711,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqnkc7-1796214139783.webp",
         "location": "",
         "point_id": "mlqnkc7",
@@ -3791,7 +3731,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqnese-1796214157458.webp",
         "location": "",
         "point_id": "mlqnese",
@@ -3811,7 +3751,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqne9c-1796214163911.webp",
         "location": "",
         "point_id": "mlqne9c",
@@ -3831,7 +3771,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqnalx-1796214172411.webp",
         "location": "",
         "point_id": "mlqnalx",
@@ -3851,7 +3791,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqn7u5-1796214191545.webp",
         "location": "",
         "point_id": "mlqn7u5",
@@ -3871,7 +3811,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqn96o-1796214197702.webp",
         "location": "",
         "point_id": "mlqn96o",
@@ -3891,7 +3831,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqn4nq-1796214205659.webp",
         "location": "",
         "point_id": "mlqn4nq",
@@ -3911,7 +3851,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqn60k-1796214245635.webp",
         "location": "",
         "point_id": "mlqn60k",
@@ -3931,7 +3871,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqt9bn-1796214392131.webp",
         "location": "",
         "point_id": "mlqt9bn",
@@ -3951,7 +3891,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "7",
+        "ep_cut": 7,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mlqvqzl-1796214507320.webp",
         "location": "",
         "point_id": "mlqvqzl",
@@ -3971,7 +3911,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "9",
+        "ep_cut": 9,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mrhfn5s-1796561438442.webp",
         "location": "",
         "point_id": "mrhfn5s",
@@ -3991,7 +3931,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "9",
+        "ep_cut": 9,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mrhhjxd-1796561583676.webp",
         "location": "",
         "point_id": "mrhhjxd",
@@ -4011,7 +3951,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "9",
+        "ep_cut": 9,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mrhsymq-1796562064100.webp",
         "location": "",
         "point_id": "mrhsymq",
@@ -4031,7 +3971,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "9",
+        "ep_cut": 9,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mrht866-1796562109950.webp",
         "location": "",
         "point_id": "mrht866",
@@ -4051,7 +3991,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "9",
+        "ep_cut": 9,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mricaux-1796562964201.webp",
         "location": "",
         "point_id": "mricaux",
@@ -4071,7 +4011,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "8",
+        "ep_cut": 8,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mrlailx-1796567920774.webp",
         "location": "",
         "point_id": "mrlailx",
@@ -4091,7 +4031,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "8",
+        "ep_cut": 8,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mrnq9cq-1796572014984.webp",
         "location": "",
         "point_id": "mrnq9cq",
@@ -4111,7 +4051,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "8",
+        "ep_cut": 8,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mrnvy6p-1796572282709.webp",
         "location": "",
         "point_id": "mrnvy6p",
@@ -4131,7 +4071,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "8",
+        "ep_cut": 8,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mrnvuxd-1796572273149.webp",
         "location": "",
         "point_id": "mrnvuxd",
@@ -4151,7 +4091,7 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "8",
+        "ep_cut": 8,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mrnvenm-1796572256892.webp",
         "location": "",
         "point_id": "mrnvenm",
@@ -4171,12 +4111,192 @@
       "properties": {
         "bangumi_id": 548156,
         "bangumi_title": "青之箱 第二季",
-        "ep_cut": "8",
+        "ep_cut": 8,
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/mrnuoy4-1796572234231.webp",
         "location": "",
         "point_id": "mrnuoy4",
         "point_name": "スカイ​カフェ​ノゾキ（两天滑雪的位置不一样）",
         "remark": "虽然后面的建筑很相似但不一样。旁边的防山的建筑相似度很高。各位根据房屋的位置来拍。给制作组滑雪滑爽了。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.696836,
+          35.753983
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/n36u1kf-1797269264195.webp",
+        "location": "",
+        "point_id": "n36u1kf",
+        "point_name": "カフェYoko",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.696828,
+          35.753996
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/n36vaso-1797269309872.webp",
+        "location": "",
+        "point_id": "n36vaso",
+        "point_name": "カフェYoko",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.696822,
+          35.753989
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/n36vza7-1797269317621.webp",
+        "location": "",
+        "point_id": "n36vza7",
+        "point_name": "カフェYoko",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.660026,
+          35.774902
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/n36zado-1797269470621.webp",
+        "location": "",
+        "point_id": "n36zado",
+        "point_name": "マイキャッスル​東武​練馬",
+        "remark": "后面的房子"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.66051,
+          35.774841
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/n36zcr7-1797269777833.webp",
+        "location": "",
+        "point_id": "n36zcr7",
+        "point_name": "マイキャッスル​東武​練馬",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.660381,
+          35.774844
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/n37649r-1797269799552.webp",
+        "location": "",
+        "point_id": "n37649r",
+        "point_name": "マイキャッスル​東武​練馬",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.66124,
+          35.77466
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/n376yxz-1797269830195.webp",
+        "location": "",
+        "point_id": "n376yxz",
+        "point_name": "コーポベル（错）",
+        "remark": "不用过来拍摄，位置不对，各位可以找找其他位置拍摄。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.195973,
+          36.808687
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/n37dkpj-1797270148914.webp",
+        "location": "",
+        "point_id": "n37dkpj",
+        "point_name": "Opt Kobayashi オプトコバヤシ",
+        "remark": "各位根据左面的黄色房子来拍摄"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.189521,
+          36.745293
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 548156,
+        "bangumi_title": "青之箱 第二季",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/points/548156/n37kbt8_1797270467521.webp",
+        "location": "",
+        "point_id": "n37kbt8",
+        "point_name": "レイクサイド・​リバティ",
+        "remark": "日本网友的位置，需要各位实地拍摄"
       },
       "type": "Feature"
     }
