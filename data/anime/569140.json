@@ -12,6 +12,20 @@
   "id": 569140,
   "points": [
     {
+      "ep_cut": 2,
+      "id": "n5py2gg",
+      "image_path": "/images/points/569140/n5py2gg_1797422254650.webp",
+      "image_url": "https://w.junreimap.com/images/points/569140/n5py2gg_1797422254650.webp",
+      "lat": 34.513488,
+      "lng": 135.793546,
+      "location": "奈良",
+      "name": "近鉄百貨店 橿原店",
+      "remark": "",
+      "status_code": "1057",
+      "user_id": null,
+      "zoom": 162
+    },
+    {
       "ep_cut": 12,
       "id": "m3ywq53",
       "image_path": "/images/points/569140/m3ywq53_1795139596982.webp",
@@ -194,7 +208,7 @@
       "zoom": 20431
     }
   ],
-  "points_count": 13,
+  "points_count": 14,
   "rating": 6.7,
   "region": "奈良県",
   "short_name": "",

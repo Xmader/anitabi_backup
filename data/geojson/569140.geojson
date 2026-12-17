@@ -3,6 +3,26 @@
     {
       "geometry": {
         "coordinates": [
+          135.793546,
+          34.513488
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 569140,
+        "bangumi_title": "堕天使小高音的复仇",
+        "ep_cut": 2,
+        "image_url": "https://w.junreimap.com/images/points/569140/n5py2gg_1797422254650.webp",
+        "location": "奈良",
+        "point_id": "n5py2gg",
+        "point_name": "近鉄百貨店 橿原店",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           135.12859,
           34.644113
         ],
