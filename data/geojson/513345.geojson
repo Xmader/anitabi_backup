@@ -5763,6 +5763,26 @@
     {
       "geometry": {
         "coordinates": [
+          139.710953,
+          35.696613
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 513345,
+        "bangumi_title": "薰香花朵凛然绽放",
+        "ep_cut": 13,
+        "image_url": "https://w.junreimap.com/images/points/513345/n7jmd06_1797532605780.webp",
+        "location": "东新宿站-新宿区-东京都",
+        "point_id": "n7jmd06",
+        "point_name": "西向天神社",
+        "remark": "【待验证】动画完结一年多后，神社的完全一致的取景地点仍然是个谜。在谷歌街景多方对比后，位于新宿的西向天神社可以被看做是最接近的神社之一，但石垣和围墙样式与作品中仍不符。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           139.84741,
           35.742251
         ],

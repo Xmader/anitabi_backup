@@ -4044,6 +4044,20 @@
       "zoom": 31
     },
     {
+      "ep_cut": 13,
+      "id": "n7jmd06",
+      "image_path": "/images/points/513345/n7jmd06_1797532605780.webp",
+      "image_url": "https://w.junreimap.com/images/points/513345/n7jmd06_1797532605780.webp",
+      "lat": 35.696613,
+      "lng": 139.710953,
+      "location": "东新宿站-新宿区-东京都",
+      "name": "西向天神社",
+      "remark": "【待验证】动画完结一年多后，神社的完全一致的取景地点仍然是个谜。在谷歌街景多方对比后，位于新宿的西向天神社可以被看做是最接近的神社之一，但石垣和围墙样式与作品中仍不符。",
+      "status_code": "2168",
+      "user_id": 3105,
+      "zoom": 678
+    },
+    {
       "ep_cut": 1,
       "id": "2oe9rzw",
       "image_path": "/images/points/513345/2oe9rzw_1752839075071.jpg",
@@ -8188,12 +8202,12 @@
       "zoom": 89
     }
   ],
-  "points_count": 584,
+  "points_count": 585,
   "rating": 7.6,
   "region": "東京都",
   "short_name": "花薰凛然",
   "theme_meta": [
-    "/images/ptheme/513345_100_76.webp?v=hhh3l",
+    "/images/ptheme/513345_100_76.webp?v=hu4f2",
     [
       "274blxx",
       "5jdzuzf",
@@ -8483,6 +8497,7 @@
       "2gxz86p",
       "2gxzb9g",
       "2gxzee8",
+      "n7jmd06",
       "2oe9rzw",
       "3b1f77r",
       "2oeaeti",
@@ -8779,7 +8794,7 @@
       "2ogb8cb",
       "2yplwng"
     ],
-    1762127129291,
+    1797532680772,
     100,
     76
   ],
