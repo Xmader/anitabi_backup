@@ -5859,6 +5859,46 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.854494,
+          35.638463
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 583729,
+        "bangumi_title": "BanG Dream! YUME∞MITA",
+        "ep_cut": "10",
+        "image_url": "https://w.junreimap.com/images/user/1bbca162-577d-47dc-95b9-166e8f0c97a8/uploads/285f1d500d2af4574bba88489003934c7ca1391f98d4be62df1cb977d59193b1.jpg",
+        "location": "",
+        "point_id": "aba54225-66e5-547d-bc1d-2425809cc46c",
+        "point_name": "葛西海滨公园",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.767957,
+          35.698113
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 583729,
+        "bangumi_title": "BanG Dream! YUME∞MITA",
+        "ep_cut": "10",
+        "image_url": "https://w.junreimap.com/images/user/1bbca162-577d-47dc-95b9-166e8f0c97a8/uploads/4fba859d7dd577a8fa495c738a506c358c21996fae4fde70a8c61f0dfaf6f3c6.jpg",
+        "location": "",
+        "point_id": "0562e69e-ee1e-5124-833b-563a990d4792",
+        "point_name": "RAKU SPA 1010",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

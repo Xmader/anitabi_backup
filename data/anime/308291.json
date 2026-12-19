@@ -92,8 +92,8 @@
       "name": "大阪大学豊中キャンパス",
       "remark": "",
       "status_code": 1127,
-      "user_id": 15423,
-      "zoom": 5689
+      "user_id": 178,
+      "zoom": 179
     },
     {
       "ep_cut": "",
@@ -106,16 +106,86 @@
       "name": "ユニバーサル・スタジオ・アーチ・ゲート",
       "remark": "",
       "status_code": 1127,
-      "user_id": 15423,
+      "user_id": 7024,
       "zoom": 112
+    },
+    {
+      "ep_cut": "",
+      "id": "n8gt7pt",
+      "image_path": "/images/points/308291/n8gt7pt_1797588830755.webp",
+      "image_url": "https://w.junreimap.com/images/points/308291/n8gt7pt_1797588830755.webp",
+      "lat": 34.818661,
+      "lng": 135.531429,
+      "location": "",
+      "name": "阪大病院前",
+      "remark": "",
+      "status_code": "2183",
+      "user_id": 8581,
+      "zoom": 1029
+    },
+    {
+      "ep_cut": "",
+      "id": "n8h9owm",
+      "image_path": "/images/points/308291/n8h9owm_1797589089606.webp",
+      "image_url": "https://w.junreimap.com/images/points/308291/n8h9owm_1797589089606.webp",
+      "lat": 34.702093,
+      "lng": 135.489634,
+      "location": "",
+      "name": "J・Bハウス",
+      "remark": "",
+      "status_code": "2183",
+      "user_id": 7024,
+      "zoom": 200
+    },
+    {
+      "ep_cut": "",
+      "id": "n8hc0x9",
+      "image_path": "/images/points/308291/n8hc0x9_1797589218053.webp",
+      "image_url": "https://w.junreimap.com/images/points/308291/n8hc0x9_1797589218053.webp",
+      "lat": 34.734039,
+      "lng": 135.402288,
+      "location": "",
+      "name": "ラポルト立花",
+      "remark": "",
+      "status_code": "2183",
+      "user_id": 8248,
+      "zoom": 1517
+    },
+    {
+      "ep_cut": "",
+      "id": "n8hguti",
+      "image_path": "/images/points/308291/n8hguti_1797589467327.webp",
+      "image_url": "https://w.junreimap.com/images/points/308291/n8hguti_1797589467327.webp",
+      "lat": 34.805705,
+      "lng": 135.455217,
+      "location": "",
+      "name": "大阪大学CELAS",
+      "remark": "大概率是再创作的教室，由A204、A305的白板、凳子和B207的教室结构组合而成。",
+      "status_code": "2183",
+      "user_id": 178,
+      "zoom": 5644
+    },
+    {
+      "ep_cut": "",
+      "id": "n8hxkhh",
+      "image_path": "/images/points/308291/n8hxkhh_1797590222164.webp",
+      "image_url": "https://w.junreimap.com/images/points/308291/n8hxkhh_1797590222164.webp",
+      "lat": 34.670921,
+      "lng": 135.147719,
+      "location": "",
+      "name": "神户市长田神社",
+      "remark": "",
+      "status_code": "2183",
+      "user_id": 29113,
+      "zoom": 2246
     }
   ],
-  "points_count": 7,
+  "points_count": 12,
   "rating": 5.4,
   "region": "名古屋市",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/308291.webp?v=h2isy",
+    "/images/ptheme/308291_100_76.webp?v=hu55p",
     [
       "m04maxxx6",
       "m04ofnyqt",
@@ -123,9 +193,16 @@
       "m04r8v9uc",
       "m04ssry36",
       "m04vybwfk",
-      "m050xxwdu"
+      "m050xxwdu",
+      "n8gt7pt",
+      "n8h9owm",
+      "n8hc0x9",
+      "n8hguti",
+      "n8hxkhh"
     ],
-    1720269263362
+    1797590227818,
+    100,
+    76
   ],
   "title_cn": "星光咖啡馆与死神之蝶",
   "title_en": "",
