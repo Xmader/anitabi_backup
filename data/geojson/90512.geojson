@@ -1,0 +1,25 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          76.316403,
+          35.514276
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 90512,
+        "bangumi_title": "战姬绝唱SYMPHOGEAR GX",
+        "ep_cut": "1",
+        "image_url": "https://w.junreimap.com/images/user/b7260c07-3ad0-4a36-b495-2d0d975c19b9/bangumi/90512/points/nazjfiy-1797740715384.webp",
+        "location": "K2(乔戈里峰)",
+        "point_id": "nazjfiy",
+        "point_name": "K2(Mount Qogir)",
+        "remark": "在本集中，为救援飞船防止撞峰被雪音克莉斯和立花响合力打穿，高度下降至8586米以下（即低于原世界第三峰干城章嘉峰）"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

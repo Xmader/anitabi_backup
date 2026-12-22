@@ -682,9 +682,23 @@
       "status_code": 0,
       "user_id": null,
       "zoom": 1
+    },
+    {
+      "ep_cut": "",
+      "id": "37a079d1-5c25-5ce4-a30a-a177675cd994",
+      "image_path": "/images/user/6d53af63-6b16-4965-8bd2-77c890add052/uploads/62e8ef92d3e9e4e89756f8a602a695d99a9dbe715c1dec407d5fdb4a0a8ccaac.jpg",
+      "image_url": "https://w.junreimap.com/images/user/6d53af63-6b16-4965-8bd2-77c890add052/uploads/62e8ef92d3e9e4e89756f8a602a695d99a9dbe715c1dec407d5fdb4a0a8ccaac.jpg",
+      "lat": 35.666063,
+      "lng": 139.759011,
+      "location": "",
+      "name": "新橋駅",
+      "remark": "",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 24
     }
   ],
-  "points_count": 48,
+  "points_count": 49,
   "rating": 8.3,
   "region": "东京都",
   "short_name": "",

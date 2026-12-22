@@ -1,5 +1,33 @@
 [
   {
+    "id": 3128,
+    "title_cn": "数码宝贝大冒险",
+    "title_jp": "デジモンアドベンチャー",
+    "title_en": "Digimon Adventure",
+    "region": "东京都",
+    "type": "TV",
+    "rating": 8.3,
+    "points_count": 49,
+    "center_lat": 35.664893,
+    "center_lng": 139.720913,
+    "cover_url": "https://w.junreimap.com/images/bangumi/3128.jpg",
+    "bgm_id": 1815
+  },
+  {
+    "id": 90512,
+    "title_cn": "战姬绝唱SYMPHOGEAR GX",
+    "title_jp": "戦姫絶唱シンフォギアGX",
+    "title_en": "",
+    "region": "",
+    "type": "TV",
+    "rating": 6.7,
+    "points_count": 1,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/0b/e4/90512_D8mqk.jpg",
+    "bgm_id": null
+  },
+  {
     "id": 308291,
     "title_cn": "星光咖啡馆与死神之蝶",
     "title_jp": "喫茶ステラと死神の蝶",
@@ -978,20 +1006,6 @@
     "center_lng": 135.900429,
     "cover_url": "https://w.junreimap.com/images/bangumi/72942.jpg",
     "bgm_id": 15320
-  },
-  {
-    "id": 3128,
-    "title_cn": "数码宝贝大冒险",
-    "title_jp": "デジモンアドベンチャー",
-    "title_en": "Digimon Adventure",
-    "region": "东京都",
-    "type": "TV",
-    "rating": 8.3,
-    "points_count": 48,
-    "center_lat": 35.664893,
-    "center_lng": 139.720913,
-    "cover_url": "https://w.junreimap.com/images/bangumi/3128.jpg",
-    "bgm_id": 1815
   },
   {
     "id": 4235,
