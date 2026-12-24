@@ -1199,6 +1199,46 @@
         "remark": "八千代的回忆中第一个出现的就是奈良平城京朱雀门，月亮位于西边的天空中。"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.782381,
+          35.000457
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 604826,
+        "bangumi_title": "超时空辉夜姬！",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/ne102zo-1797925534908.jpg",
+        "location": "",
+        "point_id": "ne102zo",
+        "point_name": "高台寺竹林",
+        "remark": "八千代玩偶/立牌后面的电脑桌面是京都高台寺竹林。相传丰臣秀吉遗孀宁宁曾在这里眺望陷落失火的大阪城。（详情与对比图见：https://b23.tv/os2myYw）"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.738603,
+          35.671187
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 604826,
+        "bangumi_title": "超时空辉夜姬！",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/ne1q981-1797925945213.jpg",
+        "location": "",
+        "point_id": "ne1q981",
+        "point_name": "ソーホー赤坂",
+        "remark": "截图左上角八千代机房斜对面的公寓"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

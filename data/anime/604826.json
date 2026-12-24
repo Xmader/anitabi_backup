@@ -666,8 +666,8 @@
       "name": "赤坂みすじ通り",
       "remark": "",
       "status_code": 0,
-      "user_id": 1632,
-      "zoom": 981
+      "user_id": 71,
+      "zoom": 71
     },
     {
       "ep_cut": "",
@@ -750,7 +750,7 @@
       "name": "六本木ヒルズ",
       "remark": "拍摄的角度在六本木ヒルズ的东侧。可能是麻布地区総合支所前站北侧的エコロパーク的角度。请后来的编辑者不要变更此坐标到六本木ヒルズ，点位应标注在拍摄地。\n原标点为六本木hills 楼体本体所在地，并非实际机位，本次找到实际机位并上传",
       "status_code": 2183,
-      "user_id": 1632,
+      "user_id": 1149,
       "zoom": 637
     },
     {
@@ -806,7 +806,7 @@
       "name": "USJ",
       "remark": "ユニバーサル・グローブ",
       "status_code": 2183,
-      "user_id": 348434,
+      "user_id": 39901,
       "zoom": 1654
     },
     {
@@ -848,16 +848,44 @@
       "name": "平城京朱雀門",
       "remark": "八千代的回忆中第一个出现的就是奈良平城京朱雀门，月亮位于西边的天空中。",
       "status_code": 0,
-      "user_id": null,
+      "user_id": 34829,
       "zoom": 4319
+    },
+    {
+      "ep_cut": "",
+      "id": "ne102zo",
+      "image_path": "/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/ne102zo-1797925534908.jpg",
+      "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/ne102zo-1797925534908.jpg",
+      "lat": 35.000457,
+      "lng": 135.782381,
+      "location": "",
+      "name": "高台寺竹林",
+      "remark": "八千代玩偶/立牌后面的电脑桌面是京都高台寺竹林。相传丰臣秀吉遗孀宁宁曾在这里眺望陷落失火的大阪城。（详情与对比图见：https://b23.tv/os2myYw）",
+      "status_code": 0,
+      "user_id": 34829,
+      "zoom": 310
+    },
+    {
+      "ep_cut": "",
+      "id": "ne1q981",
+      "image_path": "/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/ne1q981-1797925945213.jpg",
+      "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/ne1q981-1797925945213.jpg",
+      "lat": 35.671187,
+      "lng": 139.738603,
+      "location": "",
+      "name": "ソーホー赤坂",
+      "remark": "截图左上角八千代机房斜对面的公寓",
+      "status_code": 0,
+      "user_id": 71,
+      "zoom": 927
     }
   ],
-  "points_count": 60,
+  "points_count": 62,
   "rating": 7.1,
   "region": "立川市",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/604826_100_76.webp?v=hrb4b",
+    "/images/ptheme/604826_100_76.webp?v=hu9ri",
     [
       "f04vun0",
       "ack4iu6",
@@ -917,9 +945,12 @@
       "ai9rkuu",
       "avve84p",
       "f05uc2j",
-      "b0njiiu"
+      "b0njiiu",
+      "m7aarbp",
+      "ne102zo",
+      "ne1q981"
     ],
-    1789655757235,
+    1797948416334,
     100,
     76
   ],

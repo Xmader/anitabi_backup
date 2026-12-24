@@ -4203,8 +4203,8 @@
     {
       "geometry": {
         "coordinates": [
-          135.855135,
-          34.934517
+          135.855327,
+          34.934205
         ],
         "type": "Point"
       },
@@ -4216,7 +4216,7 @@
         "location": "",
         "point_id": "kuy9wcc5n",
         "point_name": "アクトパル宇治",
-        "remark": ""
+        "remark": "魚の館"
       },
       "type": "Feature"
     },
@@ -6817,6 +6817,146 @@
         "point_id": "gk0e0r3",
         "point_name": "京都外環状線",
         "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.855672,
+          34.933868
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 283643,
+        "bangumi_title": "吹响吧！上低音号 3",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2747/bangumi/283643/points/nfawa08-1798001667030.webp",
+        "location": "",
+        "point_id": "nfawa08",
+        "point_name": "アクトパル宇治",
+        "remark": "研修室（和室）"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.855697,
+          34.934001
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 283643,
+        "bangumi_title": "吹响吧！上低音号 3",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2747/bangumi/283643/points/nfb05lz-1798001838222.webp",
+        "location": "",
+        "point_id": "nfb05lz",
+        "point_name": "アクトパル宇治",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.855698,
+          34.93402
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 283643,
+        "bangumi_title": "吹响吧！上低音号 3",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/user/2747/bangumi/283643/points/nfb3fwb-1798002005138.webp",
+        "location": "",
+        "point_id": "nfb3fwb",
+        "point_name": "アクトパル宇治",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.855201,
+          34.934472
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 283643,
+        "bangumi_title": "吹响吧！上低音号 3",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/user/2747/bangumi/283643/points/nfb5vs8-1798002092823.webp",
+        "location": "",
+        "point_id": "nfb5vs8",
+        "point_name": "アクトパル宇治",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.855201,
+          34.934472
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 283643,
+        "bangumi_title": "吹响吧！上低音号 3",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/user/2747/bangumi/283643/points/nfb6zca-1798002167533.webp",
+        "location": "",
+        "point_id": "nfb6zca",
+        "point_name": "アクトパル宇治",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.854962,
+          34.934707
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 283643,
+        "bangumi_title": "吹响吧！上低音号 3",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/user/2747/bangumi/283643/points/nfb9ax0-1798002255863.webp",
+        "location": "",
+        "point_id": "nfb9ax0",
+        "point_name": "アクトパル宇治",
+        "remark": "花の館"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.853152,
+          34.937926
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 283643,
+        "bangumi_title": "吹响吧！上低音号 3",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/user/2747/bangumi/283643/points/nfbh859-1798002625871.webp",
+        "location": "",
+        "point_id": "nfbh859",
+        "point_name": "アクトパル宇治",
+        "remark": "坐的地方是上山小路路灯旁边"
       },
       "type": "Feature"
     }

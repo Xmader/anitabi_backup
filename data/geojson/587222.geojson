@@ -1,0 +1,105 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          121.394503,
+          31.220555
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 587222,
+        "bangumi_title": "痴情妹妹纱雪的兄控日记",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/587222/nele5ek_1797958925743.webp",
+        "location": "",
+        "point_id": "nele5ek",
+        "point_name": "苏州河绿道",
+        "remark": "长风1号绿地 远处双子塔是环球港"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.363563,
+          31.192514
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 587222,
+        "bangumi_title": "痴情妹妹纱雪的兄控日记",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/587222/nelkgxh_1797959113781.webp",
+        "location": "",
+        "point_id": "nelkgxh",
+        "point_name": "上海动物园",
+        "remark": "看熊猫"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.397579,
+          31.213347
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 587222,
+        "bangumi_title": "痴情妹妹纱雪的兄控日记",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/587222/nelnwl9_1797959329082.webp",
+        "location": "",
+        "point_id": "nelnwl9",
+        "point_name": "娄山关路地铁站前",
+        "remark": "4口 天山路"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.397637,
+          31.213647
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 587222,
+        "bangumi_title": "痴情妹妹纱雪的兄控日记",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/587222/neloxsl_1797959405918.webp",
+        "location": "",
+        "point_id": "neloxsl",
+        "point_name": "商场",
+        "remark": "现在这里叫“巴黎春天·悦汇天山”"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.412309,
+          31.210097
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 587222,
+        "bangumi_title": "痴情妹妹纱雪的兄控日记",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/587222/nem4jiz_1797960084766.webp",
+        "location": "",
+        "point_id": "nem4jiz",
+        "point_name": "高架桥",
+        "remark": "延安高架和地铁3、4号线交汇"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

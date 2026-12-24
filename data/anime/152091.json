@@ -3212,7 +3212,7 @@
       "lng": 135.85629,
       "location": "",
       "name": "アクトパル宇治",
-      "remark": "无公共交通，走路进去可能要近四个小时，从宇治打车过去单程约20分钟，5000日元(来回打到的都是七座车)，注意在活动中心APP叫不到车，建议先行在宇治预约，实在不行麻烦活动中心的工作人员帮忙call一辆过来，车开过来接你不会多收调度费，请放心",
+      "remark": "现在管理栋一楼和二楼都在装修，至2027年3月后，一楼无法拍摄，二楼仅部分地方可拍摄\n无公共交通，走路进去可能要近四个小时，从宇治打车过去单程约20分钟，5000日元(来回打到的都是七座车)，注意在活动中心APP叫不到车，建议先行在宇治预约，实在不行麻烦活动中心的工作人员帮忙call一辆过来，车开过来接你不会多收调度费，请放心",
       "status_code": 1000,
       "user_id": 48,
       "zoom": 8
@@ -3320,14 +3320,14 @@
       "id": "kq95gm1cd",
       "image_path": "/images/points/152091/kq95gm1cd_1716622830907.jpg",
       "image_url": "https://w.junreimap.com/images/points/152091/kq95gm1cd_1716622830907.jpg",
-      "lat": 34.933933,
-      "lng": 135.855614,
+      "lat": 34.934559,
+      "lng": 135.85505,
       "location": "",
       "name": "宇治市​総合​野外​活動​センター（未确定）",
-      "remark": "",
+      "remark": "花の館",
       "status_code": 1000,
       "user_id": 15,
-      "zoom": 15
+      "zoom": 4
     },
     {
       "ep_cut": 3,
@@ -3551,7 +3551,7 @@
       "remark": "",
       "status_code": 1000,
       "user_id": 0,
-      "zoom": 3
+      "zoom": 1
     },
     {
       "ep_cut": 3,
@@ -3565,7 +3565,7 @@
       "remark": "宿舍楼一般无法进入，详询现场工作人员，予約状況：https://www.actpal-uji.com/booking-status/",
       "status_code": 1000,
       "user_id": 3,
-      "zoom": 5
+      "zoom": 4
     },
     {
       "ep_cut": 3,
@@ -3579,7 +3579,7 @@
       "remark": "",
       "status_code": 1000,
       "user_id": 0,
-      "zoom": 8
+      "zoom": 3
     },
     {
       "ep_cut": 3,
@@ -3719,7 +3719,7 @@
       "remark": "",
       "status_code": 1000,
       "user_id": 7,
-      "zoom": 10
+      "zoom": 9
     },
     {
       "ep_cut": 3,
@@ -3740,14 +3740,14 @@
       "id": "kq95t8b49",
       "image_path": "/images/points/152091/kq95t8b49_1716622845303.jpg",
       "image_url": "https://w.junreimap.com/images/points/152091/kq95t8b49_1716622845303.jpg",
-      "lat": 34.934565,
-      "lng": 135.854856,
+      "lat": 34.93459,
+      "lng": 135.855046,
       "location": "",
       "name": "アクトパル宇治 宿泊棟（未确定）",
-      "remark": "",
+      "remark": "久美子住的房间是 花の館 あざみ\n可提前预约入住\n久美子的房间是 花の館 あざみ",
       "status_code": 1000,
       "user_id": 8,
-      "zoom": 8
+      "zoom": 4
     },
     {
       "ep_cut": 3,
@@ -3768,14 +3768,14 @@
       "id": "kq9dvluq9",
       "image_path": "/images/points/152091/kq9dvluq9_1716623332838.jpg",
       "image_url": "https://w.junreimap.com/images/points/152091/kq9dvluq9_1716623332838.jpg",
-      "lat": 34.934505,
-      "lng": 135.854905,
+      "lat": 34.93399,
+      "lng": 135.855653,
       "location": "",
       "name": "アクトパル宇治 宿泊棟（未确定）",
       "remark": "",
       "status_code": 1000,
       "user_id": 1,
-      "zoom": 1
+      "zoom": 2
     },
     {
       "ep_cut": 3,
@@ -3880,14 +3880,14 @@
       "id": "kq95wgkao",
       "image_path": "/images/points/152091/kq95wgkao_1716622851064.jpg",
       "image_url": "https://w.junreimap.com/images/points/152091/kq95wgkao_1716622851064.jpg",
-      "lat": 34.934671,
-      "lng": 135.854781,
+      "lat": 34.933984,
+      "lng": 135.855661,
       "location": "",
       "name": "アクトパル宇治 宿泊棟 汤（未确定）",
       "remark": "",
       "status_code": 1000,
       "user_id": 1,
-      "zoom": 1
+      "zoom": 5
     },
     {
       "ep_cut": 3,
@@ -4139,7 +4139,7 @@
       "remark": "",
       "status_code": 1000,
       "user_id": 7,
-      "zoom": 27
+      "zoom": 19
     },
     {
       "ep_cut": 3,
@@ -4419,7 +4419,7 @@
       "remark": "",
       "status_code": 1000,
       "user_id": 6,
-      "zoom": 12
+      "zoom": 18
     },
     {
       "ep_cut": 3,
@@ -4559,7 +4559,7 @@
       "remark": "",
       "status_code": 1000,
       "user_id": 10,
-      "zoom": 11
+      "zoom": 10
     },
     {
       "ep_cut": 3,
@@ -6135,7 +6135,7 @@
   "region": "宇治市",
   "short_name": "京吹2",
   "theme_meta": [
-    "/images/ptheme/152091_100_76.webp?v=hpwhk",
+    "/images/ptheme/152091_100_76.webp?v=huasf",
     [
       "atdmu5ot3",
       "kq5gkb5y5",
@@ -6575,7 +6575,7 @@
       "gk06ioo",
       "gk06k9k"
     ],
-    1785718575352,
+    1798028147076,
     100,
     76
   ],
