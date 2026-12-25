@@ -499,7 +499,7 @@
       "remark": "９話※エスカレーターは反転",
       "status_code": 0,
       "user_id": 20,
-      "zoom": 1070
+      "zoom": 1053
     },
     {
       "ep_cut": 9,
@@ -933,15 +933,71 @@
       "remark": "车棚和动画里有些出入【仅学园祭期间开放，平日不法侵入最高三年拘禁，请文明巡礼】",
       "status_code": 2176,
       "user_id": 12,
-      "zoom": 2175
+      "zoom": 2002
+    },
+    {
+      "ep_cut": 9,
+      "id": "nhadzi9",
+      "image_path": "/images/points/54433/nhadzi9_1798123305323.webp",
+      "image_url": "https://w.junreimap.com/images/points/54433/nhadzi9_1798123305323.webp",
+      "lat": 35.637964,
+      "lng": 140.069017,
+      "location": "",
+      "name": "真砂二丁目の丁字路",
+      "remark": "第9话花火大会后，八幡和结衣在路灯下停步交谈。从路口东南侧向西北看，可以对照左侧的凸窗、电线杆、双卷帘门和右侧的停车位。动画对窗户数量等细节有所改动。",
+      "status_code": "2176",
+      "user_id": 4,
+      "zoom": 4
+    },
+    {
+      "ep_cut": 9,
+      "id": "nhch98x",
+      "image_path": "/images/points/54433/nhch98x_1798129491712.webp",
+      "image_url": "https://w.junreimap.com/images/points/54433/nhch98x_1798129491712.webp",
+      "lat": 35.637935,
+      "lng": 140.069032,
+      "location": "",
+      "name": "真砂二丁目の丁字路",
+      "remark": "",
+      "status_code": "2176",
+      "user_id": 3,
+      "zoom": 4
+    },
+    {
+      "ep_cut": 9,
+      "id": "nhecoz0",
+      "image_path": "/images/points/54433/nhecoz0_1798129041066.webp",
+      "image_url": "https://w.junreimap.com/images/points/54433/nhecoz0_1798129041066.webp",
+      "lat": 35.637951,
+      "lng": 140.069055,
+      "location": "",
+      "name": "真砂二丁目の丁字路",
+      "remark": "",
+      "status_code": "2176",
+      "user_id": 3,
+      "zoom": 4
+    },
+    {
+      "ep_cut": "",
+      "id": "nhbdhsp",
+      "image_path": "/images/points/54433/nhbdhsp_1798123432259.webp",
+      "image_url": "https://w.junreimap.com/images/points/54433/nhbdhsp_1798123432259.webp",
+      "lat": 35.63798,
+      "lng": 140.069045,
+      "location": "",
+      "name": "真砂二丁目の丁字路",
+      "remark": "",
+      "status_code": "2176",
+      "user_id": 3,
+      "zoom": 1276
     }
   ],
-  "points_count": 66,
+  "points_count": 70,
   "rating": 7.5,
   "region": "千叶市",
   "short_name": "春物",
   "theme_meta": [
-    "/images/ptheme/54433_100_76.webp?v=hsvum",
+    "/images/ptheme/54433_100_76.webp?v=huc3d",
     [
       "auh3tefqd",
       "d4d1548a",
@@ -1008,9 +1064,13 @@
       "g1pmntg",
       "g2r0mb3",
       "g2r1w49",
-      "g2r35hh"
+      "g2r35hh",
+      "nhadzi9",
+      "nhch98x",
+      "nhecoz0",
+      "nhbdhsp"
     ],
-    1794067122571,
+    1798129502318,
     100,
     76
   ],

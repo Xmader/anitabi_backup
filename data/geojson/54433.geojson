@@ -1319,6 +1319,86 @@
         "remark": "车棚和动画里有些出入【仅学园祭期间开放，平日不法侵入最高三年拘禁，请文明巡礼】"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.069017,
+          35.637964
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 54433,
+        "bangumi_title": "我的青春恋爱物语果然有问题",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/points/54433/nhadzi9_1798123305323.webp",
+        "location": "",
+        "point_id": "nhadzi9",
+        "point_name": "真砂二丁目の丁字路",
+        "remark": "第9话花火大会后，八幡和结衣在路灯下停步交谈。从路口东南侧向西北看，可以对照左侧的凸窗、电线杆、双卷帘门和右侧的停车位。动画对窗户数量等细节有所改动。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.069032,
+          35.637935
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 54433,
+        "bangumi_title": "我的青春恋爱物语果然有问题",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/points/54433/nhch98x_1798129491712.webp",
+        "location": "",
+        "point_id": "nhch98x",
+        "point_name": "真砂二丁目の丁字路",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.069055,
+          35.637951
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 54433,
+        "bangumi_title": "我的青春恋爱物语果然有问题",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/points/54433/nhecoz0_1798129041066.webp",
+        "location": "",
+        "point_id": "nhecoz0",
+        "point_name": "真砂二丁目の丁字路",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.069045,
+          35.63798
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 54433,
+        "bangumi_title": "我的青春恋爱物语果然有问题",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/54433/nhbdhsp_1798123432259.webp",
+        "location": "",
+        "point_id": "nhbdhsp",
+        "point_name": "真砂二丁目の丁字路",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

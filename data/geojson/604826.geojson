@@ -1239,6 +1239,66 @@
         "remark": "截图左上角八千代机房斜对面的公寓"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.837064,
+          34.68944
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 604826,
+        "bangumi_title": "超时空辉夜姬！",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/ng1yc8k-1798047138129.jpg",
+        "location": "正仓院",
+        "point_id": "ng1yc8k",
+        "point_name": "大仏池",
+        "remark": "CIA和海蛞蝓辉夜从正仓院偷完辉光竹路过大佛池。画师参考的应该是2017-20年间的照片（谷歌街景），左边那个树20年死了，大佛池南侧西边与路平行的栅栏旁只剩右边那棵了。远景能看到西仓库的屋顶和一些树都能和实景照片对上。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.838596,
+          34.691953
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 604826,
+        "bangumi_title": "超时空辉夜姬！",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/ng2x6ex-1798048728621.jpg",
+        "location": "正仓院",
+        "point_id": "ng2x6ex",
+        "point_name": "正倉院",
+        "remark": "辉夜的飞船辉光竹被古日本人捡走存到正仓院了，后来她又和CIA一起来这偷笋了。（忘了从哪看到的，不过挺好认的应该。）"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.769867,
+          35.553079
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 604826,
+        "bangumi_title": "超时空辉夜姬！",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/ng694b6-1798054374817.jpg",
+        "location": "",
+        "point_id": "ng694b6",
+        "point_name": "羽田空港",
+        "remark": "左下角是东京羽田机场1955年建成的旧航站楼，早拆了"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

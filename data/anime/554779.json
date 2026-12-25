@@ -150,14 +150,42 @@
       "status_code": "2198",
       "user_id": 42,
       "zoom": 589
+    },
+    {
+      "ep_cut": 10,
+      "id": "512270c9",
+      "image_path": "/images/points/554779/512270c9_1798131201950.webp",
+      "image_url": "https://w.junreimap.com/images/points/554779/512270c9_1798131201950.webp",
+      "lat": 35.704116,
+      "lng": 139.599254,
+      "location": "",
+      "name": "今野書店",
+      "remark": "西荻窪站北口附近。画面中的「小野書店」保留了绿色横招、白色书页图案、店外书架和右侧瓷砖柱。",
+      "status_code": "2176",
+      "user_id": 6245,
+      "zoom": 91
+    },
+    {
+      "ep_cut": 11,
+      "id": "411655fd",
+      "image_path": "/images/points/554779/411655fd_1798131324646.webp",
+      "image_url": "https://w.junreimap.com/images/points/554779/411655fd_1798131324646.webp",
+      "lat": 35.654144,
+      "lng": 139.76268,
+      "location": "",
+      "name": "竹芝客船ターミナル",
+      "remark": "前往伊豆大岛的集合地点。玻璃门上方有深色悬挂牌，门框、圆柱和候船厅布局与实景相符。标记为客船航站楼位置。",
+      "status_code": "2176",
+      "user_id": 6703,
+      "zoom": 260
     }
   ],
-  "points_count": 10,
+  "points_count": 12,
   "rating": 7.6,
   "region": "",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/554779_100_76.webp?v=htsim",
+    "/images/ptheme/554779_100_76.webp?v=huc48",
     [
       "l2svyhv",
       "lf0jkhc",
@@ -168,9 +196,11 @@
       "mrkbwai",
       "mrnc4oc",
       "ms7vuew",
-      "ms8jz5g"
+      "ms8jz5g",
+      "512270c9",
+      "411655fd"
     ],
-    1796607278252,
+    1798131379327,
     100,
     76
   ],

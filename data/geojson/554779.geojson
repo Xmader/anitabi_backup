@@ -199,6 +199,46 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.599254,
+          35.704116
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/points/554779/512270c9_1798131201950.webp",
+        "location": "",
+        "point_id": "512270c9",
+        "point_name": "今野書店",
+        "remark": "西荻窪站北口附近。画面中的「小野書店」保留了绿色横招、白色书页图案、店外书架和右侧瓷砖柱。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.76268,
+          35.654144
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": 11,
+        "image_url": "https://w.junreimap.com/images/points/554779/411655fd_1798131324646.webp",
+        "location": "",
+        "point_id": "411655fd",
+        "point_name": "竹芝客船ターミナル",
+        "remark": "前往伊豆大岛的集合地点。玻璃门上方有深色悬挂牌，门框、圆柱和候船厅布局与实景相符。标记为客船航站楼位置。"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
