@@ -6,6 +6,566 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          136.84602,
+          34.360496
+        ]
+      },
+      "properties": {
+        "point_id": "nh7qigf",
+        "point_name": "ピレネー（フィエスタ広場側）",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从志摩西班牙村嘉年华广场东侧、小火车道口内侧向东偏北仰拍，轨道弯度和列车位置可能有差异。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7qigf-1798117375233.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.845124,
+          34.360739
+        ]
+      },
+      "properties": {
+        "point_id": "nh7unzb",
+        "point_name": "スウィングサンタマリア",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。在古埃尔广场东北侧通道向北偏东仰拍，飞鸟游具和观景塔为动画组合。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7unzb-1798117477531.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.841256,
+          34.363693
+        ]
+      },
+      "properties": {
+        "point_id": "nh7w03g",
+        "point_name": "旧アドベンチャーラグーン（現フェリスクルーズ）",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从哥伦布广场南侧游船码头旁向西偏北看。动画为船上视角，旧航道现已改建。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7w03g-1798117521878.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.844255,
+          34.361288
+        ]
+      },
+      "properties": {
+        "point_id": "nh7wjny",
+        "point_name": "フィエスタトレイン 踏切（シベレス広場側）",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从西贝莱斯广场一侧的道口栏杆外向南偏东拍，右侧山石水景有改绘。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7wjny-1798117546292.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.844534,
+          34.361984
+        ]
+      },
+      "properties": {
+        "point_id": "nh7wwfo",
+        "point_name": "シベレス広場 シベレス噴水",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从喷泉东南边缘向西北略仰拍，按左侧女神和右侧双狮的重叠程度调整角度。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7wwfo-1798117563475.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.84294,
+          34.363423
+        ]
+      },
+      "properties": {
+        "point_id": "nh7x2vp",
+        "point_name": "太陽の洞窟・コルドバの門",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从哈维尔城堡前石墙步道向西偏北看下行通道，左右石墙与动画有差异。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7x2vp-1798117571201.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.840848,
+          34.363609
+        ]
+      },
+      "properties": {
+        "point_id": "nh7xhwm",
+        "point_name": "ドンキホーテ冒険の旅",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。在帆船南侧的亲水广场东缘向西仰拍风车，白墙和叶片的相对位置可能不同。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7xhwm-1798117590762.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.844475,
+          34.360505
+        ]
+      },
+      "properties": {
+        "point_id": "nh7xoq4",
+        "point_name": "スプラッシュモンセラー",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从古埃尔广场西南侧步道向南偏东看落水槽，岸上取景与水道中线有偏差。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7xoq4-1798117599534.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.84073,
+          34.36341
+        ]
+      },
+      "properties": {
+        "point_id": "nh7xxdl",
+        "point_name": "ガリオン船アルナ号（南側）",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。自亲水广场南侧向北看船舷，动画将餐桌、滑道和帆船组合在一起。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7xxdl-1798117610737.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.843493,
+          34.362763
+        ]
+      },
+      "properties": {
+        "point_id": "nh7y909",
+        "point_name": "コロシアム前 ベンチ",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从斗兽场东南侧沿外墙向北看，左侧长椅和树列可供对位，远处红山为动画背景。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7y909-1798117626543.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.843584,
+          34.363069
+        ]
+      },
+      "properties": {
+        "point_id": "nh7yebf",
+        "point_name": "コロシアム前 石柱沿い",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。在斗兽场东北侧沿外墙向南偏西拍，以左侧长椅和右侧石柱对位，座椅位置可能有变化。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7yebf-1798117632629.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.843547,
+          34.362927
+        ]
+      },
+      "properties": {
+        "point_id": "nh7yjk3",
+        "point_name": "コロシアム 客席入口",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。由弧形看台外缘中段向西望进场通道，具体开间为推定，取景以开放区域为准。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7yjk3-1798117639370.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.843359,
+          34.362794
+        ]
+      },
+      "properties": {
+        "point_id": "nh7ypsf",
+        "point_name": "コロシアム 観客席",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从东南侧观众席后排向西偏北俯拍。动画扩大了看台，入场及拍摄以现场规定为准。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7ypsf-1798117647654.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.84662,
+          34.361638
+        ]
+      },
+      "properties": {
+        "point_id": "nh7z5uq",
+        "point_name": "パルケエスパーニャ エントランス",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从入口前广场东侧向西偏北看拱廊，动画放大了前景的绿篱和水池。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7z5uq-1798117668932.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.845891,
+          34.361784
+        ]
+      },
+      "properties": {
+        "point_id": "nh7zcfm",
+        "point_name": "エスパーニャ通り",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "从检票口内沿长廊中轴向西偏北仰拍，顶棚通向西贝莱斯广场，装饰图案有改绘。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7zcfm-1798117677869.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.843112,
+          34.36217
+        ]
+      },
+      "properties": {
+        "point_id": "nh80b75",
+        "point_name": "グラナダスの門",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。在卡门大街与斗兽场前通道交会处向西望石门。片中花车路线与实际巡游路线有差异。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh80b75-1798117723231.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.843257,
+          34.361776
+        ]
+      },
+      "properties": {
+        "point_id": "nh80ib5",
+        "point_name": "カルメン通り 氷の城",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从卡门大街对侧向西南望入口，动画放大了冰山与洞口。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh80ib5-1798117731105.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.842586,
+          34.362232
+        ]
+      },
+      "properties": {
+        "point_id": "nh80vg3",
+        "point_name": "サンタクルス通り 白壁の街並み",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。穿过格拉纳达门后沿街向西偏北看。园方提及白墙街景相似，具体店面未确认。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh80vg3-1798117748124.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.844528,
+          34.360757
+        ]
+      },
+      "properties": {
+        "point_id": "nh814j2",
+        "point_name": "グエル広場 南西側回廊",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从广场下层西南侧沿柱廊向西北拍，开敞面在左。按立柱与花盆的透视推定区段。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh814j2-1798117759865.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.8444,
+          34.360943
+        ]
+      },
+      "properties": {
+        "point_id": "nh81c0d",
+        "point_name": "グエル広場 西側回廊",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从广场西侧下层沿柱廊向东南拍，开敞面在右。以左侧墙体和外侧商铺对位，实际摊位可能不同。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh81c0d-1798117769462.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.845472,
+          34.360403
+        ]
+      },
+      "properties": {
+        "point_id": "nh81rdi",
+        "point_name": "アルカサルの戦い“アデランテ”",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。在嘉年华广场旋转木马东侧通道向南偏东拍城墙招牌，售货亭位置有改绘。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh81rdi-1798117789562.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.840918,
+          34.363954
+        ]
+      },
+      "properties": {
+        "point_id": "nh820xh",
+        "point_name": "ガリオン船アルナ号（コロンブス広場側）",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。自哥伦布广场靠近帆船的步道朝南偏西拍船尾，红瓦店铺和遮篷的位置有差异。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh820xh-1798117801869.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700641,
+          35.659332
+        ]
+      },
+      "properties": {
+        "point_id": "nh82npm",
+        "point_name": "渋谷駅前交差点 ハチ公広場側",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "从八公广场靠路口的人行区向西北仰拍街角弧形大屏，两侧保留邻楼广告牌。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh82npm-1798117831467.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.690089,
+          35.69181
+        ]
+      },
+      "properties": {
+        "point_id": "nh82tde",
+        "point_name": "ヒルトン東京 西新宿側",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从西新宿路口西南侧人行道向东北仰拍曲面窗带。动画还借用了中野太阳广场的造型。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh82tde-1798117840791.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.691945,
+          35.691718
+        ]
+      },
+      "properties": {
+        "point_id": "nh830hz",
+        "point_name": "新宿第一生命ビルディング 東側",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。在大厦东侧道路对面的人行道向西南看车道雨棚，动画更改了砖墙与酒店名称。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh830hz-1798117847666.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.759188,
+          35.638377
+        ]
+      },
+      "properties": {
+        "point_id": "nh83fpl",
+        "point_name": "レインボーブリッジ 芝浦側",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从芝浦侧桥下停车场外的弯道旁向东南仰拍，桥塔在左。两旁的仓库街景为动画改绘。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh83fpl-1798117867733.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.699987,
+          35.701507
+        ]
+      },
+      "properties": {
+        "point_id": "nh83lxq",
+        "point_name": "新大久保駅 大久保通り",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。从高架西侧的大久保通北侧人行道向东南看。旧站舍的三角屋顶已拆，可参考高架和道路对位。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh83lxq-1798117875716.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.700233,
+          35.700571
+        ]
+      },
+      "properties": {
+        "point_id": "nh83sy5",
+        "point_name": "新大久保駅 山手線ホーム",
+        "bangumi_id": 823,
+        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
+        "location": "",
+        "ep_cut": 1,
+        "remark": "近似机位。进站后从岛式站台中段向北看高田马场方向，右侧有多条并行轨道。站台设施已改建，请在安全线内取景。",
+        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh83sy5-1798117884879.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           139.6524,
           35.57213
         ]
@@ -238,7 +798,387 @@
         "location": "",
         "ep_cut": 11,
         "remark": "前往伊豆大岛的集合地点。玻璃门上方有深色悬挂牌，门框、圆柱和候船厅布局与实景相符。标记为客船航站楼位置。",
-        "image_url": "https://w.junreimap.com/images/points/554779/411655fd_1798131324646.webp"
+        "image_url": "https://w.junreimap.com/images/points/554779/411655fd_1798158301038.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.762478,
+          35.653948
+        ]
+      },
+      "properties": {
+        "point_id": "nhw8zom",
+        "point_name": "第一待合所",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nhw8zom_1798158449826.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.762514,
+          35.653874
+        ]
+      },
+      "properties": {
+        "point_id": "nhx0nyh",
+        "point_name": "七島信用組合　東京支店",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 11,
+        "remark": "画面右边的那间「喫茶HARBOR」在现实中的招牌为「レストランHARBOR」。",
+        "image_url": "https://w.junreimap.com/images/points/554779/nhx0nyh_1798159784072.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.393761,
+          34.788296
+        ]
+      },
+      "properties": {
+        "point_id": "ni0vl5f",
+        "point_name": "かやの",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/ni0vl5f_1798166214366.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.354175,
+          34.747941
+        ]
+      },
+      "properties": {
+        "point_id": "nhxnozr",
+        "point_name": "伊豆大島QUENOS",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nhxnozr_1798160847044.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.43955,
+          34.831669
+        ]
+      },
+      "properties": {
+        "point_id": "nhzt014",
+        "point_name": "伊豆大島",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": "11",
+        "remark": "从船上看到的伊豆大岛",
+        "image_url": "https://w.junreimap.com/images/user/2198/bangumi/554779/points/nhzt014-1798164428567.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.407993,
+          35.615981
+        ]
+      },
+      "properties": {
+        "point_id": "lx7mwpfg6",
+        "point_name": "榎戸公園のそば",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/4022/lx7mwpfg6_1719989186793.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.072923,
+          36.38418
+        ]
+      },
+      "properties": {
+        "point_id": "m2x7gcrkk",
+        "point_name": "",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/4022/m2x7gcrkk_1720436669813.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.340874,
+          42.96877
+        ]
+      },
+      "properties": {
+        "point_id": "m2xcy4ibj",
+        "point_name": "",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/4022/m2xcy4ibj_1720437000867.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.72893,
+          35.660328
+        ]
+      },
+      "properties": {
+        "point_id": "m2xel26cg",
+        "point_name": "ROOP六本木",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/4022/m2xel26cg_1720437108538.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.502038,
+          34.661359
+        ]
+      },
+      "properties": {
+        "point_id": "m4mpefybp",
+        "point_name": "なんばパークス",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/4022/m4mpefybp_1720570555309.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.502048,
+          34.661318
+        ]
+      },
+      "properties": {
+        "point_id": "ndm88lu1y",
+        "point_name": "なんばパークス",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/4022/ndm88lu1y_1724095888230.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.498399,
+          34.713089
+        ]
+      },
+      "properties": {
+        "point_id": "ndmvrcbb8",
+        "point_name": "",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/4022/ndmvrcbb8_1724097314573.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.190481,
+          34.700637
+        ]
+      },
+      "properties": {
+        "point_id": "ndn0l08nf",
+        "point_name": "",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/4022/ndn0l08nf_1724097601813.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.190679,
+          34.702933
+        ]
+      },
+      "properties": {
+        "point_id": "ndn2b5711",
+        "point_name": "うろこの家",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "镜像反转后获得的图像，换个角度就是fate远坂家的原型",
+        "image_url": "https://w.junreimap.com/images/points/4022/ndn2b5711_1724097716775.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.502012,
+          34.662475
+        ]
+      },
+      "properties": {
+        "point_id": "8jvsdjv",
+        "point_name": "难波公园",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "实际为商场顶层公园，无学校围墙且校外地景不完全一致",
+        "image_url": "https://w.junreimap.com/images/user/0/bangumi/4022/points/8jvsdjv-1765626947296.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.299109,
+          35.653005
+        ]
+      },
+      "properties": {
+        "point_id": "k1zmndh",
+        "point_name": "旧京王電気軌道御陵線橋脚",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "静流的老家，画面经过了左右翻转",
+        "image_url": "https://w.junreimap.com/images/user/1136/bangumi/4022/points/k1zmndh-1790666315446.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.810725,
+          35.996297
+        ]
+      },
+      "properties": {
+        "point_id": "k1zyxfo",
+        "point_name": "首都圏外郭放水路",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "日本母神会内部",
+        "image_url": "https://w.junreimap.com/images/user/1136/bangumi/4022/points/k1zyxfo-1790666938184.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.810725,
+          35.996297
+        ]
+      },
+      "properties": {
+        "point_id": "k203eig",
+        "point_name": "首都圏外郭放水路の操作室",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "守护者日本分部指挥部",
+        "image_url": "https://w.junreimap.com/images/user/1136/bangumi/4022/points/k203eig-1790667153872.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.196816,
+          27.060283
+        ]
+      },
+      "properties": {
+        "point_id": "6ecfa604-a395-5eb3-bde0-2ef24285fd68",
+        "point_name": "小港海岸",
+        "bangumi_id": 4022,
+        "bangumi_title": "罚抄",
+        "location": "",
+        "ep_cut": "",
+        "remark": "马场社长认证的title cg巡礼点，实际看下来并不算很像，仅供参考",
+        "image_url": "https://w.junreimap.com/images/user/2206/uploads/04b22043de63a94fac68fb5ee27bafce9a8205ba1406c719d78816b965627b43.jpg"
       }
     },
     {
@@ -4559,566 +5499,6 @@
         "ep_cut": "",
         "remark": "",
         "image_url": "https://w.junreimap.com/images/points/54433/nhbdhsp_1798123432259.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.84602,
-          34.360496
-        ]
-      },
-      "properties": {
-        "point_id": "nh7qigf",
-        "point_name": "ピレネー（フィエスタ広場側）",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从志摩西班牙村嘉年华广场东侧、小火车道口内侧向东偏北仰拍，轨道弯度和列车位置可能有差异。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7qigf-1798117375233.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.845124,
-          34.360739
-        ]
-      },
-      "properties": {
-        "point_id": "nh7unzb",
-        "point_name": "スウィングサンタマリア",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。在古埃尔广场东北侧通道向北偏东仰拍，飞鸟游具和观景塔为动画组合。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7unzb-1798117477531.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.841256,
-          34.363693
-        ]
-      },
-      "properties": {
-        "point_id": "nh7w03g",
-        "point_name": "旧アドベンチャーラグーン（現フェリスクルーズ）",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从哥伦布广场南侧游船码头旁向西偏北看。动画为船上视角，旧航道现已改建。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7w03g-1798117521878.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.844255,
-          34.361288
-        ]
-      },
-      "properties": {
-        "point_id": "nh7wjny",
-        "point_name": "フィエスタトレイン 踏切（シベレス広場側）",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从西贝莱斯广场一侧的道口栏杆外向南偏东拍，右侧山石水景有改绘。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7wjny-1798117546292.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.844534,
-          34.361984
-        ]
-      },
-      "properties": {
-        "point_id": "nh7wwfo",
-        "point_name": "シベレス広場 シベレス噴水",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从喷泉东南边缘向西北略仰拍，按左侧女神和右侧双狮的重叠程度调整角度。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7wwfo-1798117563475.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.84294,
-          34.363423
-        ]
-      },
-      "properties": {
-        "point_id": "nh7x2vp",
-        "point_name": "太陽の洞窟・コルドバの門",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从哈维尔城堡前石墙步道向西偏北看下行通道，左右石墙与动画有差异。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7x2vp-1798117571201.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.840848,
-          34.363609
-        ]
-      },
-      "properties": {
-        "point_id": "nh7xhwm",
-        "point_name": "ドンキホーテ冒険の旅",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。在帆船南侧的亲水广场东缘向西仰拍风车，白墙和叶片的相对位置可能不同。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7xhwm-1798117590762.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.844475,
-          34.360505
-        ]
-      },
-      "properties": {
-        "point_id": "nh7xoq4",
-        "point_name": "スプラッシュモンセラー",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从古埃尔广场西南侧步道向南偏东看落水槽，岸上取景与水道中线有偏差。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7xoq4-1798117599534.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.84073,
-          34.36341
-        ]
-      },
-      "properties": {
-        "point_id": "nh7xxdl",
-        "point_name": "ガリオン船アルナ号（南側）",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。自亲水广场南侧向北看船舷，动画将餐桌、滑道和帆船组合在一起。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7xxdl-1798117610737.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.843493,
-          34.362763
-        ]
-      },
-      "properties": {
-        "point_id": "nh7y909",
-        "point_name": "コロシアム前 ベンチ",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从斗兽场东南侧沿外墙向北看，左侧长椅和树列可供对位，远处红山为动画背景。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7y909-1798117626543.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.843584,
-          34.363069
-        ]
-      },
-      "properties": {
-        "point_id": "nh7yebf",
-        "point_name": "コロシアム前 石柱沿い",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。在斗兽场东北侧沿外墙向南偏西拍，以左侧长椅和右侧石柱对位，座椅位置可能有变化。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7yebf-1798117632629.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.843547,
-          34.362927
-        ]
-      },
-      "properties": {
-        "point_id": "nh7yjk3",
-        "point_name": "コロシアム 客席入口",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。由弧形看台外缘中段向西望进场通道，具体开间为推定，取景以开放区域为准。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7yjk3-1798117639370.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.843359,
-          34.362794
-        ]
-      },
-      "properties": {
-        "point_id": "nh7ypsf",
-        "point_name": "コロシアム 観客席",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从东南侧观众席后排向西偏北俯拍。动画扩大了看台，入场及拍摄以现场规定为准。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7ypsf-1798117647654.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.84662,
-          34.361638
-        ]
-      },
-      "properties": {
-        "point_id": "nh7z5uq",
-        "point_name": "パルケエスパーニャ エントランス",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从入口前广场东侧向西偏北看拱廊，动画放大了前景的绿篱和水池。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7z5uq-1798117668932.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.845891,
-          34.361784
-        ]
-      },
-      "properties": {
-        "point_id": "nh7zcfm",
-        "point_name": "エスパーニャ通り",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "从检票口内沿长廊中轴向西偏北仰拍，顶棚通向西贝莱斯广场，装饰图案有改绘。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh7zcfm-1798117677869.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.843112,
-          34.36217
-        ]
-      },
-      "properties": {
-        "point_id": "nh80b75",
-        "point_name": "グラナダスの門",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。在卡门大街与斗兽场前通道交会处向西望石门。片中花车路线与实际巡游路线有差异。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh80b75-1798117723231.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.843257,
-          34.361776
-        ]
-      },
-      "properties": {
-        "point_id": "nh80ib5",
-        "point_name": "カルメン通り 氷の城",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从卡门大街对侧向西南望入口，动画放大了冰山与洞口。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh80ib5-1798117731105.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.842586,
-          34.362232
-        ]
-      },
-      "properties": {
-        "point_id": "nh80vg3",
-        "point_name": "サンタクルス通り 白壁の街並み",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。穿过格拉纳达门后沿街向西偏北看。园方提及白墙街景相似，具体店面未确认。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh80vg3-1798117748124.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.844528,
-          34.360757
-        ]
-      },
-      "properties": {
-        "point_id": "nh814j2",
-        "point_name": "グエル広場 南西側回廊",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从广场下层西南侧沿柱廊向西北拍，开敞面在左。按立柱与花盆的透视推定区段。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh814j2-1798117759865.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.8444,
-          34.360943
-        ]
-      },
-      "properties": {
-        "point_id": "nh81c0d",
-        "point_name": "グエル広場 西側回廊",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从广场西侧下层沿柱廊向东南拍，开敞面在右。以左侧墙体和外侧商铺对位，实际摊位可能不同。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh81c0d-1798117769462.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.845472,
-          34.360403
-        ]
-      },
-      "properties": {
-        "point_id": "nh81rdi",
-        "point_name": "アルカサルの戦い“アデランテ”",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。在嘉年华广场旋转木马东侧通道向南偏东拍城墙招牌，售货亭位置有改绘。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh81rdi-1798117789562.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.840918,
-          34.363954
-        ]
-      },
-      "properties": {
-        "point_id": "nh820xh",
-        "point_name": "ガリオン船アルナ号（コロンブス広場側）",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。自哥伦布广场靠近帆船的步道朝南偏西拍船尾，红瓦店铺和遮篷的位置有差异。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh820xh-1798117801869.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.700641,
-          35.659332
-        ]
-      },
-      "properties": {
-        "point_id": "nh82npm",
-        "point_name": "渋谷駅前交差点 ハチ公広場側",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "从八公广场靠路口的人行区向西北仰拍街角弧形大屏，两侧保留邻楼广告牌。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh82npm-1798117831467.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.690089,
-          35.69181
-        ]
-      },
-      "properties": {
-        "point_id": "nh82tde",
-        "point_name": "ヒルトン東京 西新宿側",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从西新宿路口西南侧人行道向东北仰拍曲面窗带。动画还借用了中野太阳广场的造型。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh82tde-1798117840791.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.691945,
-          35.691718
-        ]
-      },
-      "properties": {
-        "point_id": "nh830hz",
-        "point_name": "新宿第一生命ビルディング 東側",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。在大厦东侧道路对面的人行道向西南看车道雨棚，动画更改了砖墙与酒店名称。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh830hz-1798117847666.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.759188,
-          35.638377
-        ]
-      },
-      "properties": {
-        "point_id": "nh83fpl",
-        "point_name": "レインボーブリッジ 芝浦側",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从芝浦侧桥下停车场外的弯道旁向东南仰拍，桥塔在左。两旁的仓库街景为动画改绘。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh83fpl-1798117867733.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.699987,
-          35.701507
-        ]
-      },
-      "properties": {
-        "point_id": "nh83lxq",
-        "point_name": "新大久保駅 大久保通り",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。从高架西侧的大久保通北侧人行道向东南看。旧站舍的三角屋顶已拆，可参考高架和道路对位。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh83lxq-1798117875716.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.700233,
-          35.700571
-        ]
-      },
-      "properties": {
-        "point_id": "nh83sy5",
-        "point_name": "新大久保駅 山手線ホーム",
-        "bangumi_id": 823,
-        "bangumi_title": "名侦探柯南 瞳孔中的暗杀者",
-        "location": "",
-        "ep_cut": 1,
-        "remark": "近似机位。进站后从岛式站台中段向北看高田马场方向，右侧有多条并行轨道。站台设施已改建，请在安全线内取景。",
-        "image_url": "https://w.junreimap.com/images/user/2104/bangumi/823/points/nh83sy5-1798117884879.webp"
       }
     },
     {
@@ -344939,266 +345319,6 @@
         "ep_cut": 2,
         "remark": "",
         "image_url": "https://w.junreimap.com/images/points/274/094324f9_1790942836900.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.407993,
-          35.615981
-        ]
-      },
-      "properties": {
-        "point_id": "lx7mwpfg6",
-        "point_name": "榎戸公園のそば",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/4022/lx7mwpfg6_1719989186793.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.072923,
-          36.38418
-        ]
-      },
-      "properties": {
-        "point_id": "m2x7gcrkk",
-        "point_name": "",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/4022/m2x7gcrkk_1720436669813.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          141.340874,
-          42.96877
-        ]
-      },
-      "properties": {
-        "point_id": "m2xcy4ibj",
-        "point_name": "",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/4022/m2xcy4ibj_1720437000867.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.72893,
-          35.660328
-        ]
-      },
-      "properties": {
-        "point_id": "m2xel26cg",
-        "point_name": "ROOP六本木",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/4022/m2xel26cg_1720437108538.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.502038,
-          34.661359
-        ]
-      },
-      "properties": {
-        "point_id": "m4mpefybp",
-        "point_name": "なんばパークス",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/4022/m4mpefybp_1720570555309.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.502048,
-          34.661318
-        ]
-      },
-      "properties": {
-        "point_id": "ndm88lu1y",
-        "point_name": "なんばパークス",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/4022/ndm88lu1y_1724095888230.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.498399,
-          34.713089
-        ]
-      },
-      "properties": {
-        "point_id": "ndmvrcbb8",
-        "point_name": "",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/4022/ndmvrcbb8_1724097314573.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.190481,
-          34.700637
-        ]
-      },
-      "properties": {
-        "point_id": "ndn0l08nf",
-        "point_name": "",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/4022/ndn0l08nf_1724097601813.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.190679,
-          34.702933
-        ]
-      },
-      "properties": {
-        "point_id": "ndn2b5711",
-        "point_name": "うろこの家",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "镜像反转后获得的图像，换个角度就是fate远坂家的原型",
-        "image_url": "https://w.junreimap.com/images/points/4022/ndn2b5711_1724097716775.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.502012,
-          34.662475
-        ]
-      },
-      "properties": {
-        "point_id": "8jvsdjv",
-        "point_name": "难波公园",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "实际为商场顶层公园，无学校围墙且校外地景不完全一致",
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/4022/points/8jvsdjv-1765626947296.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.299109,
-          35.653005
-        ]
-      },
-      "properties": {
-        "point_id": "k1zmndh",
-        "point_name": "旧京王電気軌道御陵線橋脚",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "静流的老家，画面经过了左右翻转",
-        "image_url": "https://w.junreimap.com/images/user/1136/bangumi/4022/points/k1zmndh-1790666315446.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.810725,
-          35.996297
-        ]
-      },
-      "properties": {
-        "point_id": "k1zyxfo",
-        "point_name": "首都圏外郭放水路",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "日本母神会内部",
-        "image_url": "https://w.junreimap.com/images/user/1136/bangumi/4022/points/k1zyxfo-1790666938184.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.810725,
-          35.996297
-        ]
-      },
-      "properties": {
-        "point_id": "k203eig",
-        "point_name": "首都圏外郭放水路の操作室",
-        "bangumi_id": 4022,
-        "bangumi_title": "罚抄",
-        "location": "",
-        "ep_cut": "",
-        "remark": "守护者日本分部指挥部",
-        "image_url": "https://w.junreimap.com/images/user/1136/bangumi/4022/points/k203eig-1790667153872.webp"
       }
     },
     {

@@ -1,5 +1,19 @@
 [
   {
+    "id": 823,
+    "title_cn": "名侦探柯南 瞳孔中的暗杀者",
+    "title_jp": "名探偵コナン 瞳の中の暗殺者",
+    "title_en": "",
+    "region": "志摩市",
+    "type": "剧场版",
+    "rating": 7.1,
+    "points_count": 28,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/63/2c/823_qlE5n.jpg",
+    "bgm_id": null
+  },
+  {
     "id": 554779,
     "title_cn": "学生会也有洞！",
     "title_jp": "生徒会にも穴はある！",
@@ -7,11 +21,25 @@
     "region": "",
     "type": "TV",
     "rating": 7.6,
-    "points_count": 12,
+    "points_count": 17,
     "center_lat": 0,
     "center_lng": 0,
     "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/17/c7/554779_oPitO.jpg",
     "bgm_id": null
+  },
+  {
+    "id": 4022,
+    "title_cn": "罚抄",
+    "title_jp": "Rewrite",
+    "title_en": "",
+    "region": "多摩市",
+    "type": "游戏",
+    "rating": 8.6,
+    "points_count": 14,
+    "center_lat": 35.606042,
+    "center_lng": 139.424732,
+    "cover_url": "https://w.junreimap.com/images/bangumi/4022.jpg",
+    "bgm_id": 2422
   },
   {
     "id": 109378,
@@ -40,20 +68,6 @@
     "center_lng": 140.069686,
     "cover_url": "https://w.junreimap.com/images/bangumi/54433.jpg",
     "bgm_id": 7030
-  },
-  {
-    "id": 823,
-    "title_cn": "名侦探柯南 瞳孔中的暗杀者",
-    "title_jp": "名探偵コナン 瞳の中の暗殺者",
-    "title_en": "",
-    "region": "",
-    "type": "剧场版",
-    "rating": 7.1,
-    "points_count": 28,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/63/2c/823_qlE5n.jpg",
-    "bgm_id": null
   },
   {
     "id": 198962,
@@ -2476,20 +2490,6 @@
     "center_lng": 139.193181,
     "cover_url": "https://w.junreimap.com/images/bangumi/274.jpg",
     "bgm_id": null
-  },
-  {
-    "id": 4022,
-    "title_cn": "罚抄",
-    "title_jp": "Rewrite",
-    "title_en": "",
-    "region": "多摩市",
-    "type": "游戏",
-    "rating": 8.6,
-    "points_count": 13,
-    "center_lat": 35.606042,
-    "center_lng": 139.424732,
-    "cover_url": "https://w.junreimap.com/images/bangumi/4022.jpg",
-    "bgm_id": 2422
   },
   {
     "id": 8452,

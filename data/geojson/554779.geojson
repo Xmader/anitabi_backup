@@ -232,11 +232,111 @@
         "bangumi_id": 554779,
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
-        "image_url": "https://w.junreimap.com/images/points/554779/411655fd_1798131324646.webp",
+        "image_url": "https://w.junreimap.com/images/points/554779/411655fd_1798158301038.webp",
         "location": "",
         "point_id": "411655fd",
         "point_name": "竹芝客船ターミナル",
         "remark": "前往伊豆大岛的集合地点。玻璃门上方有深色悬挂牌，门框、圆柱和候船厅布局与实景相符。标记为客船航站楼位置。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.762478,
+          35.653948
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": 11,
+        "image_url": "https://w.junreimap.com/images/points/554779/nhw8zom_1798158449826.webp",
+        "location": "",
+        "point_id": "nhw8zom",
+        "point_name": "第一待合所",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.762514,
+          35.653874
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": 11,
+        "image_url": "https://w.junreimap.com/images/points/554779/nhx0nyh_1798159784072.webp",
+        "location": "",
+        "point_id": "nhx0nyh",
+        "point_name": "七島信用組合　東京支店",
+        "remark": "画面右边的那间「喫茶HARBOR」在现实中的招牌为「レストランHARBOR」。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.393761,
+          34.788296
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": 11,
+        "image_url": "https://w.junreimap.com/images/points/554779/ni0vl5f_1798166214366.webp",
+        "location": "",
+        "point_id": "ni0vl5f",
+        "point_name": "かやの",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.354175,
+          34.747941
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": 11,
+        "image_url": "https://w.junreimap.com/images/points/554779/nhxnozr_1798160847044.webp",
+        "location": "",
+        "point_id": "nhxnozr",
+        "point_name": "伊豆大島QUENOS",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.43955,
+          34.831669
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": "11",
+        "image_url": "https://w.junreimap.com/images/user/2198/bangumi/554779/points/nhzt014-1798164428567.webp",
+        "location": "",
+        "point_id": "nhzt014",
+        "point_name": "伊豆大島",
+        "remark": "从船上看到的伊豆大岛"
       },
       "type": "Feature"
     }
