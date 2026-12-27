@@ -64,7 +64,7 @@
       "name": "明石市立天文科学馆",
       "remark": "装修中，预计时间2025年10月1日 - 2026年夏",
       "status_code": 2183,
-      "user_id": 154965,
+      "user_id": 72996,
       "zoom": 7
     },
     {
@@ -106,7 +106,7 @@
       "name": "ショッピングストア-サキカワ",
       "remark": "祖谷口（见晴台）站前的小商店。游戏中的早乙女商店在另一站（三香月）前，两者可能并无关联。",
       "status_code": 0,
-      "user_id": null,
+      "user_id": 26,
       "zoom": 10233
     },
     {
@@ -120,25 +120,42 @@
       "name": "JR三日月駅",
       "remark": "可能是游戏中三香月站（读音都是mikazuki）。相似度不高。站前没有类似的商店。",
       "status_code": 0,
-      "user_id": null,
+      "user_id": 72996,
       "zoom": 4169
+    },
+    {
+      "ep_cut": "",
+      "id": "njl7x12",
+      "image_path": "/images/points/121488/njl7x12_1798260849596.webp",
+      "image_url": "https://w.junreimap.com/images/points/121488/njl7x12_1798260849596.webp",
+      "lat": 36.634542,
+      "lng": 140.608619,
+      "location": "",
+      "name": "神峰山観測所",
+      "remark": "",
+      "status_code": "2183",
+      "user_id": 249533,
+      "zoom": 2020
     }
   ],
-  "points_count": 8,
+  "points_count": 9,
   "rating": 7.4,
   "region": "",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/121488_100_76.webp?v=hkl8p",
+    "/images/ptheme/121488_100_76.webp?v=huds6",
     [
       "ay66b1j",
       "ay6b7nm",
       "ay6e6ho",
       "ay6fhts",
       "ay6shw6",
-      "ay7vypd"
+      "ay7vypd",
+      "g73focn",
+      "g74asq0",
+      "njl7x12"
     ],
-    1770847293024,
+    1798260883270,
     100,
     76
   ],

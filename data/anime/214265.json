@@ -3079,6 +3079,20 @@
     },
     {
       "ep_cut": "遥远的黄金乡ED",
+      "id": "eba42a4a",
+      "image_path": "/images/points/214265/eba42a4a_1798303565945.webp",
+      "image_url": "https://w.junreimap.com/images/points/214265/eba42a4a_1798303565945.webp",
+      "lat": 35.54498,
+      "lng": 139.767067,
+      "location": "",
+      "name": "京急 羽田空港第3ターミナル駅 B2F 改札外",
+      "remark": "京急羽田机场第3航站楼站地下二层，出闸后可见三联扶梯",
+      "status_code": "2176",
+      "user_id": 5851,
+      "zoom": 132
+    },
+    {
+      "ep_cut": "遥远的黄金乡ED",
       "id": "onfjiwlvb",
       "image_path": "/images/points/214265/onfjiwlvb_1727686084159.jpg",
       "image_url": "https://w.junreimap.com/images/points/214265/onfjiwlvb_1727686084159.jpg",
@@ -3118,6 +3132,20 @@
       "status_code": 1111,
       "user_id": 11,
       "zoom": 60
+    },
+    {
+      "ep_cut": "遥远的黄金乡ED",
+      "id": "c0d37f13",
+      "image_path": "/images/points/214265/c0d37f13_1798303586560.webp",
+      "image_url": "https://w.junreimap.com/images/points/214265/c0d37f13_1798303586560.webp",
+      "lat": 34.979162,
+      "lng": 135.749334,
+      "location": "",
+      "name": "九条大宮交差点（東寺五重塔）",
+      "remark": "",
+      "status_code": "2176",
+      "user_id": 3756,
+      "zoom": 279
     },
     {
       "ep_cut": "遥远的黄金乡ED",
@@ -3830,7 +3858,7 @@
       "name": "ANIMAL WONDER REZOURT～サユリワールド",
       "remark": "",
       "status_code": "2176",
-      "user_id": 55210,
+      "user_id": 50135,
       "zoom": 4827
     },
     {
@@ -3876,12 +3904,12 @@
       "zoom": 184
     }
   ],
-  "points_count": 276,
+  "points_count": 278,
   "rating": 7.9,
   "region": "东京都",
   "short_name": "少女歌剧",
   "theme_meta": [
-    "/images/ptheme/214265_100_76.webp?v=htzr7",
+    "/images/ptheme/214265_100_76.webp?v=hueby",
     [
       "ogoywb759",
       "oh847fa95",
@@ -3927,7 +3955,6 @@
       "oh2nf18co",
       "3clmcqn",
       "oh7faf3hc",
-      "n1jpp7e",
       "oh2sl2zga",
       "oh2tv2tlt",
       "oh7hi89t5",
@@ -4151,16 +4178,19 @@
       "onffy2wz3",
       "sfwe6f2tt",
       "143pzm0",
+      "n1jpp7e",
       "myqnd5q",
-      "myqyvr2",
-      "myradjz",
-      "n1adp3u",
       "n1alyyt",
+      "n1adp3u",
       "n1arcpb",
       "n1b5f5k",
-      "n1betyu"
+      "myradjz",
+      "n1betyu",
+      "myqyvr2",
+      "eba42a4a",
+      "c0d37f13"
     ],
-    1797170138973,
+    1798303618434,
     100,
     76
   ],

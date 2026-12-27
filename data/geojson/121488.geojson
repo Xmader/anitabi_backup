@@ -159,6 +159,26 @@
         "remark": "可能是游戏中三香月站（读音都是mikazuki）。相似度不高。站前没有类似的商店。"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.608619,
+          36.634542
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 121488,
+        "bangumi_title": "抬头看看吧，看那天上的繁星",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/121488/njl7x12_1798260849596.webp",
+        "location": "",
+        "point_id": "njl7x12",
+        "point_name": "神峰山観測所",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

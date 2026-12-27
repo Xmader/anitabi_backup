@@ -1,5 +1,75 @@
 [
   {
+    "id": 296367,
+    "title_cn": "SSSS.电光机王",
+    "title_jp": "SSSS.DYNAZENON",
+    "title_en": "",
+    "region": "东京都",
+    "type": "TV",
+    "rating": 7.5,
+    "points_count": 66,
+    "center_lat": 35.747145,
+    "center_lng": 139.817635,
+    "cover_url": "https://w.junreimap.com/images/bangumi/296367.jpg",
+    "bgm_id": 4337
+  },
+  {
+    "id": 554779,
+    "title_cn": "学生会也有洞！",
+    "title_jp": "生徒会にも穴はある！",
+    "title_en": "",
+    "region": "",
+    "type": "TV",
+    "rating": 7.6,
+    "points_count": 42,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/17/c7/554779_oPitO.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 214265,
+    "title_cn": "少女☆歌剧 Revue Starlight",
+    "title_jp": "少女☆歌劇レヴュースタァライト",
+    "title_en": "Revue Starlight",
+    "region": "东京都",
+    "type": "TV",
+    "rating": 7.9,
+    "points_count": 278,
+    "center_lat": 35.615795,
+    "center_lng": 139.735801,
+    "cover_url": "https://w.junreimap.com/images/bangumi/214265.jpg",
+    "bgm_id": 1273
+  },
+  {
+    "id": 278949,
+    "title_cn": "女神异闻录5 皇家版",
+    "title_jp": "ペルソナ5 ザ・ロイヤル",
+    "title_en": "Persona 5 Royal",
+    "region": "东京都",
+    "type": "游戏",
+    "rating": 8.5,
+    "points_count": 79,
+    "center_lat": 35.646944,
+    "center_lng": 139.672524,
+    "cover_url": "https://w.junreimap.com/images/bangumi/278949.jpg",
+    "bgm_id": 1045
+  },
+  {
+    "id": 121488,
+    "title_cn": "抬头看看吧，看那天上的繁星",
+    "title_jp": "見上げてごらん、夜空の星を",
+    "title_en": "",
+    "region": "",
+    "type": "游戏",
+    "rating": 7.4,
+    "points_count": 9,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://w.junreimap.com/images/bangumi/121488_ay8p5aw.jpg",
+    "bgm_id": null
+  },
+  {
     "id": 823,
     "title_cn": "名侦探柯南 瞳孔中的暗杀者",
     "title_jp": "名探偵コナン 瞳の中の暗殺者",
@@ -11,20 +81,6 @@
     "center_lat": 0,
     "center_lng": 0,
     "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/63/2c/823_qlE5n.jpg",
-    "bgm_id": null
-  },
-  {
-    "id": 554779,
-    "title_cn": "学生会也有洞！",
-    "title_jp": "生徒会にも穴はある！",
-    "title_en": "",
-    "region": "",
-    "type": "TV",
-    "rating": 7.6,
-    "points_count": 17,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/17/c7/554779_oPitO.jpg",
     "bgm_id": null
   },
   {
@@ -434,20 +490,6 @@
     "bgm_id": 770
   },
   {
-    "id": 214265,
-    "title_cn": "少女☆歌剧 Revue Starlight",
-    "title_jp": "少女☆歌劇レヴュースタァライト",
-    "title_en": "Revue Starlight",
-    "region": "东京都",
-    "type": "TV",
-    "rating": 7.9,
-    "points_count": 276,
-    "center_lat": 35.615795,
-    "center_lng": 139.735801,
-    "cover_url": "https://w.junreimap.com/images/bangumi/214265.jpg",
-    "bgm_id": 1273
-  },
-  {
     "id": 697977,
     "title_cn": "姑苏恋语",
     "title_jp": "姑苏恋语",
@@ -628,20 +670,6 @@
     "center_lng": 138.777235,
     "cover_url": "https://w.junreimap.com/images/bangumi/266070.jpg",
     "bgm_id": 18236
-  },
-  {
-    "id": 278949,
-    "title_cn": "女神异闻录5 皇家版",
-    "title_jp": "ペルソナ5 ザ・ロイヤル",
-    "title_en": "Persona 5 Royal",
-    "region": "东京都",
-    "type": "游戏",
-    "rating": 8.5,
-    "points_count": 78,
-    "center_lat": 35.646944,
-    "center_lng": 139.672524,
-    "cover_url": "https://w.junreimap.com/images/bangumi/278949.jpg",
-    "bgm_id": 1045
   },
   {
     "id": 599997,
@@ -5502,20 +5530,6 @@
     "bgm_id": 1423
   },
   {
-    "id": 121488,
-    "title_cn": "抬头看看吧，看那天上的繁星",
-    "title_jp": "見上げてごらん、夜空の星を",
-    "title_en": "",
-    "region": "",
-    "type": "游戏",
-    "rating": 7.4,
-    "points_count": 8,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "https://w.junreimap.com/images/bangumi/121488_ay8p5aw.jpg",
-    "bgm_id": null
-  },
-  {
     "id": 645903,
     "title_cn": "阿索拉：星之祈愿",
     "title_jp": "アストラエ・オラティオ",
@@ -8706,20 +8720,6 @@
     "center_lng": 139.736477,
     "cover_url": "https://w.junreimap.com/images/bangumi/46874.jpg",
     "bgm_id": 3593
-  },
-  {
-    "id": 296367,
-    "title_cn": "SSSS.电光机王",
-    "title_jp": "SSSS.DYNAZENON",
-    "title_en": "",
-    "region": "东京都",
-    "type": "TV",
-    "rating": 7.5,
-    "points_count": 57,
-    "center_lat": 35.747145,
-    "center_lng": 139.817635,
-    "cover_url": "https://w.junreimap.com/images/bangumi/296367.jpg",
-    "bgm_id": 4337
   },
   {
     "id": 144284,

@@ -4383,6 +4383,26 @@
     {
       "geometry": {
         "coordinates": [
+          139.767067,
+          35.54498
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": "遥远的黄金乡ED",
+        "image_url": "https://w.junreimap.com/images/points/214265/eba42a4a_1798303565945.webp",
+        "location": "",
+        "point_id": "eba42a4a",
+        "point_name": "京急 羽田空港第3ターミナル駅 B2F 改札外",
+        "remark": "京急羽田机场第3航站楼站地下二层，出闸后可见三联扶梯"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           139.633643,
           35.451228
         ],
@@ -4436,6 +4456,26 @@
         "location": "横滨",
         "point_id": "onfnph27k",
         "point_name": "大型原油輸送船「高岡丸」の錨",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.749334,
+          34.979162
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 214265,
+        "bangumi_title": "少女☆歌剧 Revue Starlight",
+        "ep_cut": "遥远的黄金乡ED",
+        "image_url": "https://w.junreimap.com/images/points/214265/c0d37f13_1798303586560.webp",
+        "location": "",
+        "point_id": "c0d37f13",
+        "point_name": "九条大宮交差点（東寺五重塔）",
         "remark": ""
       },
       "type": "Feature"
