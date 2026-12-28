@@ -6322,7 +6322,7 @@
       "name": "井芹の実家",
       "remark": "是私人住宅，请文明巡礼，不要进入私有地，不要影响到住户",
       "status_code": 1093,
-      "user_id": 11,
+      "user_id": 6,
       "zoom": 7
     },
     {
@@ -6448,7 +6448,7 @@
       "name": "井芹の実家",
       "remark": "是私人住宅，请文明巡礼，不要进入私有地，不要影响到住户",
       "status_code": 1093,
-      "user_id": 11,
+      "user_id": 5,
       "zoom": 6
     },
     {
@@ -9696,7 +9696,7 @@
       "name": "井芹老家",
       "remark": "",
       "status_code": 0,
-      "user_id": null,
+      "user_id": 2,
       "zoom": 2
     },
     {
@@ -9710,7 +9710,7 @@
       "name": "井芹老家",
       "remark": "",
       "status_code": 0,
-      "user_id": null,
+      "user_id": 0,
       "zoom": 0
     },
     {
@@ -9724,16 +9724,58 @@
       "name": "井芹老家",
       "remark": "",
       "status_code": 0,
-      "user_id": null,
+      "user_id": 0,
       "zoom": 5998
+    },
+    {
+      "ep_cut": "",
+      "id": "nl71pqa",
+      "image_path": "/images/points/431767/nl71pqa_1798358267560.webp",
+      "image_url": "https://w.junreimap.com/images/points/431767/nl71pqa_1798358267560.webp",
+      "lat": 35.752111,
+      "lng": 139.594604,
+      "location": "",
+      "name": "東映アニメーション株式会社 大泉スタジオ",
+      "remark": "486的学校的原型。2025 年 11 月 23 日剧场版后篇大泉场映后谈，主持人平山制片人提示，正在寻找昴的学校原型的人，散场后看看东映工作室或许就明白了",
+      "status_code": "2176",
+      "user_id": 11,
+      "zoom": 11
+    },
+    {
+      "ep_cut": "",
+      "id": "nl78a13",
+      "image_path": "/images/points/431767/nl78a13_1798358282742.webp",
+      "image_url": "https://w.junreimap.com/images/points/431767/nl78a13_1798358282742.webp",
+      "lat": 35.752086,
+      "lng": 139.594696,
+      "location": "",
+      "name": "東映アニメーション株式会社 大泉スタジオ",
+      "remark": "",
+      "status_code": "2176",
+      "user_id": 10,
+      "zoom": 10
+    },
+    {
+      "ep_cut": "",
+      "id": "nl7ark2",
+      "image_path": "/images/points/431767/nl7ark2_1798358398669.webp",
+      "image_url": "https://w.junreimap.com/images/points/431767/nl7ark2_1798358398669.webp",
+      "lat": 35.752017,
+      "lng": 139.594644,
+      "location": "",
+      "name": "東映アニメーション株式会社 大泉スタジオ",
+      "remark": "内部的部分区别有点大",
+      "status_code": "2176",
+      "user_id": 10,
+      "zoom": 85
     }
   ],
-  "points_count": 694,
+  "points_count": 697,
   "rating": 7.6,
   "region": "川崎市",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/431767_100_76.webp?v=hnyc8",
+    "/images/ptheme/431767_100_76.webp?v=huf1c",
     [
       "nar0af28s",
       "3cq2tt1",
@@ -10425,9 +10467,15 @@
       "5t0kc3q",
       "5t0v88y",
       "6gdlay9",
-      "a0pcdc5"
+      "a0pcdc5",
+      "mlrn6uv",
+      "mlrr06z",
+      "mlrrk7r",
+      "nl71pqa",
+      "nl78a13",
+      "nl7ark2"
     ],
-    1780263862761,
+    1798358428504,
     100,
     76
   ],

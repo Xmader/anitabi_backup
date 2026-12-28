@@ -3,6 +3,26 @@
     {
       "geometry": {
         "coordinates": [
+          139.480442,
+          35.300598
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlz9flu_1798405551321.webp",
+        "location": "",
+        "point_id": "nlz9flu",
+        "point_name": "江之岛 Escar 1区入口",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           139.480506,
           35.300342
         ],
@@ -15,7 +35,7 @@
         "image_url": "https://w.junreimap.com/images/points/624186/g6hjsjx_1795823762708.webp",
         "location": "",
         "point_id": "g6hjsjx",
-        "point_name": "台阶（1区电梯后）",
+        "point_name": "江之岛 台阶（1区电梯后）",
         "remark": ""
       },
       "type": "Feature"
@@ -35,7 +55,7 @@
         "image_url": "https://w.junreimap.com/images/points/624186/g6i7mga_1795823501751.webp",
         "location": "",
         "point_id": "g6i7mga",
-        "point_name": "展望台広場ウッドデッキ",
+        "point_name": "江之岛展望台広場ウッドデッキ",
         "remark": "此视角也可以到展望灯台江の島シーキャンドル上拍摄，但是在展望台广场拍不用付钱。"
       },
       "type": "Feature"
@@ -317,6 +337,246 @@
         "point_id": "g6j8by6",
         "point_name": "富士洋傘 小町店",
         "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.551102,
+          35.319107
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlygr7h_1798404056125.webp",
+        "location": "",
+        "point_id": "nlygr7h",
+        "point_name": "JR镰仓站东口钟楼",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.552695,
+          35.322261
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlyi8ip_1798404111534.webp",
+        "location": "",
+        "point_id": "nlyi8ip",
+        "point_name": "小町通り",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.551418,
+          35.319454
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlyjsuf_1798404173521.webp",
+        "location": "",
+        "point_id": "nlyjsuf",
+        "point_name": "イワタコーヒー店",
+        "remark": "卡座位置存在，菜单上也有游戏提到的双层厚松饼，餐盘样式也较为接近。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.551553,
+          35.321175
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlylggv_1798404329416.webp",
+        "location": "",
+        "point_id": "nlylggv",
+        "point_name": "ミルクホール · Milk Hall",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.556312,
+          35.325934
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlyooy8_1798404411420.webp",
+        "location": "",
+        "point_id": "nlyooy8",
+        "point_name": "鹤冈八幡宫楼门",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.553652,
+          35.321561
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlys4mu_1798404561005.webp",
+        "location": "",
+        "point_id": "nlys4mu",
+        "point_name": "若宫大路段葛",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.547575,
+          35.307011
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlyu59y_1798404658062.webp",
+        "location": "",
+        "point_id": "nlyu59y",
+        "point_name": "材木座海岸",
+        "remark": "无法确定具体位置，能定位到该海岸是因为解包素材命名为材木座海岸。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.521716,
+          35.3044
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlyx7zb_1798404796699.webp",
+        "location": "",
+        "point_id": "nlyx7zb",
+        "point_name": "はぶか牛肉店",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.510353,
+          35.306282
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlyy398_1798404836720.webp",
+        "location": "",
+        "point_id": "nlyy398",
+        "point_name": "七里ヶ浜駅",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.510526,
+          35.305303
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlyyqgg_1798404868686.webp",
+        "location": "",
+        "point_id": "nlyyqgg",
+        "point_name": "行合桥交叉口信号灯",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.493868,
+          35.307668
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlz3ijj_1798405130241.webp",
+        "location": "",
+        "point_id": "nlz3ijj",
+        "point_name": "腰越商店街",
+        "remark": "腰越商店街上向龙口寺方向走有很多类似的灯，灯罩是方形的比较少，标点处有一个。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.48507,
+          35.307981
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 624186,
+        "bangumi_title": "小金井庄与金色的扬羽蝶",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/624186/nlz7qik_1798405291560.webp",
+        "location": "",
+        "point_id": "nlz7qik",
+        "point_name": "すばな通り",
+        "remark": "标点附近有类似地砖。"
       },
       "type": "Feature"
     }

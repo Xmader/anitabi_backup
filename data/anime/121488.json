@@ -34,7 +34,7 @@
       "lng": 133.780464,
       "location": "",
       "name": "祖谷口駅",
-      "remark": "",
+      "remark": "车辆为国铁キハ58，津山まなびの鉄道館、有田川鉄道公園都有存车。",
       "status_code": 2183,
       "user_id": 19,
       "zoom": 20
@@ -64,7 +64,7 @@
       "name": "明石市立天文科学馆",
       "remark": "装修中，预计时间2025年10月1日 - 2026年夏",
       "status_code": 2183,
-      "user_id": 72996,
+      "user_id": 70282,
       "zoom": 7
     },
     {
@@ -136,14 +136,42 @@
       "status_code": "2183",
       "user_id": 249533,
       "zoom": 2020
+    },
+    {
+      "ep_cut": "",
+      "id": "nlzpiee",
+      "image_path": "/images/points/121488/nlzpiee_1798406148072.webp",
+      "image_url": "https://w.junreimap.com/images/points/121488/nlzpiee_1798406148072.webp",
+      "lat": 34.065546,
+      "lng": 135.246399,
+      "location": "",
+      "name": "有田川鉄道公園",
+      "remark": "キハ58内饰，目前少数可以进入拍摄キハ58内部的地点。",
+      "status_code": "2183",
+      "user_id": 70282,
+      "zoom": 12421
+    },
+    {
+      "ep_cut": "",
+      "id": "nm01dnn",
+      "image_path": "/images/points/121488/nm01dnn_1798406679203.webp",
+      "image_url": "https://w.junreimap.com/images/points/121488/nm01dnn_1798406679203.webp",
+      "lat": 35.203607,
+      "lng": 136.233067,
+      "location": "",
+      "name": "豊郷小学校旧校舎群走廊",
+      "remark": "",
+      "status_code": "2183",
+      "user_id": 149913,
+      "zoom": 5
     }
   ],
-  "points_count": 9,
+  "points_count": 11,
   "rating": 7.4,
   "region": "",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/121488_100_76.webp?v=huds6",
+    "/images/ptheme/121488_100_76.webp?v=hufno",
     [
       "ay66b1j",
       "ay6b7nm",
@@ -153,9 +181,11 @@
       "ay7vypd",
       "g73focn",
       "g74asq0",
-      "njl7x12"
+      "njl7x12",
+      "nlzpiee",
+      "nm01dnn"
     ],
-    1798260883270,
+    1798406684576,
     100,
     76
   ],

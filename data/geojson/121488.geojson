@@ -36,7 +36,7 @@
         "location": "",
         "point_id": "ay6b7nm",
         "point_name": "祖谷口駅",
-        "remark": ""
+        "remark": "车辆为国铁キハ58，津山まなびの鉄道館、有田川鉄道公園都有存车。"
       },
       "type": "Feature"
     },
@@ -176,6 +176,46 @@
         "location": "",
         "point_id": "njl7x12",
         "point_name": "神峰山観測所",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.246399,
+          34.065546
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 121488,
+        "bangumi_title": "抬头看看吧，看那天上的繁星",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/121488/nlzpiee_1798406148072.webp",
+        "location": "",
+        "point_id": "nlzpiee",
+        "point_name": "有田川鉄道公園",
+        "remark": "キハ58内饰，目前少数可以进入拍摄キハ58内部的地点。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.233067,
+          35.203607
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 121488,
+        "bangumi_title": "抬头看看吧，看那天上的繁星",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/121488/nm01dnn_1798406679203.webp",
+        "location": "",
+        "point_id": "nm01dnn",
+        "point_name": "豊郷小学校旧校舎群走廊",
         "remark": ""
       },
       "type": "Feature"

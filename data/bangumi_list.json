@@ -1,5 +1,33 @@
 [
   {
+    "id": 121488,
+    "title_cn": "抬头看看吧，看那天上的繁星",
+    "title_jp": "見上げてごらん、夜空の星を",
+    "title_en": "",
+    "region": "",
+    "type": "游戏",
+    "rating": 7.4,
+    "points_count": 11,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://w.junreimap.com/images/bangumi/121488_ay8p5aw.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 624186,
+    "title_cn": "小金井庄与金色的扬羽蝶",
+    "title_jp": "小金井荘と金色の揚羽蝶",
+    "title_en": "",
+    "region": "鎌倉市",
+    "type": "游戏",
+    "rating": 0,
+    "points_count": 29,
+    "center_lat": 35.306143,
+    "center_lng": 139.516743,
+    "cover_url": "https://w.junreimap.com/images/bangumi/624186.jpg",
+    "bgm_id": 1825
+  },
+  {
     "id": 296367,
     "title_cn": "SSSS.电光机王",
     "title_jp": "SSSS.DYNAZENON",
@@ -7,7 +35,7 @@
     "region": "东京都",
     "type": "TV",
     "rating": 7.5,
-    "points_count": 66,
+    "points_count": 71,
     "center_lat": 35.747145,
     "center_lng": 139.817635,
     "cover_url": "https://w.junreimap.com/images/bangumi/296367.jpg",
@@ -18,14 +46,42 @@
     "title_cn": "学生会也有洞！",
     "title_jp": "生徒会にも穴はある！",
     "title_en": "",
-    "region": "",
+    "region": "東京都",
     "type": "TV",
     "rating": 7.6,
-    "points_count": 42,
+    "points_count": 57,
     "center_lat": 0,
     "center_lng": 0,
     "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/17/c7/554779_oPitO.jpg",
     "bgm_id": null
+  },
+  {
+    "id": 431767,
+    "title_cn": "哭泣少女乐队",
+    "title_jp": "ガールズバンドクライ",
+    "title_en": "GIRLS BAND CRY",
+    "region": "川崎市",
+    "type": "TV",
+    "rating": 7.6,
+    "points_count": 697,
+    "center_lat": 35.530444,
+    "center_lng": 139.698235,
+    "cover_url": "https://w.junreimap.com/images/bangumi/431767.jpg",
+    "bgm_id": 4228
+  },
+  {
+    "id": 604826,
+    "title_cn": "超时空辉夜姬！",
+    "title_jp": "超かぐや姫！",
+    "title_en": "",
+    "region": "立川市",
+    "type": "WEB",
+    "rating": 7.1,
+    "points_count": 66,
+    "center_lat": 35.707638,
+    "center_lng": 139.42773,
+    "cover_url": "https://w.junreimap.com/images/bangumi/604826.jpg",
+    "bgm_id": 6689
   },
   {
     "id": 214265,
@@ -54,20 +110,6 @@
     "center_lng": 139.672524,
     "cover_url": "https://w.junreimap.com/images/bangumi/278949.jpg",
     "bgm_id": 1045
-  },
-  {
-    "id": 121488,
-    "title_cn": "抬头看看吧，看那天上的繁星",
-    "title_jp": "見上げてごらん、夜空の星を",
-    "title_en": "",
-    "region": "",
-    "type": "游戏",
-    "rating": 7.4,
-    "points_count": 9,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "https://w.junreimap.com/images/bangumi/121488_ay8p5aw.jpg",
-    "bgm_id": null
   },
   {
     "id": 823,
@@ -152,20 +194,6 @@
     "center_lng": 0,
     "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/15/75/101658_pPxrx.jpg",
     "bgm_id": null
-  },
-  {
-    "id": 604826,
-    "title_cn": "超时空辉夜姬！",
-    "title_jp": "超かぐや姫！",
-    "title_en": "",
-    "region": "立川市",
-    "type": "WEB",
-    "rating": 7.1,
-    "points_count": 65,
-    "center_lat": 35.707638,
-    "center_lng": 139.42773,
-    "cover_url": "https://w.junreimap.com/images/bangumi/604826.jpg",
-    "bgm_id": 6689
   },
   {
     "id": 2976,
@@ -686,20 +714,6 @@
     "bgm_id": null
   },
   {
-    "id": 431767,
-    "title_cn": "哭泣少女乐队",
-    "title_jp": "ガールズバンドクライ",
-    "title_en": "GIRLS BAND CRY",
-    "region": "川崎市",
-    "type": "TV",
-    "rating": 7.6,
-    "points_count": 694,
-    "center_lat": 35.530444,
-    "center_lng": 139.698235,
-    "cover_url": "https://w.junreimap.com/images/bangumi/431767.jpg",
-    "bgm_id": 4228
-  },
-  {
     "id": 427233,
     "title_cn": "五等分的新娘∽",
     "title_jp": "五等分の花嫁∽",
@@ -978,20 +992,6 @@
     "center_lng": 138.884644,
     "cover_url": "https://w.junreimap.com/images/bangumi/210272.jpg",
     "bgm_id": 7350
-  },
-  {
-    "id": 624186,
-    "title_cn": "小金井庄与金色的扬羽蝶",
-    "title_jp": "小金井荘と金色の揚羽蝶",
-    "title_en": "",
-    "region": "鎌倉市",
-    "type": "游戏",
-    "rating": 0,
-    "points_count": 16,
-    "center_lat": 35.306143,
-    "center_lng": 139.516743,
-    "cover_url": "https://w.junreimap.com/images/bangumi/624186.jpg",
-    "bgm_id": 1825
   },
   {
     "id": 236626,

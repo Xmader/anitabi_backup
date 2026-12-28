@@ -13879,6 +13879,66 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.594604,
+          35.752111
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 431767,
+        "bangumi_title": "哭泣少女乐队",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/431767/nl71pqa_1798358267560.webp",
+        "location": "",
+        "point_id": "nl71pqa",
+        "point_name": "東映アニメーション株式会社 大泉スタジオ",
+        "remark": "486的学校的原型。2025 年 11 月 23 日剧场版后篇大泉场映后谈，主持人平山制片人提示，正在寻找昴的学校原型的人，散场后看看东映工作室或许就明白了"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.594696,
+          35.752086
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 431767,
+        "bangumi_title": "哭泣少女乐队",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/431767/nl78a13_1798358282742.webp",
+        "location": "",
+        "point_id": "nl78a13",
+        "point_name": "東映アニメーション株式会社 大泉スタジオ",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.594644,
+          35.752017
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 431767,
+        "bangumi_title": "哭泣少女乐队",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/431767/nl7ark2_1798358398669.webp",
+        "location": "",
+        "point_id": "nl7ark2",
+        "point_name": "東映アニメーション株式会社 大泉スタジオ",
+        "remark": "内部的部分区别有点大"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

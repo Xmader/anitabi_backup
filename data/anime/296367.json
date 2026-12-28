@@ -106,8 +106,8 @@
       "name": "堀切橋",
       "remark": "",
       "status_code": 2137,
-      "user_id": 263,
-      "zoom": 281
+      "user_id": 0,
+      "zoom": 0
     },
     {
       "ep_cut": 2,
@@ -470,7 +470,7 @@
       "name": "社橋",
       "remark": "",
       "status_code": 2176,
-      "user_id": 1174,
+      "user_id": 1083,
       "zoom": 224
     },
     {
@@ -512,7 +512,7 @@
       "name": "杉並公会堂前",
       "remark": "",
       "status_code": 2176,
-      "user_id": 390,
+      "user_id": 132,
       "zoom": 126
     },
     {
@@ -541,7 +541,7 @@
       "remark": "",
       "status_code": 2176,
       "user_id": 4,
-      "zoom": 52
+      "zoom": 35
     },
     {
       "ep_cut": 8,
@@ -681,7 +681,7 @@
       "remark": "",
       "status_code": 2176,
       "user_id": 60,
-      "zoom": 588
+      "zoom": 357
     },
     {
       "ep_cut": 7,
@@ -858,11 +858,11 @@
       "image_url": "https://w.junreimap.com/images/points/296367/al5bcfq_1770056897180.jpg",
       "lat": 35.758255,
       "lng": 139.808717,
-      "location": "",
+      "location": "荒川​",
       "name": "荒川​千住​新橋​緑地",
       "remark": "",
       "status_code": 2176,
-      "user_id": 1109,
+      "user_id": 526,
       "zoom": 250
     },
     {
@@ -934,14 +934,84 @@
       "status_code": "2176",
       "user_id": 4810,
       "zoom": 488
+    },
+    {
+      "ep_cut": 1,
+      "id": "5f6ac7ac",
+      "image_path": "/images/points/296367/5f6ac7ac_1798380876273.webp",
+      "image_url": "https://w.junreimap.com/images/points/296367/5f6ac7ac_1798380876273.webp",
+      "lat": 35.75655,
+      "lng": 139.8043,
+      "location": "荒川​",
+      "name": "荒川右岸・虹の広場南側の横断歩道",
+      "remark": "",
+      "status_code": "2176",
+      "user_id": 526,
+      "zoom": 454
+    },
+    {
+      "ep_cut": 6,
+      "id": "50dcd1b2",
+      "image_path": "/images/points/296367/50dcd1b2_1798380826995.webp",
+      "image_url": "https://w.junreimap.com/images/points/296367/50dcd1b2_1798380826995.webp",
+      "lat": 35.686647,
+      "lng": 139.728355,
+      "location": "",
+      "name": "四ツ谷スペインバル オブラ",
+      "remark": "四谷西班牙酒馆 Obra東京都新宿区四谷 1-8-8 佐伯千成ビル 1F。店内从木桶桌望向开放式厨房，可见冷柜、火腿和两摞盘子。190 · 主图　 第 6 话 约 09:22合辑 02:07:30:01　190_E06_02-07-30-01.jpg食べログ · 四ツ谷スペインバル オブラ 座席店址坐标",
+      "status_code": "2176",
+      "user_id": 5090,
+      "zoom": 171
+    },
+    {
+      "ep_cut": 8,
+      "id": "6f2994a6",
+      "image_path": "/images/points/296367/6f2994a6_1798380530976.webp",
+      "image_url": "https://w.junreimap.com/images/points/296367/6f2994a6_1798380530976.webp",
+      "lat": 35.706409,
+      "lng": 139.615478,
+      "location": "",
+      "name": "上荻歩道橋",
+      "remark": "",
+      "status_code": "2176",
+      "user_id": 132,
+      "zoom": 202
+    },
+    {
+      "ep_cut": 10,
+      "id": "f3229950",
+      "image_path": "/images/points/296367/f3229950_1798380940521.webp",
+      "image_url": "https://w.junreimap.com/images/points/296367/f3229950_1798380940521.webp",
+      "lat": 35.70433,
+      "lng": 139.622406,
+      "location": "",
+      "name": "荻窪四丁目交差点",
+      "remark": "",
+      "status_code": "2176",
+      "user_id": 34,
+      "zoom": 84
+    },
+    {
+      "ep_cut": 6,
+      "id": "d5de2750",
+      "image_path": "/images/points/296367/d5de2750_1798380998414.webp",
+      "image_url": "https://w.junreimap.com/images/points/296367/d5de2750_1798380998414.webp",
+      "lat": 35.745697,
+      "lng": 139.819197,
+      "location": "荒川​",
+      "name": "堀切橋・歩道",
+      "remark": "",
+      "status_code": "2176",
+      "user_id": 0,
+      "zoom": 318
     }
   ],
-  "points_count": 66,
+  "points_count": 71,
   "rating": 7.5,
   "region": "东京都",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/296367_100_76.webp?v=huedn",
+    "/images/ptheme/296367_100_76.webp?v=hufbu",
     [
       "ug21svmue",
       "akyaa0f",
@@ -1008,9 +1078,14 @@
       "nkah2jo",
       "c7835e42",
       "1a34033e",
-      "c744f717"
+      "c744f717",
+      "5f6ac7ac",
+      "50dcd1b2",
+      "6f2994a6",
+      "f3229950",
+      "d5de2750"
     ],
-    1798307274994,
+    1798381091683,
     100,
     76
   ],

@@ -1213,7 +1213,7 @@
         "bangumi_title": "SSSS.电光机王",
         "ep_cut": 2,
         "image_url": "https://w.junreimap.com/images/points/296367/al5bcfq_1770056897180.jpg",
-        "location": "",
+        "location": "荒川​",
         "point_id": "al5bcfq",
         "point_name": "荒川​千住​新橋​緑地",
         "remark": ""
@@ -1316,6 +1316,106 @@
         "location": "",
         "point_id": "c744f717",
         "point_name": "シズラー 三鷹店",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.8043,
+          35.75655
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 296367,
+        "bangumi_title": "SSSS.电光机王",
+        "ep_cut": 1,
+        "image_url": "https://w.junreimap.com/images/points/296367/5f6ac7ac_1798380876273.webp",
+        "location": "荒川​",
+        "point_id": "5f6ac7ac",
+        "point_name": "荒川右岸・虹の広場南側の横断歩道",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.728355,
+          35.686647
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 296367,
+        "bangumi_title": "SSSS.电光机王",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/296367/50dcd1b2_1798380826995.webp",
+        "location": "",
+        "point_id": "50dcd1b2",
+        "point_name": "四ツ谷スペインバル オブラ",
+        "remark": "四谷西班牙酒馆 Obra東京都新宿区四谷 1-8-8 佐伯千成ビル 1F。店内从木桶桌望向开放式厨房，可见冷柜、火腿和两摞盘子。190 · 主图　 第 6 话 约 09:22合辑 02:07:30:01　190_E06_02-07-30-01.jpg食べログ · 四ツ谷スペインバル オブラ 座席店址坐标"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.615478,
+          35.706409
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 296367,
+        "bangumi_title": "SSSS.电光机王",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/points/296367/6f2994a6_1798380530976.webp",
+        "location": "",
+        "point_id": "6f2994a6",
+        "point_name": "上荻歩道橋",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.622406,
+          35.70433
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 296367,
+        "bangumi_title": "SSSS.电光机王",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/points/296367/f3229950_1798380940521.webp",
+        "location": "",
+        "point_id": "f3229950",
+        "point_name": "荻窪四丁目交差点",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.819197,
+          35.745697
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 296367,
+        "bangumi_title": "SSSS.电光机王",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/296367/d5de2750_1798380998414.webp",
+        "location": "荒川​",
+        "point_id": "d5de2750",
+        "point_name": "堀切橋・歩道",
         "remark": ""
       },
       "type": "Feature"
