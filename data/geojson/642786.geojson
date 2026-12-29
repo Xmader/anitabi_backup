@@ -1,0 +1,45 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          132.667707,
+          33.680151
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 642786,
+        "bangumi_title": "咲夜叙-妖刀的约定-",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/642786/nmedati_1798430749467.webp",
+        "location": "",
+        "point_id": "nmedati",
+        "point_name": "伊予市立翠小学校",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.876421,
+          35.757609
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 642786,
+        "bangumi_title": "咲夜叙-妖刀的约定-",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/642786/nmefhn8_1798430863859.webp",
+        "location": "",
+        "point_id": "nmefhn8",
+        "point_name": "船橋屋 柴又帝釈天参道店",
+        "remark": ""
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

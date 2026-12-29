@@ -2919,6 +2919,106 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          12.590928,
+          55.67955
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 109378,
+        "bangumi_title": "命运-冠位指定",
+        "ep_cut": "Lostbelt No.2",
+        "image_url": "https://w.junreimap.com/images/user/2148/bangumi/109378/points/nlmsmnj-1798384446141.webp",
+        "location": "欧洲",
+        "point_id": "nlmsmnj",
+        "point_name": "新港",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          78.042198,
+          27.173859
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 109378,
+        "bangumi_title": "命运-冠位指定",
+        "ep_cut": "Lostbelt No.4",
+        "image_url": "https://w.junreimap.com/images/user/2148/bangumi/109378/points/nln2d7h-1798384882479.webp",
+        "location": "亚洲",
+        "point_id": "nln2d7h",
+        "point_name": "泰姬陵",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.238505,
+          37.124876
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 109378,
+        "bangumi_title": "命运-冠位指定",
+        "ep_cut": "Lostbelt No.5",
+        "image_url": "https://w.junreimap.com/images/user/2148/bangumi/109378/points/nlnnlnq-1798385879651.webp",
+        "location": "欧洲",
+        "point_id": "nlnnlnq",
+        "point_name": "帕罗斯岛纳乌萨",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          25.238516,
+          37.124853
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 109378,
+        "bangumi_title": "命运-冠位指定",
+        "ep_cut": "Lostbelt No.5",
+        "image_url": "https://w.junreimap.com/images/user/2148/bangumi/109378/points/nlnoa9q-1798386169351.webp",
+        "location": "欧洲",
+        "point_id": "nlnoa9q",
+        "point_name": "帕罗斯岛纳乌萨",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          88.024749,
+          52.92535
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 109378,
+        "bangumi_title": "命运-冠位指定",
+        "ep_cut": "Lostbelt No.1",
+        "image_url": "https://w.junreimap.com/images/user/2148/bangumi/109378/points/nlo4fjk-1798386673398.webp",
+        "location": "亚洲",
+        "point_id": "nlo4fjk",
+        "point_name": "谢列格什·泽廖纳亚山",
+        "remark": "Lostbelt No.1永久冻土帝国\n舞台就是俄罗斯\n后面是雪原针叶林\n地方肯定是不对的，仅作保存，有机会到制高点看到针叶林可以对着拍一下。"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

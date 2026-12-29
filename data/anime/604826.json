@@ -639,7 +639,7 @@
       "remark": "街道结构和原作不一致，只有建筑物是原型。",
       "status_code": 0,
       "user_id": 4,
-      "zoom": 106
+      "zoom": 89
     },
     {
       "ep_cut": "",
@@ -821,7 +821,7 @@
       "remark": "仅出现于预告片中的删减画面。彩叶打工的咖啡厅原型已于2024年2月18日停业，原址现为建筑设计公司，此为建筑外的门。",
       "status_code": 1057,
       "user_id": 9,
-      "zoom": 881
+      "zoom": 844
     },
     {
       "ep_cut": "宣传图",
@@ -934,9 +934,23 @@
       "status_code": 0,
       "user_id": null,
       "zoom": 32049
+    },
+    {
+      "ep_cut": "",
+      "id": "nldc8h3",
+      "image_path": "/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/nldc8h3-1798368633739.jpg",
+      "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/nldc8h3-1798368633739.jpg",
+      "lat": 35.692614,
+      "lng": 139.413754,
+      "location": "立川站南侧",
+      "name": "鳥居コーポ",
+      "remark": "辉夜在电线中乱窜路过彩叶家隔壁的街区。定位向北右手边房子分别是截图右一二三的原型（疑似）。画师可能把所有房子都搬到路边了并镜像了一下窗户。",
+      "status_code": 0,
+      "user_id": null,
+      "zoom": 89
     }
   ],
-  "points_count": 66,
+  "points_count": 67,
   "rating": 7.1,
   "region": "立川市",
   "short_name": "",

@@ -959,6 +959,66 @@
         "remark": "制作组在番剧中删减了左侧神龛数量。"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.773121,
+          35.625517
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 198098,
+        "bangumi_title": "citrus～柑橘味香气～",
+        "ep_cut": "8",
+        "image_url": "https://w.junreimap.com/images/user/49891429-a709-4dd7-8572-6bc08a6f870b/uploads/a0a973de81de5060087ea847bf4516f146ad40d3cf326396d56dcd26913c9466.jpg",
+        "location": "",
+        "point_id": "2b829016-e2c6-5c3e-a53a-a75731e26eef",
+        "point_name": "台场站前斑马线",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.771709,
+          35.626218
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 198098,
+        "bangumi_title": "citrus～柑橘味香气～",
+        "ep_cut": "8",
+        "image_url": "https://w.junreimap.com/images/user/2906/uploads/b7fe4c7dd88f6891b6b2195db7ee029d81736478109278816cb6156b15c4a89d.jpg",
+        "location": "",
+        "point_id": "e59bad21-289c-5395-bc11-a93a2fb8e1b3",
+        "point_name": "台场站过街天桥",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.771298,
+          35.62597
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 198098,
+        "bangumi_title": "citrus～柑橘味香气～",
+        "ep_cut": "8",
+        "image_url": "https://w.junreimap.com/images/user/2906/uploads/939cd2527673c52ccd61a90c18ad122a547191b52ac7ffb10d762a8843d1ffa7.jpg",
+        "location": "",
+        "point_id": "80a7203b-c30e-5f27-88d7-960895e867be",
+        "point_name": "台场站前公交站",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

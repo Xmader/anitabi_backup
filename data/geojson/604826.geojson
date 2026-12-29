@@ -1319,6 +1319,26 @@
         "remark": "理论上截图里是大阪城陷落的场景，不过画师参考的应该是姬路城三楼东侧走廊下二楼楼梯处。详情与对比图见 https://b23.tv/vYc95qB"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.413754,
+          35.692614
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 604826,
+        "bangumi_title": "超时空辉夜姬！",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/nldc8h3-1798368633739.jpg",
+        "location": "立川站南侧",
+        "point_id": "nldc8h3",
+        "point_name": "鳥居コーポ",
+        "remark": "辉夜在电线中乱窜路过彩叶家隔壁的街区。定位向北右手边房子分别是截图右一二三的原型（疑似）。画师可能把所有房子都搬到路边了并镜像了一下窗户。"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

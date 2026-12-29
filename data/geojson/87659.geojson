@@ -1,0 +1,25 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          140.476226,
+          36.370013
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 87659,
+        "bangumi_title": "リアル妹がいる大泉くんのばあい",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/2863/bangumi/87659/points/nkx2x6i-1798341637477.webp",
+        "location": "",
+        "point_id": "nkx2x6i",
+        "point_name": "水戸駅",
+        "remark": ""
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

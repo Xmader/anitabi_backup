@@ -55,8 +55,8 @@
         "image_url": "https://w.junreimap.com/images/points/554779/lf0jkhc_1796648321501.jpg",
         "location": "",
         "point_id": "lf0jkhc",
-        "point_name": "改札",
-        "remark": ""
+        "point_name": "下高井戸駅",
+        "remark": "检票口"
       },
       "type": "Feature"
     },
@@ -76,7 +76,7 @@
         "location": "",
         "point_id": "lf0jl6d",
         "point_name": "下高井戸駅",
-        "remark": ""
+        "remark": "西口前"
       },
       "type": "Feature"
     },
@@ -95,8 +95,8 @@
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/554779/points/lf0jn6u-1793630717553.webp",
         "location": "",
         "point_id": "lf0jn6u",
-        "point_name": "西口前",
-        "remark": ""
+        "point_name": "下高井戸駅",
+        "remark": "西口前"
       },
       "type": "Feature"
     },
@@ -143,6 +143,26 @@
     {
       "geometry": {
         "coordinates": [
+          139.768429,
+          35.714173
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/points/554779/nkc2vks_1798305999646.webp",
+        "location": "",
+        "point_id": "nkc2vks",
+        "point_name": "キリン舎",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
           139.77198,
           35.716293
         ],
@@ -177,26 +197,6 @@
         "point_id": "mrnc4oc",
         "point_name": "西園 ペンギン舎",
         "remark": "作品中这里的是麦哲伦企鹅。上野动物园虽曾饲养过麦哲伦企鹅，但现在只有斑嘴环企鹅。"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          139.768429,
-          35.714173
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "ep_cut": 9,
-        "image_url": "https://w.junreimap.com/images/points/554779/nkc2vks_1798305999646.webp",
-        "location": "",
-        "point_id": "nkc2vks",
-        "point_name": "",
-        "remark": ""
       },
       "type": "Feature"
     },
@@ -393,9 +393,9 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 5,
         "image_url": "https://w.junreimap.com/images/points/554779/413a2e6b_1798302391963.webp",
-        "location": "眠雲閣落合樓",
+        "location": "",
         "point_id": "413a2e6b",
-        "point_name": "おちあいろう（眠雲閣落合樓）",
+        "point_name": "おちあいろう",
         "remark": ""
       },
       "type": "Feature"
@@ -413,9 +413,9 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 5,
         "image_url": "https://w.junreimap.com/images/points/554779/nk9yqy4_1798302812907.webp",
-        "location": "眠雲閣落合樓",
+        "location": "",
         "point_id": "nk9yqy4",
-        "point_name": "おちあいろう（眠雲閣落合樓）",
+        "point_name": "おちあいろう",
         "remark": ""
       },
       "type": "Feature"
@@ -433,9 +433,9 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 5,
         "image_url": "https://w.junreimap.com/images/points/554779/nk9yqf6_1798302806715.webp",
-        "location": "眠雲閣落合樓",
+        "location": "",
         "point_id": "nk9yqf6",
-        "point_name": "おちあいろう（眠雲閣落合樓）",
+        "point_name": "おちあいろう",
         "remark": "都不是在楼内的精确定位"
       },
       "type": "Feature"
@@ -453,9 +453,9 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 5,
         "image_url": "https://w.junreimap.com/images/points/554779/nkbi354_1798305010204.webp",
-        "location": "眠雲閣落合樓",
+        "location": "",
         "point_id": "nkbi354",
-        "point_name": "おちあいろう（眠雲閣落合樓）",
+        "point_name": "おちあいろう",
         "remark": "都不是在楼内的精确定位"
       },
       "type": "Feature"
@@ -473,9 +473,9 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 5,
         "image_url": "https://w.junreimap.com/images/points/554779/nkbiwgq_1798305071588.webp",
-        "location": "眠雲閣落合樓",
+        "location": "",
         "point_id": "nkbiwgq",
-        "point_name": "おちあいろう（眠雲閣落合樓）",
+        "point_name": "おちあいろう",
         "remark": "都不是在楼内的精确定位"
       },
       "type": "Feature"
@@ -493,9 +493,9 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 5,
         "image_url": "https://w.junreimap.com/images/points/554779/nk9ypzu_1798302800305.webp",
-        "location": "眠雲閣落合樓",
+        "location": "",
         "point_id": "nk9ypzu",
-        "point_name": "おちあいろう（眠雲閣落合樓）",
+        "point_name": "おちあいろう",
         "remark": "都不是在楼内的精确定位"
       },
       "type": "Feature"
@@ -513,9 +513,9 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 5,
         "image_url": "https://w.junreimap.com/images/points/554779/nkbirnu_1798305091006.webp",
-        "location": "眠雲閣落合樓",
+        "location": "",
         "point_id": "nkbirnu",
-        "point_name": "おちあいろう（眠雲閣落合樓）",
+        "point_name": "おちあいろう",
         "remark": "都不是在楼内的精确定位"
       },
       "type": "Feature"
@@ -533,7 +533,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 10,
         "image_url": "https://w.junreimap.com/images/points/554779/nkbmd48_1798305197491.webp",
-        "location": "连斗轩",
+        "location": "連斗軒",
         "point_id": "nkbmd48",
         "point_name": "東池袋 大勝軒 本店",
         "remark": ""
@@ -553,7 +553,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 10,
         "image_url": "https://w.junreimap.com/images/points/554779/nka5uga_1798302747874.webp",
-        "location": "连斗轩",
+        "location": "連斗軒",
         "point_id": "nka5uga",
         "point_name": "東池袋 大勝軒 本店",
         "remark": ""
@@ -573,7 +573,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 10,
         "image_url": "https://w.junreimap.com/images/points/554779/nka5sry_1798302757992.webp",
-        "location": "连斗轩",
+        "location": "連斗軒",
         "point_id": "nka5sry",
         "point_name": "東池袋 大勝軒 本店",
         "remark": ""
@@ -593,7 +593,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 10,
         "image_url": "https://w.junreimap.com/images/points/554779/nka65py_1798302765244.webp",
-        "location": "连斗轩",
+        "location": "連斗軒",
         "point_id": "nka65py",
         "point_name": "東池袋 大勝軒 本店",
         "remark": ""
@@ -613,7 +613,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 10,
         "image_url": "https://w.junreimap.com/images/points/554779/e4ea3263_1798302438751.webp",
-        "location": "连斗轩",
+        "location": "連斗軒",
         "point_id": "e4ea3263",
         "point_name": "東池袋 大勝軒 本店",
         "remark": ""
@@ -693,7 +693,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/user/2198/bangumi/554779/points/nhzt014-1798164428567.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nhzt014",
         "point_name": "伊豆大島",
         "remark": "从船上看到的伊豆大岛"
@@ -713,7 +713,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/points/554779/a424d0c8_1798302527533.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "a424d0c8",
         "point_name": "岡田港",
         "remark": ""
@@ -733,7 +733,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/points/554779/nka1hj5_1798302675174.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nka1hj5",
         "point_name": "岡田港",
         "remark": ""
@@ -753,7 +753,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/390f0e89_1798352205683.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "390f0e89",
         "point_name": "岡田港",
         "remark": ""
@@ -773,7 +773,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/17c7f76a_1798352224314.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "17c7f76a",
         "point_name": "岡田港",
         "remark": ""
@@ -793,7 +793,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/points/554779/ni0vl5f_1798166214366.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "ni0vl5f",
         "point_name": "かやの",
         "remark": ""
@@ -813,7 +813,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/points/554779/nhxnozr_1798160847044.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nhxnozr",
         "point_name": "QUENOS",
         "remark": ""
@@ -833,7 +833,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/points/554779/nl1tuza_1798349227730.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nl1tuza",
         "point_name": "QUENOS",
         "remark": ""
@@ -853,7 +853,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/points/554779/nl1nq8k_1798349239609.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nl1nq8k",
         "point_name": "QUENOS",
         "remark": "内景也基本都是一样的"
@@ -873,7 +873,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/points/554779/nl1tu1k_1798349250460.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nl1tu1k",
         "point_name": "QUENOS",
         "remark": ""
@@ -893,7 +893,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/nl1uwvk_1798349318932.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nl1uwvk",
         "point_name": "QUENOS",
         "remark": ""
@@ -913,7 +913,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/nl1wggj_1798349345605.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nl1wggj",
         "point_name": "QUENOS",
         "remark": ""
@@ -933,7 +933,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/points/554779/c89eb19c_1798302573732.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "c89eb19c",
         "point_name": "日の出浜",
         "remark": ""
@@ -953,7 +953,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/points/554779/nka40of_1798302664815.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nka40of",
         "point_name": "日の出浜",
         "remark": ""
@@ -973,7 +973,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/points/554779/nka41d7_1798302659418.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nka41d7",
         "point_name": "日の出浜",
         "remark": ""
@@ -993,7 +993,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/3365c6f6_1798352431242.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "3365c6f6",
         "point_name": "日の出浜",
         "remark": ""
@@ -1013,7 +1013,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/b23baf64_1798352414260.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "b23baf64",
         "point_name": "日の出浜",
         "remark": ""
@@ -1033,7 +1033,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/nl3ufb2_1798352623422.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nl3ufb2",
         "point_name": "日の出浜",
         "remark": ""
@@ -1053,9 +1053,9 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/4b8aa933_1798348816220.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "4b8aa933",
-        "point_name": "元町の路地（青いビニールハウス前）",
+        "point_name": "元町の路地",
         "remark": ""
       },
       "type": "Feature"
@@ -1073,9 +1073,9 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/nl1ojq1_1798348963418.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nl1ojq1",
-        "point_name": "元町の路地（青いビニールハウス前）",
+        "point_name": "元町の路地",
         "remark": ""
       },
       "type": "Feature"
@@ -1093,7 +1093,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/nkrq30g_1798348820937.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nkrq30g",
         "point_name": "一峰",
         "remark": ""
@@ -1113,7 +1113,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/nl3bbtk_1798351704624.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nl3bbtk",
         "point_name": "一峰",
         "remark": "内部改动较大不怎么像"
@@ -1133,7 +1133,7 @@
         "bangumi_title": "学生会也有洞！",
         "ep_cut": 12,
         "image_url": "https://w.junreimap.com/images/points/554779/nl3bmez_1798351735859.webp",
-        "location": "",
+        "location": "伊豆大島",
         "point_id": "nl3bmez",
         "point_name": "一峰",
         "remark": "海苔是真实存在的商品，吊饰有卖但似乎没有后面陆奥挑的那种"

@@ -479,6 +479,26 @@
         "remark": "根据原「音羽」位于日本，临海且具有强烈欧式建筑风格，后因震灾严重损坏而需要复兴的特点，其大部分符合神户区域的历史特征，因此假定「音羽」位于神户地区。\n神户位于北纬34度70，东经135度18，按火村所说新「音羽」位于澳大利亚且与原「音羽」几乎没有时间差这一点，将纬度反转为南纬34度70。得到的坐标所在区域为南澳大利亚Coffin Bay近海。坐标最近的符合日本「町」行政层级的定居点为Port Lincoln。Port Lincoln与神户的官方计时时差为+30min，符合时差设定。同时Port Lincoln拥有一条在此终止的铁道线路，现已废线废站，符合音羽站存在但已废站这一点。根据Port Lincoln Planning strategy，其期望在未来30年内accommodate 3,780 new residents 并build 1,470 new homes，也基本符合建设一个新町的容量"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          8.715303,
+          49.413179
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 1488,
+        "bangumi_title": "悠久之翼-前篇",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/1faed092-18f0-4007-a72b-57272bdf8ab8/bangumi/1488/points/nljqh13-1798379333595.webp",
+        "location": "",
+        "point_id": "nljqh13",
+        "point_name": "Liselottehaus",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

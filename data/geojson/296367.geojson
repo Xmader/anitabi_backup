@@ -1163,26 +1163,6 @@
     {
       "geometry": {
         "coordinates": [
-          139.745647,
-          35.623482
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "bangumi_id": 296367,
-        "bangumi_title": "SSSS.电光机王",
-        "ep_cut": 2,
-        "image_url": "https://w.junreimap.com/images/points/296367/akxyqpo_1770056216682.jpg",
-        "location": "",
-        "point_id": "akxyqpo",
-        "point_name": "天王洲桥下",
-        "remark": ""
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
           139.747063,
           35.623763
         ],
@@ -1197,6 +1177,26 @@
         "point_id": "al54wek",
         "point_name": "天王洲ふれあい橋下",
         "remark": "向南看"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.745647,
+          35.623482
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 296367,
+        "bangumi_title": "SSSS.电光机王",
+        "ep_cut": 2,
+        "image_url": "https://w.junreimap.com/images/points/296367/akxyqpo_1770056216682.jpg",
+        "location": "",
+        "point_id": "akxyqpo",
+        "point_name": "天王洲桥下",
+        "remark": ""
       },
       "type": "Feature"
     },
@@ -1356,7 +1356,7 @@
         "location": "",
         "point_id": "50dcd1b2",
         "point_name": "四ツ谷スペインバル オブラ",
-        "remark": "四谷西班牙酒馆 Obra東京都新宿区四谷 1-8-8 佐伯千成ビル 1F。店内从木桶桌望向开放式厨房，可见冷柜、火腿和两摞盘子。190 · 主图　 第 6 话 约 09:22合辑 02:07:30:01　190_E06_02-07-30-01.jpg食べログ · 四ツ谷スペインバル オブラ 座席店址坐标"
+        "remark": ""
       },
       "type": "Feature"
     },
