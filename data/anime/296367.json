@@ -119,7 +119,7 @@
       "location": "御岳橋",
       "name": "御岳橋",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 83,
       "zoom": 83
     },
@@ -399,7 +399,7 @@
       "location": "鷺ノ宮駅",
       "name": "鷺ノ宮駅",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 11,
       "zoom": 12
     },
@@ -413,7 +413,7 @@
       "location": "鷺ノ宮駅",
       "name": "鷺ノ宮駅",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 7,
       "zoom": 7
     },
@@ -455,7 +455,7 @@
       "location": "",
       "name": "鷺ノ宮駅",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 6,
       "zoom": 162
     },
@@ -721,7 +721,7 @@
       "location": "ラウンドワンスタジアム",
       "name": "ラウンドワンスタジアム",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 9,
       "zoom": 10
     },
@@ -875,7 +875,7 @@
       "location": "",
       "name": "桜木町駅前・動く歩道",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 4
     },
@@ -889,7 +889,7 @@
       "location": "",
       "name": "桜木町駅前・動く歩道",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 34
     },
@@ -903,7 +903,7 @@
       "location": "",
       "name": "永代橋（隅田川）",
       "remark": "就桥体基本一致",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 1689,
       "zoom": 11
     },
@@ -917,7 +917,7 @@
       "location": "",
       "name": "東武伊勢崎線 柳原一丁目ガード下（牛田駅付近）",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 465,
       "zoom": 1
     },
@@ -931,7 +931,7 @@
       "location": "",
       "name": "シズラー 三鷹店",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4810,
       "zoom": 488
     },
@@ -945,7 +945,7 @@
       "location": "荒川​",
       "name": "荒川右岸・虹の広場南側の横断歩道",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 526,
       "zoom": 454
     },
@@ -959,7 +959,7 @@
       "location": "",
       "name": "四ツ谷スペインバル オブラ",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 5090,
       "zoom": 171
     },
@@ -973,7 +973,7 @@
       "location": "",
       "name": "上荻歩道橋",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 132,
       "zoom": 202
     },
@@ -987,7 +987,7 @@
       "location": "",
       "name": "荻窪四丁目交差点",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 34,
       "zoom": 84
     },
@@ -1001,7 +1001,7 @@
       "location": "荒川​",
       "name": "堀切橋・歩道",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 0,
       "zoom": 318
     }

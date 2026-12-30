@@ -21,7 +21,7 @@
       "location": "",
       "name": "Nike Shibuya Scramble Square",
       "remark": "第一集就开始胃疼，学姐啊……",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 16,
       "zoom": 16
     },
@@ -35,7 +35,7 @@
       "location": "",
       "name": "SHIBUYA SKY",
       "remark": "可以提前来，一般来说晚霞的都没有票，可惜当时风大不让去天台",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 6,
       "zoom": 7
     },
@@ -1591,7 +1591,7 @@
       "remark": "12：30——13：30",
       "status_code": 2205,
       "user_id": 2,
-      "zoom": 1110
+      "zoom": 936
     },
     {
       "ep_cut": 7,
@@ -1701,7 +1701,7 @@
       "location": "",
       "name": "Yukimizaka Slope 雪見坂",
       "remark": "这个房子没有名称",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 12,
       "zoom": 13
     },
@@ -1729,7 +1729,7 @@
       "location": "",
       "name": "Yukimizaka Slope 雪見坂",
       "remark": "这里需要在往上面去，多爬一段坡",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 12,
       "zoom": 12
     },
@@ -1743,7 +1743,7 @@
       "location": "",
       "name": "Yukimizaka Slope 雪見坂",
       "remark": "",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 3,
       "zoom": 4
     },
@@ -1757,7 +1757,7 @@
       "location": "",
       "name": "Yukimizaka Slope 雪見坂",
       "remark": "在这里右面的建筑有点不同，但左面的位置还有后面的都符合",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 40,
       "zoom": 51
     },
@@ -1771,7 +1771,7 @@
       "location": "",
       "name": "Hillside House",
       "remark": "",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 81,
       "zoom": 101
     },
@@ -1785,7 +1785,7 @@
       "location": "",
       "name": "Miyamae-zaka 宮前坂",
       "remark": "",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 2,
       "zoom": 2
     },
@@ -1799,7 +1799,7 @@
       "location": "",
       "name": "Miyamae-zaka 宮前坂",
       "remark": "根据地标拍摄就行",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 2,
       "zoom": 234
     },
@@ -1813,7 +1813,7 @@
       "location": "",
       "name": "〒145-0065 Tokyo, Ota City, Higashiyukigaya, 3-chōme−16−8 寺尾ハイツ",
       "remark": "在这里的路口才是满足所有条件的位置。我还在那边的位置找，没招了",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 3,
       "zoom": 261
     },
@@ -3017,7 +3017,7 @@
       "location": "",
       "name": "レイクサイド・​リバティ",
       "remark": "日本网友的位置，需要各位实地拍摄",
-      "status_code": "2205",
+      "status_code": 2205,
       "user_id": 142,
       "zoom": 9320
     },

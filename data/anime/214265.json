@@ -3087,7 +3087,7 @@
       "location": "",
       "name": "京急 羽田空港第3ターミナル駅 B2F 改札外",
       "remark": "京急羽田机场第3航站楼站地下二层，出闸后可见三联扶梯",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 5851,
       "zoom": 132
     },
@@ -3143,7 +3143,7 @@
       "location": "",
       "name": "九条大宮交差点（東寺五重塔）",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3756,
       "zoom": 279
     },
@@ -3787,7 +3787,7 @@
       "location": "",
       "name": "上野动物园",
       "remark": "长颈鹿名叫ヒナタ，背景左边的楼是Renaissance Tower",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 903,
       "zoom": 20
     },
@@ -3801,7 +3801,7 @@
       "location": "",
       "name": "Safari World Giraffe Feeding Station",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4493231,
       "zoom": 23296
     },
@@ -3815,7 +3815,7 @@
       "location": "",
       "name": "アフリカゾーン キリン館",
       "remark": "第5、6、9话为同一只长颈鹿",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 3
     },
@@ -3829,7 +3829,7 @@
       "location": "",
       "name": "アフリカゾーン キリン館",
       "remark": "第5、6、9话为同一只长颈鹿",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 3
     },
@@ -3843,7 +3843,7 @@
       "location": "",
       "name": "アフリカゾーン キリン館",
       "remark": "第5、6、9话为同一只长颈鹿",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 623
     },
@@ -3857,7 +3857,7 @@
       "location": "",
       "name": "ANIMAL WONDER REZOURT～サユリワールド",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 50135,
       "zoom": 4827
     },
@@ -3871,7 +3871,7 @@
       "location": "",
       "name": "富士サファリパーク 一般草食ゾーン",
       "remark": "可能的位置，总之大致就在这个区域。背景为富士野生动物园的专用四驱车「ナビゲーションカー」",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 79653,
       "zoom": 6025
     },
@@ -3885,7 +3885,7 @@
       "location": "",
       "name": "京都市動物園 アフリカの草原",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 1727,
       "zoom": 330
     },
@@ -3899,7 +3899,7 @@
       "location": "",
       "name": "多摩动物公园キリン舎",
       "remark": "背后的建筑已经于2022年拆除，长颈鹿迁入新舍",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 10215,
       "zoom": 184
     }

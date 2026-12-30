@@ -1339,6 +1339,66 @@
         "remark": "辉夜在电线中乱窜路过彩叶家隔壁的街区。定位向北右手边房子分别是截图右一二三的原型（疑似）。画师可能把所有房子都搬到路边了并镜像了一下窗户。"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.537306,
+          35.699106
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 604826,
+        "bangumi_title": "超时空辉夜姬！",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/604826/nnwg63w_1798521617258.webp",
+        "location": "",
+        "point_id": "nnwg63w",
+        "point_name": "辉夜的公寓",
+        "remark": "这能给gpt找到，ai大人吓哭了"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.40733,
+          35.679464
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 604826,
+        "bangumi_title": "超时空辉夜姬！",
+        "ep_cut": "MV",
+        "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/nnquy6v-1798512238906.jpg",
+        "location": "",
+        "point_id": "nnquy6v",
+        "point_name": "甲州街道駅",
+        "remark": "日野市 多摩都市モノレール線 柴崎体育馆→甲州街道站 进站前约20秒（180 m）右侧车窗视角 对比图：https://b23.tv/Ji7Tj4o"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.415067,
+          35.683572
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 604826,
+        "bangumi_title": "超时空辉夜姬！",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/user/a7b8056a-e79c-4d1c-9a2f-d862ebb654c7/bangumi/604826/points/nnr3zng-1798512846802.jpg",
+        "location": "立川站南侧",
+        "point_id": "nnr3zng",
+        "point_name": "立川公園",
+        "remark": "多摩桥线58号电塔，根据外观位置等分析应该是辉夜砸中的那个。详情：https://b23.tv/WfeIhLK"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

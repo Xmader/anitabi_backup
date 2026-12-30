@@ -21,7 +21,7 @@
       "location": "",
       "name": "江之岛 Escar 1区入口",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 29,
       "zoom": 30
     },
@@ -77,7 +77,7 @@
       "location": "",
       "name": "江の島​シーキャンドル チケット販売所",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 92,
       "zoom": 95
     },
@@ -91,7 +91,7 @@
       "location": "",
       "name": "江の島大橋",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 482,
       "zoom": 46
     },
@@ -133,7 +133,7 @@
       "location": "",
       "name": "サンメゾンイナムラ",
       "remark": "也有可能是相邻的踏切的楼梯。",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 0,
       "zoom": 111
     },
@@ -259,7 +259,7 @@
       "location": "",
       "name": "JR镰仓站东口钟楼",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 52,
       "zoom": 31
     },
@@ -273,7 +273,7 @@
       "location": "",
       "name": "小町通り",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 132,
       "zoom": 4
     },
@@ -287,7 +287,7 @@
       "location": "",
       "name": "イワタコーヒー店",
       "remark": "卡座位置存在，菜单上也有游戏提到的双层厚松饼，餐盘样式也较为接近。",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 52,
       "zoom": 78
     },
@@ -301,7 +301,7 @@
       "location": "",
       "name": "ミルクホール · Milk Hall",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 115,
       "zoom": 64
     },
@@ -315,7 +315,7 @@
       "location": "",
       "name": "鹤冈八幡宫楼门",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 568,
       "zoom": 9
     },
@@ -329,7 +329,7 @@
       "location": "",
       "name": "若宫大路段葛",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 132,
       "zoom": 22
     },
@@ -343,7 +343,7 @@
       "location": "",
       "name": "材木座海岸",
       "remark": "无法确定具体位置，能定位到该海岸是因为解包素材命名为材木座海岸。",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 1399,
       "zoom": 74
     },
@@ -357,7 +357,7 @@
       "location": "",
       "name": "はぶか牛肉店",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 46,
       "zoom": 297
     },
@@ -371,7 +371,7 @@
       "location": "",
       "name": "七里ヶ浜駅",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 110,
       "zoom": 111
     },
@@ -385,7 +385,7 @@
       "location": "",
       "name": "行合桥交叉口信号灯",
       "remark": "",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 110,
       "zoom": 55
     },
@@ -399,7 +399,7 @@
       "location": "",
       "name": "腰越商店街",
       "remark": "腰越商店街上向龙口寺方向走有很多类似的灯，灯罩是方形的比较少，标点处有一个。",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 977,
       "zoom": 153
     },
@@ -413,7 +413,7 @@
       "location": "",
       "name": "すばな通り",
       "remark": "标点附近有类似地砖。",
-      "status_code": "2183",
+      "status_code": 2183,
       "user_id": 491,
       "zoom": 106
     }

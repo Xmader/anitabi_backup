@@ -749,7 +749,7 @@
       "location": "EP4",
       "name": "西武柳沢",
       "remark": "",
-      "status_code": "2191",
+      "status_code": 2191,
       "user_id": 79,
       "zoom": 1405
     },
@@ -763,7 +763,7 @@
       "location": "EP4",
       "name": "桐生駅",
       "remark": "",
-      "status_code": "2191",
+      "status_code": 2191,
       "user_id": 55,
       "zoom": 55
     },
@@ -777,7 +777,7 @@
       "location": "EP4",
       "name": "桐生駅",
       "remark": "站台巡礼时请注意安全，不要妨碍正常运行秩序",
-      "status_code": "2191",
+      "status_code": 2191,
       "user_id": 7,
       "zoom": 11
     },
@@ -791,7 +791,7 @@
       "location": "EP4",
       "name": "桐生駅",
       "remark": "车辆为WKT-500形气动车，巡礼时请注意安全，不要妨碍正常运行秩序",
-      "status_code": "2191",
+      "status_code": 2191,
       "user_id": 4,
       "zoom": 6687
     },
@@ -805,7 +805,7 @@
       "location": "EP4",
       "name": "大間々駅",
       "remark": "",
-      "status_code": "2191",
+      "status_code": 2191,
       "user_id": 5,
       "zoom": 25
     },
@@ -819,7 +819,7 @@
       "location": "EP4",
       "name": "大間々駅前",
       "remark": "",
-      "status_code": "2191",
+      "status_code": 2191,
       "user_id": 24,
       "zoom": 39
     },
@@ -833,7 +833,7 @@
       "location": "EP4",
       "name": "レールバス「わ89-101」保存車両",
       "remark": "",
-      "status_code": "2191",
+      "status_code": 2191,
       "user_id": 11,
       "zoom": 11
     },
@@ -847,7 +847,7 @@
       "location": "EP4",
       "name": "レールバス「わ89-302」保存車両",
       "remark": "",
-      "status_code": "2191",
+      "status_code": 2191,
       "user_id": 11,
       "zoom": 13605
     }

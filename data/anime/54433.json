@@ -371,7 +371,7 @@
       "location": "",
       "name": "高原千葉村林間キャンプ場",
       "remark": "小木头房子，似乎已废弃",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 36,
       "zoom": 40
     },
@@ -385,7 +385,7 @@
       "location": "",
       "name": "高原千葉村林間キャンプ場",
       "remark": "垃圾箱很还原",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 3
     },
@@ -399,7 +399,7 @@
       "location": "",
       "name": "高原千葉村林間キャンプ場",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 336
     },
@@ -413,7 +413,7 @@
       "location": "",
       "name": "高原千葉村青少年自然の家",
       "remark": "可以燃放手持烟火，但必须在指定位置遵守相应规定",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 32,
       "zoom": 32
     },
@@ -945,7 +945,7 @@
       "location": "",
       "name": "真砂二丁目の丁字路",
       "remark": "第9话花火大会后，八幡和结衣在路灯下停步交谈。从路口东南侧向西北看，可以对照左侧的凸窗、电线杆、双卷帘门和右侧的停车位。动画对窗户数量等细节有所改动。",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 4
     },
@@ -959,7 +959,7 @@
       "location": "",
       "name": "真砂二丁目の丁字路",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 4
     },
@@ -973,7 +973,7 @@
       "location": "",
       "name": "真砂二丁目の丁字路",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 4
     },
@@ -987,7 +987,7 @@
       "location": "",
       "name": "真砂二丁目の丁字路",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 1276
     }

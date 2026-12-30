@@ -16,14 +16,14 @@
       "id": "l2svyhv",
       "image_path": "/images/points/554779/l2svyhv_1798305884232.webp",
       "image_url": "https://w.junreimap.com/images/points/554779/l2svyhv_1798305884232.webp",
-      "lat": 35.57213,
-      "lng": 139.6524,
+      "lat": 35.572055,
+      "lng": 139.652684,
       "location": "法政二中",
       "name": "法政大学第二中・高等学校　小杉門",
       "remark": "",
       "status_code": 2157,
-      "user_id": 1,
-      "zoom": 2
+      "user_id": 32,
+      "zoom": 33
     },
     {
       "ep_cut": 2,
@@ -35,8 +35,8 @@
       "location": "法政二中",
       "name": "法政大学第二中・高等学校　守備棟",
       "remark": "",
-      "status_code": "2176",
-      "user_id": 1,
+      "status_code": 2176,
+      "user_id": 32,
       "zoom": 2448
     },
     {
@@ -91,7 +91,7 @@
       "location": "",
       "name": "上野動物園",
       "remark": "此门在2022年被翻新过，故动画播出时的样式与2022年前的图片或街景不一样。",
-      "status_code": "2198",
+      "status_code": 2198,
       "user_id": 24,
       "zoom": 24
     },
@@ -105,7 +105,7 @@
       "location": "",
       "name": "正門の券売所",
       "remark": "截至播出当天，动画和现实中动物园的普通票价格一样，均为600円／枚。画面尽头的半球形建筑为综合服务中心。",
-      "status_code": "2198",
+      "status_code": 2198,
       "user_id": 24,
       "zoom": 99
     },
@@ -119,7 +119,7 @@
       "location": "",
       "name": "キリン舎",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 77,
       "zoom": 77
     },
@@ -133,7 +133,7 @@
       "location": "",
       "name": "リトルトランク",
       "remark": "东园象舍旁的卖店，“Trunk”既有“象鼻”也有“行李架”的意思。",
-      "status_code": "2198",
+      "status_code": 2198,
       "user_id": 99,
       "zoom": 224
     },
@@ -147,7 +147,7 @@
       "location": "",
       "name": "西園 ペンギン舎",
       "remark": "作品中这里的是麦哲伦企鹅。上野动物园虽曾饲养过麦哲伦企鹅，但现在只有斑嘴环企鹅。",
-      "status_code": "2198",
+      "status_code": 2198,
       "user_id": 46,
       "zoom": 47
     },
@@ -161,7 +161,7 @@
       "location": "",
       "name": "トイレ（小獣館付近）",
       "remark": "在熊猫森林和小动物馆之间。",
-      "status_code": "2198",
+      "status_code": 2198,
       "user_id": 41,
       "zoom": 41
     },
@@ -175,7 +175,7 @@
       "location": "",
       "name": "フードショップ西園休憩所",
       "remark": "",
-      "status_code": "2198",
+      "status_code": 2198,
       "user_id": 3,
       "zoom": 4
     },
@@ -189,7 +189,7 @@
       "location": "",
       "name": "フードショップ西園休憩所",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 590
     },
@@ -203,7 +203,7 @@
       "location": "",
       "name": "今野書店",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 0,
       "zoom": 1
     },
@@ -217,7 +217,7 @@
       "location": "",
       "name": "今野書店",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 0,
       "zoom": 91
     },
@@ -231,7 +231,7 @@
       "location": "",
       "name": "竹芝客船ターミナル",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 31,
       "zoom": 32
     },
@@ -245,7 +245,7 @@
       "location": "",
       "name": "第一待合所",
       "remark": "",
-      "status_code": "2198",
+      "status_code": 2198,
       "user_id": 9,
       "zoom": 10
     },
@@ -259,7 +259,7 @@
       "location": "",
       "name": "七島信用組合　東京支店",
       "remark": "画面右边的那间「喫茶HARBOR」在现实中的招牌为「レストランHARBOR」。",
-      "status_code": "2198",
+      "status_code": 2198,
       "user_id": 9,
       "zoom": 264
     },
@@ -273,8 +273,8 @@
       "location": "",
       "name": "クイーンズスクエア横浜",
       "remark": "",
-      "status_code": "2176",
-      "user_id": 13014,
+      "status_code": 2176,
+      "user_id": 158,
       "zoom": 44
     },
     {
@@ -287,7 +287,7 @@
       "location": "",
       "name": "おちあいろう",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 10,
       "zoom": 11
     },
@@ -301,7 +301,7 @@
       "location": "",
       "name": "おちあいろう",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 6,
       "zoom": 6
     },
@@ -315,7 +315,7 @@
       "location": "",
       "name": "おちあいろう",
       "remark": "都不是在楼内的精确定位",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 4
     },
@@ -329,7 +329,7 @@
       "location": "",
       "name": "おちあいろう",
       "remark": "都不是在楼内的精确定位",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 5
     },
@@ -343,7 +343,7 @@
       "location": "",
       "name": "おちあいろう",
       "remark": "都不是在楼内的精确定位",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 5
     },
@@ -357,7 +357,7 @@
       "location": "",
       "name": "おちあいろう",
       "remark": "都不是在楼内的精确定位",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 9
     },
@@ -371,7 +371,7 @@
       "location": "",
       "name": "おちあいろう",
       "remark": "都不是在楼内的精确定位",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 5,
       "zoom": 21298
     },
@@ -385,7 +385,7 @@
       "location": "連斗軒",
       "name": "東池袋 大勝軒 本店",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 4
     },
@@ -399,7 +399,7 @@
       "location": "連斗軒",
       "name": "東池袋 大勝軒 本店",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 5
     },
@@ -413,7 +413,7 @@
       "location": "連斗軒",
       "name": "東池袋 大勝軒 本店",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 5
     },
@@ -427,7 +427,7 @@
       "location": "連斗軒",
       "name": "東池袋 大勝軒 本店",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 5
     },
@@ -441,7 +441,7 @@
       "location": "連斗軒",
       "name": "東池袋 大勝軒 本店",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 411
     },
@@ -455,7 +455,7 @@
       "location": "",
       "name": "旧高円寺歩道橋（杉並車庫前）",
       "remark": "步道桥拆了，街景是几乎完全一致的",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 4
     },
@@ -469,7 +469,7 @@
       "location": "",
       "name": "旧高円寺歩道橋（杉並車庫前）",
       "remark": "步道桥拆了，街景是几乎完全一致的，包括后面的电话亭（不说话的时候还是个美人.jpg）",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 810
     },
@@ -483,7 +483,7 @@
       "location": "",
       "name": "Valvex（バルベックス）",
       "remark": "平冢老师和陆奥的家",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 5678,
       "zoom": 2006
     },
@@ -511,7 +511,7 @@
       "location": "伊豆大島",
       "name": "岡田港",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 5,
       "zoom": 5
     },
@@ -525,7 +525,7 @@
       "location": "伊豆大島",
       "name": "岡田港",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 5,
       "zoom": 80
     },
@@ -539,7 +539,7 @@
       "location": "伊豆大島",
       "name": "岡田港",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 80,
       "zoom": 88
     },
@@ -553,7 +553,7 @@
       "location": "伊豆大島",
       "name": "岡田港",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 87,
       "zoom": 366
     },
@@ -567,7 +567,7 @@
       "location": "伊豆大島",
       "name": "かやの",
       "remark": "",
-      "status_code": "2198",
+      "status_code": 2198,
       "user_id": 105,
       "zoom": 106
     },
@@ -581,7 +581,7 @@
       "location": "伊豆大島",
       "name": "QUENOS",
       "remark": "",
-      "status_code": "2198",
+      "status_code": 2198,
       "user_id": 6,
       "zoom": 7
     },
@@ -595,7 +595,7 @@
       "location": "伊豆大島",
       "name": "QUENOS",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 3
     },
@@ -609,7 +609,7 @@
       "location": "伊豆大島",
       "name": "QUENOS",
       "remark": "内景也基本都是一样的",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 3
     },
@@ -623,7 +623,7 @@
       "location": "伊豆大島",
       "name": "QUENOS",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 4,
       "zoom": 6
     },
@@ -637,7 +637,7 @@
       "location": "伊豆大島",
       "name": "QUENOS",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 3
     },
@@ -651,7 +651,7 @@
       "location": "伊豆大島",
       "name": "QUENOS",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 20
     },
@@ -665,7 +665,7 @@
       "location": "伊豆大島",
       "name": "日の出浜",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 45,
       "zoom": 45
     },
@@ -679,7 +679,7 @@
       "location": "伊豆大島",
       "name": "日の出浜",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 2
     },
@@ -693,7 +693,7 @@
       "location": "伊豆大島",
       "name": "日の出浜",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 4
     },
@@ -707,7 +707,7 @@
       "location": "伊豆大島",
       "name": "日の出浜",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 7,
       "zoom": 7
     },
@@ -721,7 +721,7 @@
       "location": "伊豆大島",
       "name": "日の出浜",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 3
     },
@@ -735,7 +735,7 @@
       "location": "伊豆大島",
       "name": "日の出浜",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 249
     },
@@ -749,7 +749,7 @@
       "location": "伊豆大島",
       "name": "元町の路地",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 13,
       "zoom": 20
     },
@@ -763,7 +763,7 @@
       "location": "伊豆大島",
       "name": "元町の路地",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 20,
       "zoom": 466
     },
@@ -777,7 +777,7 @@
       "location": "伊豆大島",
       "name": "一峰",
       "remark": "",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 2
     },
@@ -791,7 +791,7 @@
       "location": "伊豆大島",
       "name": "一峰",
       "remark": "内部改动较大不怎么像",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 2,
       "zoom": 3
     },
@@ -805,17 +805,87 @@
       "location": "伊豆大島",
       "name": "一峰",
       "remark": "海苔是真实存在的商品，吊饰有卖但似乎没有后面陆奥挑的那种",
-      "status_code": "2176",
+      "status_code": 2176,
       "user_id": 3,
       "zoom": 5986
+    },
+    {
+      "ep_cut": 6,
+      "id": "nntxvtj",
+      "image_path": "/images/points/554779/nntxvtj_1798517361838.webp",
+      "image_url": "https://w.junreimap.com/images/points/554779/nntxvtj_1798517361838.webp",
+      "lat": 35.708343,
+      "lng": 139.731691,
+      "location": "",
+      "name": "江戸川橋地蔵通り商店街",
+      "remark": "动画里古都的家也是在这条街上，但现实似乎没有对应取景",
+      "status_code": 2176,
+      "user_id": 2424,
+      "zoom": 600
+    },
+    {
+      "ep_cut": "",
+      "id": "no630e1",
+      "image_path": "/images/points/554779/no630e1_1798538727342.webp",
+      "image_url": "https://w.junreimap.com/images/points/554779/no630e1_1798538727342.webp",
+      "lat": 35.456001,
+      "lng": 139.634948,
+      "location": "",
+      "name": "よこはまコスモワールド ブラーノストリート・ゾーン",
+      "remark": "",
+      "status_code": 2176,
+      "user_id": 158,
+      "zoom": 120
+    },
+    {
+      "ep_cut": 8,
+      "id": "1379f92f",
+      "image_path": "/images/points/554779/1379f92f_1798539224947.webp",
+      "image_url": "https://w.junreimap.com/images/points/554779/1379f92f_1798539224947.webp",
+      "lat": 35.748835,
+      "lng": 139.70128,
+      "location": "",
+      "name": "ハッピーロード大山商店街・松本ビル前",
+      "remark": "",
+      "status_code": 2176,
+      "user_id": 6,
+      "zoom": 6
+    },
+    {
+      "ep_cut": 8,
+      "id": "no6yrmz",
+      "image_path": "/images/points/554779/no6yrmz_1798539244842.webp",
+      "image_url": "https://w.junreimap.com/images/points/554779/no6yrmz_1798539244842.webp",
+      "lat": 35.748887,
+      "lng": 139.701284,
+      "location": "",
+      "name": "ハッピーロード大山商店街・松本ビル前",
+      "remark": "里面不是卖衣服的，是柏青哥兑换商店，隔壁的服装店和楼上的牙科都是真实存在的",
+      "status_code": 2176,
+      "user_id": 6,
+      "zoom": 295
+    },
+    {
+      "ep_cut": 8,
+      "id": "4bdd8bbe",
+      "image_path": "/images/points/554779/4bdd8bbe_1798539305164.webp",
+      "image_url": "https://w.junreimap.com/images/points/554779/4bdd8bbe_1798539305164.webp",
+      "lat": 35.749001,
+      "lng": 139.698636,
+      "location": "",
+      "name": "ムライ靴店前",
+      "remark": "",
+      "status_code": 2176,
+      "user_id": 294,
+      "zoom": 792
     }
   ],
-  "points_count": 57,
+  "points_count": 62,
   "rating": 7.6,
   "region": "東京都",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/554779_100_76.webp?v=hueyo",
+    "/images/ptheme/554779_100_76.webp?v=huhd7",
     [
       "l2svyhv",
       "nkc0n1g",
@@ -824,9 +894,9 @@
       "lf0jn6u",
       "mrme833",
       "mrmpvof",
+      "nkc2vks",
       "mrkbwai",
       "mrnc4oc",
-      "nkc2vks",
       "ms7vuew",
       "ms8jz5g",
       "nkc5fw3",
@@ -852,6 +922,10 @@
       "nka0gvk",
       "09e4c012",
       "nhzt014",
+      "a424d0c8",
+      "nka1hj5",
+      "390f0e89",
+      "17c7f76a",
       "ni0vl5f",
       "nhxnozr",
       "nl1tuza",
@@ -859,10 +933,6 @@
       "nl1tu1k",
       "nl1uwvk",
       "nl1wggj",
-      "a424d0c8",
-      "nka1hj5",
-      "390f0e89",
-      "17c7f76a",
       "c89eb19c",
       "nka40of",
       "nka41d7",
@@ -873,9 +943,14 @@
       "nl1ojq1",
       "nkrq30g",
       "nl3bbtk",
-      "nl3bmez"
+      "nl3bmez",
+      "nntxvtj",
+      "no630e1",
+      "1379f92f",
+      "no6yrmz",
+      "4bdd8bbe"
     ],
-    1798352648478,
+    1798539598347,
     100,
     76
   ],
