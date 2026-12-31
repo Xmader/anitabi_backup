@@ -1,5 +1,89 @@
 [
   {
+    "id": 218708,
+    "title_cn": "比宇宙更远的地方",
+    "title_jp": "宇宙よりも遠い場所",
+    "title_en": "A place further than the Universe",
+    "region": "海外",
+    "type": "TV",
+    "rating": 8.2,
+    "points_count": 63,
+    "center_lat": 1.298867,
+    "center_lng": 103.906172,
+    "cover_url": "https://w.junreimap.com/images/bangumi/218708.jpg",
+    "bgm_id": 4240
+  },
+  {
+    "id": 540914,
+    "title_cn": "",
+    "title_jp": "小日向柚月と初夜したいっ！〜けもみみ神様と湯けむり恋模様〜",
+    "title_en": "",
+    "region": "草津町",
+    "type": "游戏",
+    "rating": 6.5,
+    "points_count": 9,
+    "center_lat": 36.623076,
+    "center_lng": 138.595827,
+    "cover_url": "https://w.junreimap.com/images/bangumi/540914_np1ian8.jpg",
+    "bgm_id": 68258
+  },
+  {
+    "id": 109378,
+    "title_cn": "命运-冠位指定",
+    "title_jp": "Fate/Grand Order",
+    "title_en": "",
+    "region": "",
+    "type": "游戏",
+    "rating": 6,
+    "points_count": 180,
+    "center_lat": 37.2988,
+    "center_lng": 136.997177,
+    "cover_url": "https://w.junreimap.com/images/bangumi/109378.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 121488,
+    "title_cn": "抬头看看吧，看那天上的繁星",
+    "title_jp": "見上げてごらん、夜空の星を",
+    "title_en": "",
+    "region": "",
+    "type": "游戏",
+    "rating": 7.4,
+    "points_count": 11,
+    "center_lat": 33.972358,
+    "center_lng": 133.780749,
+    "cover_url": "https://w.junreimap.com/images/bangumi/121488_ay8p5aw.jpg",
+    "bgm_id": 35947
+  },
+  {
+    "id": 624186,
+    "title_cn": "小金井庄与金色的扬羽蝶",
+    "title_jp": "小金井荘と金色の揚羽蝶",
+    "title_en": "",
+    "region": "鎌倉市",
+    "type": "游戏",
+    "rating": 0,
+    "points_count": 29,
+    "center_lat": 35.323714,
+    "center_lng": 139.555569,
+    "cover_url": "https://w.junreimap.com/images/bangumi/624186.jpg",
+    "bgm_id": 2923
+  },
+  {
+    "id": 428735,
+    "title_cn": "",
+    "title_jp": "BanG Dream! It's MyGO!!!!!",
+    "title_en": "BanG Dream! It's MyGO!!!!!",
+    "region": "豊島区",
+    "type": "TV",
+    "rating": 7.9,
+    "points_count": 479,
+    "center_lat": 35.730117,
+    "center_lng": 139.716309,
+    "cover_url": "https://w.junreimap.com/images/bangumi/428735.jpg",
+    "bgm_id": 41
+  },
+  {
     "id": 511739,
     "title_cn": "地雷格力高",
     "title_jp": "地雷グリコ",
@@ -25,20 +109,6 @@
     "center_lat": 0,
     "center_lng": 0,
     "cover_url": "https://w.junreimap.com/images/bangumi/103755.jpg",
-    "bgm_id": null
-  },
-  {
-    "id": 121488,
-    "title_cn": "抬头看看吧，看那天上的繁星",
-    "title_jp": "見上げてごらん、夜空の星を",
-    "title_en": "",
-    "region": "",
-    "type": "游戏",
-    "rating": 7.4,
-    "points_count": 11,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "https://w.junreimap.com/images/bangumi/121488_ay8p5aw.jpg",
     "bgm_id": null
   },
   {
@@ -532,20 +602,6 @@
     "bgm_id": null
   },
   {
-    "id": 624186,
-    "title_cn": "小金井庄与金色的扬羽蝶",
-    "title_jp": "小金井荘と金色の揚羽蝶",
-    "title_en": "",
-    "region": "鎌倉市",
-    "type": "游戏",
-    "rating": 0,
-    "points_count": 29,
-    "center_lat": 35.306143,
-    "center_lng": 139.516743,
-    "cover_url": "https://w.junreimap.com/images/bangumi/624186.jpg",
-    "bgm_id": 1825
-  },
-  {
     "id": 638497,
     "title_cn": "相反的你和我 第二季",
     "title_jp": "正反対な君と僕 第2期",
@@ -683,20 +739,6 @@
     "center_lat": 0,
     "center_lng": 0,
     "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/31/a5/87659_W1gYr.jpg",
-    "bgm_id": null
-  },
-  {
-    "id": 109378,
-    "title_cn": "命运-冠位指定",
-    "title_jp": "Fate/Grand Order",
-    "title_en": "",
-    "region": "",
-    "type": "游戏",
-    "rating": 6,
-    "points_count": 151,
-    "center_lat": 37.2988,
-    "center_lng": 136.997177,
-    "cover_url": "https://w.junreimap.com/images/bangumi/109378.jpg",
     "bgm_id": null
   },
   {
@@ -851,7 +893,7 @@
     "center_lat": 35.410342,
     "center_lng": 139.547083,
     "cover_url": "https://w.junreimap.com/images/bangumi/426239.jpg",
-    "bgm_id": 10474
+    "bgm_id": 9662
   },
   {
     "id": 253621,
@@ -1174,20 +1216,6 @@
     "center_lng": 135.393454,
     "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a8/e7/599997_BMcs8.jpg",
     "bgm_id": null
-  },
-  {
-    "id": 428735,
-    "title_cn": "",
-    "title_jp": "BanG Dream! It's MyGO!!!!!",
-    "title_en": "BanG Dream! It's MyGO!!!!!",
-    "region": "豊島区",
-    "type": "TV",
-    "rating": 7.9,
-    "points_count": 479,
-    "center_lat": 35.730117,
-    "center_lng": 139.716309,
-    "cover_url": "https://w.junreimap.com/images/bangumi/428735.jpg",
-    "bgm_id": 41
   },
   {
     "id": 208559,
@@ -1607,7 +1635,7 @@
     "center_lat": 34.688054,
     "center_lng": 139.438665,
     "cover_url": "https://w.junreimap.com/images/bangumi/545917.jpg",
-    "bgm_id": 69154
+    "bgm_id": 69561
   },
   {
     "id": 72942,
@@ -4074,20 +4102,6 @@
     "bgm_id": null
   },
   {
-    "id": 218708,
-    "title_cn": "比宇宙更远的地方",
-    "title_jp": "宇宙よりも遠い場所",
-    "title_en": "A place further than the Universe",
-    "region": "海外",
-    "type": "TV",
-    "rating": 8.2,
-    "points_count": 57,
-    "center_lat": 1.298867,
-    "center_lng": 103.906172,
-    "cover_url": "https://w.junreimap.com/images/bangumi/218708.jpg",
-    "bgm_id": 4240
-  },
-  {
     "id": 236510,
     "title_cn": "月影特工",
     "title_jp": "RELEASE THE SPYCE",
@@ -4505,7 +4519,7 @@
     "center_lat": 36.736175,
     "center_lng": 138.425508,
     "cover_url": "https://w.junreimap.com/images/bangumi/114735_wp0qj1.jpg",
-    "bgm_id": 40854
+    "bgm_id": 22694
   },
   {
     "id": 611089,
@@ -5765,7 +5779,7 @@
     "center_lat": 35.185215,
     "center_lng": 139.648354,
     "cover_url": "https://w.junreimap.com/images/bangumi/398943.jpg",
-    "bgm_id": 19023
+    "bgm_id": 18505
   },
   {
     "id": 100040,
@@ -7207,7 +7221,7 @@
     "center_lat": 34.235651,
     "center_lng": 133.832773,
     "cover_url": "https://w.junreimap.com/images/bangumi/109328.jpg",
-    "bgm_id": 30083
+    "bgm_id": 29791
   },
   {
     "id": 576121,
@@ -12401,7 +12415,7 @@
     "center_lat": 35.2988,
     "center_lng": 139.509776,
     "cover_url": "https://w.junreimap.com/images/bangumi/105045.jpg",
-    "bgm_id": 1124
+    "bgm_id": 1679
   },
   {
     "id": 84256,
@@ -12527,7 +12541,7 @@
     "center_lat": 35.310477,
     "center_lng": 139.522434,
     "cover_url": "https://w.junreimap.com/images/bangumi/143205.jpg",
-    "bgm_id": 795
+    "bgm_id": 1104
   },
   {
     "id": 3190,
@@ -15943,7 +15957,7 @@
     "center_lat": 35.27663,
     "center_lng": 139.577925,
     "cover_url": "https://w.junreimap.com/images/bangumi/309753.jpg",
-    "bgm_id": 6225
+    "bgm_id": 5786
   },
   {
     "id": 15237,
@@ -18127,7 +18141,7 @@
     "center_lat": 35.343489,
     "center_lng": 139.543837,
     "cover_url": "https://w.junreimap.com/images/bangumi/425988_ogpd4317t.jpg",
-    "bgm_id": 3791
+    "bgm_id": 2553
   },
   {
     "id": 393037,
@@ -18547,7 +18561,7 @@
     "center_lat": 36.327988,
     "center_lng": 138.418658,
     "cover_url": "https://w.junreimap.com/images/bangumi/22657.jpg",
-    "bgm_id": 45735
+    "bgm_id": 38206
   },
   {
     "id": 500,

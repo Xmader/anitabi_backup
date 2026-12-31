@@ -632,7 +632,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei05_1672382201850.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei05_1798651255059.webp",
         "location": "新加坡",
         "point_id": "51pa2ei05",
         "point_name": "オーチャード駅ホーム",
@@ -652,7 +652,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2eidt_1672382199172.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2eidt_1798651284750.webp",
         "location": "新加坡",
         "point_id": "51pa2eidt",
         "point_name": "シンガポール・チャンギ国際空港",
@@ -672,7 +672,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei5g_1672382199978.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei5g_1798651302937.webp",
         "location": "新加坡",
         "point_id": "51pa2ei5g",
         "point_name": "第３ターミナル➀",
@@ -692,7 +692,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2eicj_1672382202400.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2eicj_1798651324948.webp",
         "location": "新加坡",
         "point_id": "51pa2eicj",
         "point_name": "オーチャード駅周辺➀",
@@ -712,7 +712,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/user/0/bangumi/218708/points/bnka7s6-1772379997374.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/bnka7s6_1798651334254.webp",
         "location": "新加坡",
         "point_id": "bnka7s6",
         "point_name": "Orchard Station",
@@ -732,7 +732,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehxp_1672382203061.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehxp_1798651340882.webp",
         "location": "新加坡",
         "point_id": "51pa2ehxp",
         "point_name": "オーチャード駅周辺②",
@@ -752,7 +752,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehys_1672382203869.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehys_1798651347797.webp",
         "location": "新加坡",
         "point_id": "51pa2ehys",
         "point_name": "オーチャード ホテル シンガポール",
@@ -772,9 +772,29 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei2j_1672382205510.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei2j_1798651356665.webp",
         "location": "新加坡",
         "point_id": "51pa2ei2j",
+        "point_name": "遊覧船チケット売り場",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          103.847439,
+          1.290069
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 218708,
+        "bangumi_title": "比宇宙更远的地方",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/218708/nq1qbr9_1798651377415.webp",
+        "location": "",
+        "point_id": "nq1qbr9",
         "point_name": "遊覧船チケット売り場",
         "remark": ""
       },
@@ -792,10 +812,90 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei7b_1672382207042.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei7b_1798651559428.webp",
         "location": "新加坡",
         "point_id": "51pa2ei7b",
         "point_name": "マーライオン公園",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          103.854313,
+          1.286863
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 218708,
+        "bangumi_title": "比宇宙更远的地方",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/218708/nq206mr_1798651836693.webp",
+        "location": "",
+        "point_id": "nq206mr",
+        "point_name": "マーライオン公園",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          103.85858,
+          1.284447
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 218708,
+        "bangumi_title": "比宇宙更远的地方",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/218708/nq1uos5_1798651602347.webp",
+        "location": "",
+        "point_id": "nq1uos5",
+        "point_name": "",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          103.863169,
+          1.289349
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 218708,
+        "bangumi_title": "比宇宙更远的地方",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/218708/nq1y2tw_1798651786183.webp",
+        "location": "",
+        "point_id": "nq1y2tw",
+        "point_name": "Singapore Flyer",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          103.855104,
+          1.289219
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 218708,
+        "bangumi_title": "比宇宙更远的地方",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/218708/nq1tayo_1798651531588.webp",
+        "location": "",
+        "point_id": "nq1tayo",
+        "point_name": "",
         "remark": ""
       },
       "type": "Feature"
@@ -812,7 +912,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehyh_1672382207860.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehyh_1798651848396.webp",
         "location": "新加坡",
         "point_id": "51pa2ehyh",
         "point_name": "同福聚重庆千品烤鱼",
@@ -832,7 +932,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehwf_1672382208499.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehwf_1798651867744.webp",
         "location": "新加坡",
         "point_id": "51pa2ehwf",
         "point_name": "Spectra - A Light & Water Show",
@@ -852,7 +952,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehvu_1672382209136.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehvu_1798651875877.webp",
         "location": "新加坡",
         "point_id": "51pa2ehvu",
         "point_name": "ザ ショップス アット マリーナベイサンズ",
@@ -872,9 +972,29 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2eih3_1672382210173.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2eih3_1798651885963.webp",
         "location": "新加坡",
         "point_id": "51pa2eih3",
+        "point_name": "Sands SkyPark",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          103.860842,
+          1.283581
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 218708,
+        "bangumi_title": "比宇宙更远的地方",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/218708/nq21gyf_1798651897089.webp",
+        "location": "",
+        "point_id": "nq21gyf",
         "point_name": "Sands SkyPark",
         "remark": ""
       },
@@ -892,7 +1012,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei4s_1672382209722.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei4s_1798651907233.webp",
         "location": "新加坡",
         "point_id": "51pa2ei4s",
         "point_name": "ザ フロート＠マリーナ・ベイ フロント",
@@ -912,7 +1032,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei23_1672382204719.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ei23_1798651914675.webp",
         "location": "新加坡",
         "point_id": "51pa2ei23",
         "point_name": "オーチャードホテル外観",
@@ -932,7 +1052,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehyc_1672382200583.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2ehyc_1798651921156.webp",
         "location": "新加坡",
         "point_id": "51pa2ehyc",
         "point_name": "第３ターミナル②",
@@ -952,7 +1072,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2eigz_1672382206078.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2eigz_1798651928028.webp",
         "location": "新加坡",
         "point_id": "51pa2eigz",
         "point_name": "マクスウェル・フードセンター",
@@ -972,7 +1092,7 @@
         "bangumi_id": 218708,
         "bangumi_title": "比宇宙更远的地方",
         "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/218708/51pa2eihx_1672382206536.jpg",
+        "image_url": "https://w.junreimap.com/images/points/218708/51pa2eihx_1798651934399.webp",
         "location": "新加坡",
         "point_id": "51pa2eihx",
         "point_name": "チャイナタウン",
