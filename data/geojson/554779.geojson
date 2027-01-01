@@ -1239,6 +1239,26 @@
         "remark": ""
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.633823,
+          35.772903
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/d26ea86b_1798701341107.webp",
+        "location": "",
+        "point_id": "d26ea86b",
+        "point_name": "成増一丁目・はまの電気前のカーブ",
+        "remark": ""
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

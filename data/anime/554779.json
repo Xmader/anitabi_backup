@@ -878,14 +878,28 @@
       "status_code": 2176,
       "user_id": 294,
       "zoom": 792
+    },
+    {
+      "ep_cut": "",
+      "id": "d26ea86b",
+      "image_path": "/images/points/554779/d26ea86b_1798701341107.webp",
+      "image_url": "https://w.junreimap.com/images/points/554779/d26ea86b_1798701341107.webp",
+      "lat": 35.772903,
+      "lng": 139.633823,
+      "location": "",
+      "name": "成増一丁目・はまの電気前のカーブ",
+      "remark": "",
+      "status_code": 2176,
+      "user_id": 7668,
+      "zoom": 551
     }
   ],
-  "points_count": 62,
+  "points_count": 63,
   "rating": 7.6,
   "region": "東京都",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/554779_100_76.webp?v=huhd7",
+    "/images/ptheme/554779_100_76.webp?v=hujg9",
     [
       "l2svyhv",
       "nkc0n1g",
@@ -948,9 +962,10 @@
       "no630e1",
       "1379f92f",
       "no6yrmz",
-      "4bdd8bbe"
+      "4bdd8bbe",
+      "d26ea86b"
     ],
-    1798539598347,
+    1798701668357,
     100,
     76
   ],

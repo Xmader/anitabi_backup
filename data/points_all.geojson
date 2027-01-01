@@ -6,6 +6,1906 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          139.652684,
+          35.572055
+        ]
+      },
+      "properties": {
+        "point_id": "l2svyhv",
+        "point_name": "法政大学第二中・高等学校　小杉門",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "法政二中",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/l2svyhv_1798305884232.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.652401,
+          35.57212
+        ]
+      },
+      "properties": {
+        "point_id": "nkc0n1g",
+        "point_name": "法政大学第二中・高等学校　守備棟",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "法政二中",
+        "ep_cut": 2,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nkc0n1g_1798305857947.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.641377,
+          35.666141
+        ]
+      },
+      "properties": {
+        "point_id": "lf0jkhc",
+        "point_name": "下高井戸駅",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "检票口",
+        "image_url": "https://w.junreimap.com/images/points/554779/lf0jkhc_1796648321501.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.640813,
+          35.666199
+        ]
+      },
+      "properties": {
+        "point_id": "lf0jl6d",
+        "point_name": "下高井戸駅",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "西口前",
+        "image_url": "https://w.junreimap.com/images/points/554779/lf0jl6d_1796648363028.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.640833,
+          35.666183
+        ]
+      },
+      "properties": {
+        "point_id": "lf0jn6u",
+        "point_name": "下高井戸駅",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "西口前",
+        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/554779/points/lf0jn6u-1793630717553.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.773012,
+          35.715903
+        ]
+      },
+      "properties": {
+        "point_id": "mrme833",
+        "point_name": "上野動物園",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 9,
+        "remark": "此门在2022年被翻新过，故动画播出时的样式与2022年前的图片或街景不一样。",
+        "image_url": "https://w.junreimap.com/images/points/554779/mrme833_1796570285224.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.772817,
+          35.715992
+        ]
+      },
+      "properties": {
+        "point_id": "mrmpvof",
+        "point_name": "正門の券売所",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 9,
+        "remark": "截至播出当天，动画和现实中动物园的普通票价格一样，均为600円／枚。画面尽头的半球形建筑为综合服务中心。",
+        "image_url": "https://w.junreimap.com/images/points/554779/mrmpvof_1796570313731.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.768429,
+          35.714173
+        ]
+      },
+      "properties": {
+        "point_id": "nkc2vks",
+        "point_name": "キリン舎",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 9,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nkc2vks_1798305999646.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.77198,
+          35.716293
+        ]
+      },
+      "properties": {
+        "point_id": "mrkbwai",
+        "point_name": "リトルトランク",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 9,
+        "remark": "东园象舍旁的卖店，“Trunk”既有“象鼻”也有“行李架”的意思。",
+        "image_url": "https://w.junreimap.com/images/points/554779/mrkbwai_1796566347500.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.769511,
+          35.71414
+        ]
+      },
+      "properties": {
+        "point_id": "mrnc4oc",
+        "point_name": "西園 ペンギン舎",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 9,
+        "remark": "作品中这里的是麦哲伦企鹅。上野动物园虽曾饲养过麦哲伦企鹅，但现在只有斑嘴环企鹅。",
+        "image_url": "https://w.junreimap.com/images/points/554779/mrnc4oc_1798306017052.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.769354,
+          35.714524
+        ]
+      },
+      "properties": {
+        "point_id": "ms7vuew",
+        "point_name": "トイレ（小獣館付近）",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 9,
+        "remark": "在熊猫森林和小动物馆之间。",
+        "image_url": "https://w.junreimap.com/images/points/554779/ms7vuew_1796605881853.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.768985,
+          35.714603
+        ]
+      },
+      "properties": {
+        "point_id": "ms8jz5g",
+        "point_name": "フードショップ西園休憩所",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 9,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/ms8jz5g_1798306099730.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.76899,
+          35.714576
+        ]
+      },
+      "properties": {
+        "point_id": "nkc5fw3",
+        "point_name": "フードショップ西園休憩所",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 9,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nkc5fw3_1798306087687.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.599253,
+          35.704112
+        ]
+      },
+      "properties": {
+        "point_id": "nkbzbby",
+        "point_name": "今野書店",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 10,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nkbzbby_1798305800586.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.599254,
+          35.704116
+        ]
+      },
+      "properties": {
+        "point_id": "512270c9",
+        "point_name": "今野書店",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 10,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/512270c9_1798131201950.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.76268,
+          35.654144
+        ]
+      },
+      "properties": {
+        "point_id": "411655fd",
+        "point_name": "竹芝客船ターミナル",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/411655fd_1798158301038.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.762478,
+          35.653948
+        ]
+      },
+      "properties": {
+        "point_id": "nhw8zom",
+        "point_name": "第一待合所",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nhw8zom_1798158449826.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.762514,
+          35.653874
+        ]
+      },
+      "properties": {
+        "point_id": "nhx0nyh",
+        "point_name": "七島信用組合　東京支店",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 11,
+        "remark": "画面右边的那间「喫茶HARBOR」在现实中的招牌为「レストランHARBOR」。",
+        "image_url": "https://w.junreimap.com/images/points/554779/nhx0nyh_1798159784072.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.633583,
+          35.456398
+        ]
+      },
+      "properties": {
+        "point_id": "aeacb502",
+        "point_name": "クイーンズスクエア横浜",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 4,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/aeacb502_1798302372385.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.927523,
+          34.889712
+        ]
+      },
+      "properties": {
+        "point_id": "413a2e6b",
+        "point_name": "おちあいろう",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/413a2e6b_1798302391963.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.927565,
+          34.889623
+        ]
+      },
+      "properties": {
+        "point_id": "nk9yqy4",
+        "point_name": "おちあいろう",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nk9yqy4_1798302812907.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.927676,
+          34.889601
+        ]
+      },
+      "properties": {
+        "point_id": "nk9yqf6",
+        "point_name": "おちあいろう",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "都不是在楼内的精确定位",
+        "image_url": "https://w.junreimap.com/images/points/554779/nk9yqf6_1798302806715.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.927615,
+          34.889638
+        ]
+      },
+      "properties": {
+        "point_id": "nkbi354",
+        "point_name": "おちあいろう",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "都不是在楼内的精确定位",
+        "image_url": "https://w.junreimap.com/images/points/554779/nkbi354_1798305010204.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.927663,
+          34.889631
+        ]
+      },
+      "properties": {
+        "point_id": "nkbiwgq",
+        "point_name": "おちあいろう",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "都不是在楼内的精确定位",
+        "image_url": "https://w.junreimap.com/images/points/554779/nkbiwgq_1798305071588.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.927609,
+          34.889674
+        ]
+      },
+      "properties": {
+        "point_id": "nk9ypzu",
+        "point_name": "おちあいろう",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "都不是在楼内的精确定位",
+        "image_url": "https://w.junreimap.com/images/points/554779/nk9ypzu_1798302800305.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.927632,
+          34.8896
+        ]
+      },
+      "properties": {
+        "point_id": "nkbirnu",
+        "point_name": "おちあいろう",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 5,
+        "remark": "都不是在楼内的精确定位",
+        "image_url": "https://w.junreimap.com/images/points/554779/nkbirnu_1798305091006.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.718721,
+          35.725951
+        ]
+      },
+      "properties": {
+        "point_id": "nkbmd48",
+        "point_name": "東池袋 大勝軒 本店",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "連斗軒",
+        "ep_cut": 10,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nkbmd48_1798305197491.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.718747,
+          35.725933
+        ]
+      },
+      "properties": {
+        "point_id": "nka5uga",
+        "point_name": "東池袋 大勝軒 本店",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "連斗軒",
+        "ep_cut": 10,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nka5uga_1798302747874.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.718714,
+          35.725912
+        ]
+      },
+      "properties": {
+        "point_id": "nka5sry",
+        "point_name": "東池袋 大勝軒 本店",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "連斗軒",
+        "ep_cut": 10,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nka5sry_1798302757992.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.718688,
+          35.725941
+        ]
+      },
+      "properties": {
+        "point_id": "nka65py",
+        "point_name": "東池袋 大勝軒 本店",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "連斗軒",
+        "ep_cut": 10,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nka65py_1798302765244.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.71871,
+          35.72598
+        ]
+      },
+      "properties": {
+        "point_id": "e4ea3263",
+        "point_name": "東池袋 大勝軒 本店",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "連斗軒",
+        "ep_cut": 10,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/e4ea3263_1798302438751.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.652141,
+          35.698076
+        ]
+      },
+      "properties": {
+        "point_id": "8726ce32",
+        "point_name": "旧高円寺歩道橋（杉並車庫前）",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 10,
+        "remark": "步道桥拆了，街景是几乎完全一致的",
+        "image_url": "https://w.junreimap.com/images/points/554779/8726ce32_1798302463071.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.652176,
+          35.698081
+        ]
+      },
+      "properties": {
+        "point_id": "nka0gvk",
+        "point_name": "旧高円寺歩道橋（杉並車庫前）",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 10,
+        "remark": "步道桥拆了，街景是几乎完全一致的，包括后面的电话亭（不说话的时候还是个美人.jpg）",
+        "image_url": "https://w.junreimap.com/images/points/554779/nka0gvk_1798302688450.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.736617,
+          35.609757
+        ]
+      },
+      "properties": {
+        "point_id": "09e4c012",
+        "point_name": "Valvex（バルベックス）",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 10,
+        "remark": "平冢老师和陆奥的家",
+        "image_url": "https://w.junreimap.com/images/points/554779/09e4c012_1798302510032.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.43955,
+          34.831669
+        ]
+      },
+      "properties": {
+        "point_id": "nhzt014",
+        "point_name": "伊豆大島",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "从船上看到的伊豆大岛",
+        "image_url": "https://w.junreimap.com/images/user/2198/bangumi/554779/points/nhzt014-1798164428567.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.390582,
+          34.790507
+        ]
+      },
+      "properties": {
+        "point_id": "a424d0c8",
+        "point_name": "岡田港",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/a424d0c8_1798302527533.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.390616,
+          34.790534
+        ]
+      },
+      "properties": {
+        "point_id": "nka1hj5",
+        "point_name": "岡田港",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nka1hj5_1798302675174.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.390263,
+          34.791161
+        ]
+      },
+      "properties": {
+        "point_id": "390f0e89",
+        "point_name": "岡田港",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/390f0e89_1798352205683.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.389523,
+          34.791425
+        ]
+      },
+      "properties": {
+        "point_id": "17c7f76a",
+        "point_name": "岡田港",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/17c7f76a_1798352224314.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.393761,
+          34.788296
+        ]
+      },
+      "properties": {
+        "point_id": "ni0vl5f",
+        "point_name": "かやの",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/ni0vl5f_1798166214366.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.354175,
+          34.747941
+        ]
+      },
+      "properties": {
+        "point_id": "nhxnozr",
+        "point_name": "QUENOS",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nhxnozr_1798160847044.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.354211,
+          34.747863
+        ]
+      },
+      "properties": {
+        "point_id": "nl1tuza",
+        "point_name": "QUENOS",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nl1tuza_1798349227730.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.354201,
+          34.747889
+        ]
+      },
+      "properties": {
+        "point_id": "nl1nq8k",
+        "point_name": "QUENOS",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "内景也基本都是一样的",
+        "image_url": "https://w.junreimap.com/images/points/554779/nl1nq8k_1798349239609.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.354238,
+          34.747881
+        ]
+      },
+      "properties": {
+        "point_id": "nl1tu1k",
+        "point_name": "QUENOS",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nl1tu1k_1798349250460.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.354186,
+          34.74787
+        ]
+      },
+      "properties": {
+        "point_id": "nl1uwvk",
+        "point_name": "QUENOS",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nl1uwvk_1798349318932.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.354194,
+          34.747852
+        ]
+      },
+      "properties": {
+        "point_id": "nl1wggj",
+        "point_name": "QUENOS",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nl1wggj_1798349345605.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.393915,
+          34.789232
+        ]
+      },
+      "properties": {
+        "point_id": "c89eb19c",
+        "point_name": "日の出浜",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/c89eb19c_1798302573732.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.394291,
+          34.78942
+        ]
+      },
+      "properties": {
+        "point_id": "nka40of",
+        "point_name": "日の出浜",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nka40of_1798302664815.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.394288,
+          34.789388
+        ]
+      },
+      "properties": {
+        "point_id": "nka41d7",
+        "point_name": "日の出浜",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 11,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nka41d7_1798302659418.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.394371,
+          34.789455
+        ]
+      },
+      "properties": {
+        "point_id": "3365c6f6",
+        "point_name": "日の出浜",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/3365c6f6_1798352431242.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.394305,
+          34.789414
+        ]
+      },
+      "properties": {
+        "point_id": "b23baf64",
+        "point_name": "日の出浜",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/b23baf64_1798352414260.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.394316,
+          34.78943
+        ]
+      },
+      "properties": {
+        "point_id": "nl3ufb2",
+        "point_name": "日の出浜",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nl3ufb2_1798352623422.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.354264,
+          34.748017
+        ]
+      },
+      "properties": {
+        "point_id": "4b8aa933",
+        "point_name": "元町の路地",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/4b8aa933_1798348816220.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.354439,
+          34.747988
+        ]
+      },
+      "properties": {
+        "point_id": "nl1ojq1",
+        "point_name": "元町の路地",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nl1ojq1_1798348963418.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.39207,
+          34.78933
+        ]
+      },
+      "properties": {
+        "point_id": "nkrq30g",
+        "point_name": "一峰",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/nkrq30g_1798348820937.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.392076,
+          34.789314
+        ]
+      },
+      "properties": {
+        "point_id": "nl3bbtk",
+        "point_name": "一峰",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "内部改动较大不怎么像",
+        "image_url": "https://w.junreimap.com/images/points/554779/nl3bbtk_1798351704624.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.392052,
+          34.789314
+        ]
+      },
+      "properties": {
+        "point_id": "nl3bmez",
+        "point_name": "一峰",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "伊豆大島",
+        "ep_cut": 12,
+        "remark": "海苔是真实存在的商品，吊饰有卖但似乎没有后面陆奥挑的那种",
+        "image_url": "https://w.junreimap.com/images/points/554779/nl3bmez_1798351735859.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.731691,
+          35.708343
+        ]
+      },
+      "properties": {
+        "point_id": "nntxvtj",
+        "point_name": "江戸川橋地蔵通り商店街",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 6,
+        "remark": "动画里古都的家也是在这条街上，但现实似乎没有对应取景",
+        "image_url": "https://w.junreimap.com/images/points/554779/nntxvtj_1798517361838.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.634948,
+          35.456001
+        ]
+      },
+      "properties": {
+        "point_id": "no630e1",
+        "point_name": "よこはまコスモワールド ブラーノストリート・ゾーン",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/no630e1_1798538727342.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70128,
+          35.748835
+        ]
+      },
+      "properties": {
+        "point_id": "1379f92f",
+        "point_name": "ハッピーロード大山商店街・松本ビル前",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 8,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/1379f92f_1798539224947.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.701284,
+          35.748887
+        ]
+      },
+      "properties": {
+        "point_id": "no6yrmz",
+        "point_name": "ハッピーロード大山商店街・松本ビル前",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 8,
+        "remark": "里面不是卖衣服的，是柏青哥兑换商店，隔壁的服装店和楼上的牙科都是真实存在的",
+        "image_url": "https://w.junreimap.com/images/points/554779/no6yrmz_1798539244842.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.698636,
+          35.749001
+        ]
+      },
+      "properties": {
+        "point_id": "4bdd8bbe",
+        "point_name": "ムライ靴店前",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": 8,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/4bdd8bbe_1798539305164.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.633823,
+          35.772903
+        ]
+      },
+      "properties": {
+        "point_id": "d26ea86b",
+        "point_name": "成増一丁目・はまの電気前のカーブ",
+        "bangumi_id": 554779,
+        "bangumi_title": "学生会也有洞！",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/554779/d26ea86b_1798701341107.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.027227,
+          36.75023
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrmn",
+        "point_name": "HACHI-HACHI(今川焼あいちゃん)",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": 3,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrmn_1730086563774.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.020186,
+          36.747254
+        ]
+      },
+      "properties": {
+        "point_id": "5fcjj67qs",
+        "point_name": "高岡古城公園 噴水と石碑",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": 4,
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/user/1012/bangumi/309/points/5fcjj67qs-1673452272585.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.895678,
+          36.506885
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrrq",
+        "point_name": "麦端高校",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": 3,
+        "remark": "原型为城端中学",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrrq_1730086601188.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.000912,
+          36.889575
+        ]
+      },
+      "properties": {
+        "point_id": "5fcjj672e",
+        "point_name": "薮田バス停",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": 13,
+        "remark": "13話",
+        "image_url": "https://w.junreimap.com/images/user/1012/bangumi/309/points/5fcjj672e-1673451915036.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.000005,
+          36.889579
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrzc",
+        "point_name": "薮田交差点",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "10話",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrzc_1729669549969.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.993127,
+          36.850828
+        ]
+      },
+      "properties": {
+        "point_id": "q4pp01ixx",
+        "point_name": "地蔵町地区の海岸線",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "４話",
+        "image_url": "https://w.junreimap.com/images/points/309/q4pp01ixx_1731861709014.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.992422,
+          36.86332
+        ]
+      },
+      "properties": {
+        "point_id": "q4q9lw49v",
+        "point_name": "氷見港北防波堤",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "11話",
+        "image_url": "https://w.junreimap.com/images/points/309/q4q9lw49v_1731862941708.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.985886,
+          36.861236
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrv3",
+        "point_name": "比美乃江大橋",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "比呂美、乃絵的名字由来",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.198229,
+          36.759998
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgre3",
+        "point_name": "八重津浜海水浴場",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "镜像了，向东拍的",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgre3_1731859226309.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.900299,
+          36.516903
+        ]
+      },
+      "properties": {
+        "point_id": "q4qg9ird9",
+        "point_name": "西新田神明社",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "3、6、8、12話",
+        "image_url": "https://w.junreimap.com/images/points/309/q4qg9ird9_1731863138847.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.901574,
+          36.515138
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrej",
+        "point_name": "善徳寺会館",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "１話",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrej_1729670275872.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.90138,
+          36.512167
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrlw",
+        "point_name": "石動家",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "１話 公営住宅",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrlw_1731860772565.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.901643,
+          36.516553
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrem",
+        "point_name": "通学路",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "３話 御坊坂附近",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrem_1731862285485.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.902759,
+          36.515133
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrjt",
+        "point_name": "北陸銀行",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "４話 善徳寺前交差点附近",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrjt_1731860897869.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.897759,
+          36.518181
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrv1",
+        "point_name": "セフレ",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "４話",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrv1_1729669223704.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.171559,
+          36.662601
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgryy",
+        "point_name": "ファボーレ",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "４話",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgryy_1729670154363.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.873754,
+          36.559226
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgra6",
+        "point_name": "福光商店街",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "９話",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgra6_1729670034257.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.874602,
+          36.556958
+        ]
+      },
+      "properties": {
+        "point_id": "q4ph8r9h6",
+        "point_name": "小矢部川河川敷",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "６話",
+        "image_url": "https://w.junreimap.com/images/points/309/q4ph8r9h6_1731861117060.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.901815,
+          36.522234
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgryj",
+        "point_name": "城端駅",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.872743,
+          36.502144
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrqf",
+        "point_name": "P.A.WORKS",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.900393,
+          36.512516
+        ]
+      },
+      "properties": {
+        "point_id": "kpwsqgrda",
+        "point_name": "じょうはな座",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "",
+        "ep_cut": "",
+        "remark": "ここは「南砺市城端伝統芸能会館」と冠された多目的ホールのようでした。入ってすぐのところでは『true tears』の物販やポスターの展示がされていました。",
+        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrda_1731863311862.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.901705,
+          36.51517
+        ]
+      },
+      "properties": {
+        "point_id": "a0895737",
+        "point_name": "善徳寺会館 true tears 1・7話",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "善徳寺会館",
+        "image_url": "https://w.junreimap.com/images/points/309/a0895737_1730087239157.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.90168,
+          36.516738
+        ]
+      },
+      "properties": {
+        "point_id": "1550946e",
+        "point_name": "御坊坂 true tears 3話",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "御坊坂",
+        "image_url": "https://w.junreimap.com/images/points/309/1550946e_1730086820320.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.89768,
+          36.517986
+        ]
+      },
+      "properties": {
+        "point_id": "0ce2eb16",
+        "point_name": "Ａコープ なんとセフレ true tears 4話",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "Ａコープ なんとセフレ",
+        "image_url": "https://w.junreimap.com/images/points/309/0ce2eb16_1730087388138.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.902249,
+          36.514349
+        ]
+      },
+      "properties": {
+        "point_id": "pi2vkndu8",
+        "point_name": "イワキ​洋​菓子​工房 true tears 4話",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "",
+        "image_url": "https://w.junreimap.com/images/points/309/pi2vkndu8_1730087866373.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.902465,
+          36.515473
+        ]
+      },
+      "properties": {
+        "point_id": "pi2rrgl5m",
+        "point_name": "善徳寺前交差点 true tears 4話",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "善徳寺前交差点",
+        "image_url": "https://w.junreimap.com/images/points/309/pi2rrgl5m_1730087617606.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.900034,
+          36.517324
+        ]
+      },
+      "properties": {
+        "point_id": "d6e2a32d",
+        "point_name": "御坊下橋 true tears 7話",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "御坊下橋",
+        "image_url": "https://w.junreimap.com/images/points/309/d6e2a32d_1730086939525.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.902517,
+          36.515364
+        ]
+      },
+      "properties": {
+        "point_id": "pi2qlcy3e",
+        "point_name": "善徳寺前交差点から善徳寺方向 true tears 7話",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "善徳寺前交差点から善徳寺方向",
+        "image_url": "https://w.junreimap.com/images/points/309/pi2qlcy3e_1730087534283.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.901812,
+          36.515572
+        ]
+      },
+      "properties": {
+        "point_id": "574b7cb4",
+        "point_name": "善徳寺山門付近 true tears 8話",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "善徳寺山門付近",
+        "image_url": "https://w.junreimap.com/images/points/309/574b7cb4_1730086962909.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.873309,
+          36.559478
+        ]
+      },
+      "properties": {
+        "point_id": "36ae6c12",
+        "point_name": "福光商店街 true tears 9話",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "福光商店街",
+        "image_url": "https://w.junreimap.com/images/points/309/36ae6c12_1730087039730.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.901855,
+          36.513466
+        ]
+      },
+      "properties": {
+        "point_id": "9be3ab2c",
+        "point_name": "麦端祭 true tears OP・12話",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "动画中的麦端祭,其原型是城端曳山祭和城端祭典",
+        "image_url": "https://w.junreimap.com/images/points/309/9be3ab2c_1730087112750.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.901928,
+          36.515536
+        ]
+      },
+      "properties": {
+        "point_id": "2f9f2788",
+        "point_name": "善徳寺山門 アニ旅なんと 描き下ろし",
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "location": "true tears",
+        "ep_cut": "",
+        "remark": "善徳寺山門",
+        "image_url": "https://w.junreimap.com/images/points/309/2f9f2788_1730087198845.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           136.880932,
           35.090746
         ]
@@ -92899,1246 +94799,6 @@
         "ep_cut": 12,
         "remark": "",
         "image_url": "https://w.junreimap.com/images/user/2205/bangumi/548156/points/nl9um6e-1798362703513.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.652684,
-          35.572055
-        ]
-      },
-      "properties": {
-        "point_id": "l2svyhv",
-        "point_name": "法政大学第二中・高等学校　小杉門",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "法政二中",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/l2svyhv_1798305884232.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.652401,
-          35.57212
-        ]
-      },
-      "properties": {
-        "point_id": "nkc0n1g",
-        "point_name": "法政大学第二中・高等学校　守備棟",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "法政二中",
-        "ep_cut": 2,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nkc0n1g_1798305857947.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.641377,
-          35.666141
-        ]
-      },
-      "properties": {
-        "point_id": "lf0jkhc",
-        "point_name": "下高井戸駅",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 5,
-        "remark": "检票口",
-        "image_url": "https://w.junreimap.com/images/points/554779/lf0jkhc_1796648321501.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.640813,
-          35.666199
-        ]
-      },
-      "properties": {
-        "point_id": "lf0jl6d",
-        "point_name": "下高井戸駅",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 5,
-        "remark": "西口前",
-        "image_url": "https://w.junreimap.com/images/points/554779/lf0jl6d_1796648363028.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.640833,
-          35.666183
-        ]
-      },
-      "properties": {
-        "point_id": "lf0jn6u",
-        "point_name": "下高井戸駅",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 5,
-        "remark": "西口前",
-        "image_url": "https://w.junreimap.com/images/user/2205/bangumi/554779/points/lf0jn6u-1793630717553.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.773012,
-          35.715903
-        ]
-      },
-      "properties": {
-        "point_id": "mrme833",
-        "point_name": "上野動物園",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 9,
-        "remark": "此门在2022年被翻新过，故动画播出时的样式与2022年前的图片或街景不一样。",
-        "image_url": "https://w.junreimap.com/images/points/554779/mrme833_1796570285224.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.772817,
-          35.715992
-        ]
-      },
-      "properties": {
-        "point_id": "mrmpvof",
-        "point_name": "正門の券売所",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 9,
-        "remark": "截至播出当天，动画和现实中动物园的普通票价格一样，均为600円／枚。画面尽头的半球形建筑为综合服务中心。",
-        "image_url": "https://w.junreimap.com/images/points/554779/mrmpvof_1796570313731.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.768429,
-          35.714173
-        ]
-      },
-      "properties": {
-        "point_id": "nkc2vks",
-        "point_name": "キリン舎",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 9,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nkc2vks_1798305999646.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.77198,
-          35.716293
-        ]
-      },
-      "properties": {
-        "point_id": "mrkbwai",
-        "point_name": "リトルトランク",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 9,
-        "remark": "东园象舍旁的卖店，“Trunk”既有“象鼻”也有“行李架”的意思。",
-        "image_url": "https://w.junreimap.com/images/points/554779/mrkbwai_1796566347500.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.769511,
-          35.71414
-        ]
-      },
-      "properties": {
-        "point_id": "mrnc4oc",
-        "point_name": "西園 ペンギン舎",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 9,
-        "remark": "作品中这里的是麦哲伦企鹅。上野动物园虽曾饲养过麦哲伦企鹅，但现在只有斑嘴环企鹅。",
-        "image_url": "https://w.junreimap.com/images/points/554779/mrnc4oc_1798306017052.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.769354,
-          35.714524
-        ]
-      },
-      "properties": {
-        "point_id": "ms7vuew",
-        "point_name": "トイレ（小獣館付近）",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 9,
-        "remark": "在熊猫森林和小动物馆之间。",
-        "image_url": "https://w.junreimap.com/images/points/554779/ms7vuew_1796605881853.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.768985,
-          35.714603
-        ]
-      },
-      "properties": {
-        "point_id": "ms8jz5g",
-        "point_name": "フードショップ西園休憩所",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 9,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/ms8jz5g_1798306099730.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.76899,
-          35.714576
-        ]
-      },
-      "properties": {
-        "point_id": "nkc5fw3",
-        "point_name": "フードショップ西園休憩所",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 9,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nkc5fw3_1798306087687.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.599253,
-          35.704112
-        ]
-      },
-      "properties": {
-        "point_id": "nkbzbby",
-        "point_name": "今野書店",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 10,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nkbzbby_1798305800586.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.599254,
-          35.704116
-        ]
-      },
-      "properties": {
-        "point_id": "512270c9",
-        "point_name": "今野書店",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 10,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/512270c9_1798131201950.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.76268,
-          35.654144
-        ]
-      },
-      "properties": {
-        "point_id": "411655fd",
-        "point_name": "竹芝客船ターミナル",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/411655fd_1798158301038.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.762478,
-          35.653948
-        ]
-      },
-      "properties": {
-        "point_id": "nhw8zom",
-        "point_name": "第一待合所",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nhw8zom_1798158449826.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.762514,
-          35.653874
-        ]
-      },
-      "properties": {
-        "point_id": "nhx0nyh",
-        "point_name": "七島信用組合　東京支店",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 11,
-        "remark": "画面右边的那间「喫茶HARBOR」在现实中的招牌为「レストランHARBOR」。",
-        "image_url": "https://w.junreimap.com/images/points/554779/nhx0nyh_1798159784072.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.633583,
-          35.456398
-        ]
-      },
-      "properties": {
-        "point_id": "aeacb502",
-        "point_name": "クイーンズスクエア横浜",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 4,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/aeacb502_1798302372385.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          138.927523,
-          34.889712
-        ]
-      },
-      "properties": {
-        "point_id": "413a2e6b",
-        "point_name": "おちあいろう",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 5,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/413a2e6b_1798302391963.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          138.927565,
-          34.889623
-        ]
-      },
-      "properties": {
-        "point_id": "nk9yqy4",
-        "point_name": "おちあいろう",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 5,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nk9yqy4_1798302812907.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          138.927676,
-          34.889601
-        ]
-      },
-      "properties": {
-        "point_id": "nk9yqf6",
-        "point_name": "おちあいろう",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 5,
-        "remark": "都不是在楼内的精确定位",
-        "image_url": "https://w.junreimap.com/images/points/554779/nk9yqf6_1798302806715.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          138.927615,
-          34.889638
-        ]
-      },
-      "properties": {
-        "point_id": "nkbi354",
-        "point_name": "おちあいろう",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 5,
-        "remark": "都不是在楼内的精确定位",
-        "image_url": "https://w.junreimap.com/images/points/554779/nkbi354_1798305010204.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          138.927663,
-          34.889631
-        ]
-      },
-      "properties": {
-        "point_id": "nkbiwgq",
-        "point_name": "おちあいろう",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 5,
-        "remark": "都不是在楼内的精确定位",
-        "image_url": "https://w.junreimap.com/images/points/554779/nkbiwgq_1798305071588.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          138.927609,
-          34.889674
-        ]
-      },
-      "properties": {
-        "point_id": "nk9ypzu",
-        "point_name": "おちあいろう",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 5,
-        "remark": "都不是在楼内的精确定位",
-        "image_url": "https://w.junreimap.com/images/points/554779/nk9ypzu_1798302800305.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          138.927632,
-          34.8896
-        ]
-      },
-      "properties": {
-        "point_id": "nkbirnu",
-        "point_name": "おちあいろう",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 5,
-        "remark": "都不是在楼内的精确定位",
-        "image_url": "https://w.junreimap.com/images/points/554779/nkbirnu_1798305091006.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.718721,
-          35.725951
-        ]
-      },
-      "properties": {
-        "point_id": "nkbmd48",
-        "point_name": "東池袋 大勝軒 本店",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "連斗軒",
-        "ep_cut": 10,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nkbmd48_1798305197491.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.718747,
-          35.725933
-        ]
-      },
-      "properties": {
-        "point_id": "nka5uga",
-        "point_name": "東池袋 大勝軒 本店",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "連斗軒",
-        "ep_cut": 10,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nka5uga_1798302747874.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.718714,
-          35.725912
-        ]
-      },
-      "properties": {
-        "point_id": "nka5sry",
-        "point_name": "東池袋 大勝軒 本店",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "連斗軒",
-        "ep_cut": 10,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nka5sry_1798302757992.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.718688,
-          35.725941
-        ]
-      },
-      "properties": {
-        "point_id": "nka65py",
-        "point_name": "東池袋 大勝軒 本店",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "連斗軒",
-        "ep_cut": 10,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nka65py_1798302765244.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.71871,
-          35.72598
-        ]
-      },
-      "properties": {
-        "point_id": "e4ea3263",
-        "point_name": "東池袋 大勝軒 本店",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "連斗軒",
-        "ep_cut": 10,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/e4ea3263_1798302438751.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.652141,
-          35.698076
-        ]
-      },
-      "properties": {
-        "point_id": "8726ce32",
-        "point_name": "旧高円寺歩道橋（杉並車庫前）",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 10,
-        "remark": "步道桥拆了，街景是几乎完全一致的",
-        "image_url": "https://w.junreimap.com/images/points/554779/8726ce32_1798302463071.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.652176,
-          35.698081
-        ]
-      },
-      "properties": {
-        "point_id": "nka0gvk",
-        "point_name": "旧高円寺歩道橋（杉並車庫前）",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 10,
-        "remark": "步道桥拆了，街景是几乎完全一致的，包括后面的电话亭（不说话的时候还是个美人.jpg）",
-        "image_url": "https://w.junreimap.com/images/points/554779/nka0gvk_1798302688450.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.736617,
-          35.609757
-        ]
-      },
-      "properties": {
-        "point_id": "09e4c012",
-        "point_name": "Valvex（バルベックス）",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 10,
-        "remark": "平冢老师和陆奥的家",
-        "image_url": "https://w.junreimap.com/images/points/554779/09e4c012_1798302510032.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.43955,
-          34.831669
-        ]
-      },
-      "properties": {
-        "point_id": "nhzt014",
-        "point_name": "伊豆大島",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "从船上看到的伊豆大岛",
-        "image_url": "https://w.junreimap.com/images/user/2198/bangumi/554779/points/nhzt014-1798164428567.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.390582,
-          34.790507
-        ]
-      },
-      "properties": {
-        "point_id": "a424d0c8",
-        "point_name": "岡田港",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/a424d0c8_1798302527533.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.390616,
-          34.790534
-        ]
-      },
-      "properties": {
-        "point_id": "nka1hj5",
-        "point_name": "岡田港",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nka1hj5_1798302675174.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.390263,
-          34.791161
-        ]
-      },
-      "properties": {
-        "point_id": "390f0e89",
-        "point_name": "岡田港",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/390f0e89_1798352205683.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.389523,
-          34.791425
-        ]
-      },
-      "properties": {
-        "point_id": "17c7f76a",
-        "point_name": "岡田港",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/17c7f76a_1798352224314.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.393761,
-          34.788296
-        ]
-      },
-      "properties": {
-        "point_id": "ni0vl5f",
-        "point_name": "かやの",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/ni0vl5f_1798166214366.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.354175,
-          34.747941
-        ]
-      },
-      "properties": {
-        "point_id": "nhxnozr",
-        "point_name": "QUENOS",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nhxnozr_1798160847044.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.354211,
-          34.747863
-        ]
-      },
-      "properties": {
-        "point_id": "nl1tuza",
-        "point_name": "QUENOS",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nl1tuza_1798349227730.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.354201,
-          34.747889
-        ]
-      },
-      "properties": {
-        "point_id": "nl1nq8k",
-        "point_name": "QUENOS",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "内景也基本都是一样的",
-        "image_url": "https://w.junreimap.com/images/points/554779/nl1nq8k_1798349239609.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.354238,
-          34.747881
-        ]
-      },
-      "properties": {
-        "point_id": "nl1tu1k",
-        "point_name": "QUENOS",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nl1tu1k_1798349250460.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.354186,
-          34.74787
-        ]
-      },
-      "properties": {
-        "point_id": "nl1uwvk",
-        "point_name": "QUENOS",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nl1uwvk_1798349318932.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.354194,
-          34.747852
-        ]
-      },
-      "properties": {
-        "point_id": "nl1wggj",
-        "point_name": "QUENOS",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nl1wggj_1798349345605.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.393915,
-          34.789232
-        ]
-      },
-      "properties": {
-        "point_id": "c89eb19c",
-        "point_name": "日の出浜",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/c89eb19c_1798302573732.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.394291,
-          34.78942
-        ]
-      },
-      "properties": {
-        "point_id": "nka40of",
-        "point_name": "日の出浜",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nka40of_1798302664815.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.394288,
-          34.789388
-        ]
-      },
-      "properties": {
-        "point_id": "nka41d7",
-        "point_name": "日の出浜",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 11,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nka41d7_1798302659418.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.394371,
-          34.789455
-        ]
-      },
-      "properties": {
-        "point_id": "3365c6f6",
-        "point_name": "日の出浜",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/3365c6f6_1798352431242.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.394305,
-          34.789414
-        ]
-      },
-      "properties": {
-        "point_id": "b23baf64",
-        "point_name": "日の出浜",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/b23baf64_1798352414260.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.394316,
-          34.78943
-        ]
-      },
-      "properties": {
-        "point_id": "nl3ufb2",
-        "point_name": "日の出浜",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nl3ufb2_1798352623422.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.354264,
-          34.748017
-        ]
-      },
-      "properties": {
-        "point_id": "4b8aa933",
-        "point_name": "元町の路地",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/4b8aa933_1798348816220.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.354439,
-          34.747988
-        ]
-      },
-      "properties": {
-        "point_id": "nl1ojq1",
-        "point_name": "元町の路地",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nl1ojq1_1798348963418.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.39207,
-          34.78933
-        ]
-      },
-      "properties": {
-        "point_id": "nkrq30g",
-        "point_name": "一峰",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/nkrq30g_1798348820937.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.392076,
-          34.789314
-        ]
-      },
-      "properties": {
-        "point_id": "nl3bbtk",
-        "point_name": "一峰",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "内部改动较大不怎么像",
-        "image_url": "https://w.junreimap.com/images/points/554779/nl3bbtk_1798351704624.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.392052,
-          34.789314
-        ]
-      },
-      "properties": {
-        "point_id": "nl3bmez",
-        "point_name": "一峰",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "伊豆大島",
-        "ep_cut": 12,
-        "remark": "海苔是真实存在的商品，吊饰有卖但似乎没有后面陆奥挑的那种",
-        "image_url": "https://w.junreimap.com/images/points/554779/nl3bmez_1798351735859.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.731691,
-          35.708343
-        ]
-      },
-      "properties": {
-        "point_id": "nntxvtj",
-        "point_name": "江戸川橋地蔵通り商店街",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 6,
-        "remark": "动画里古都的家也是在这条街上，但现实似乎没有对应取景",
-        "image_url": "https://w.junreimap.com/images/points/554779/nntxvtj_1798517361838.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.634948,
-          35.456001
-        ]
-      },
-      "properties": {
-        "point_id": "no630e1",
-        "point_name": "よこはまコスモワールド ブラーノストリート・ゾーン",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/no630e1_1798538727342.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.70128,
-          35.748835
-        ]
-      },
-      "properties": {
-        "point_id": "1379f92f",
-        "point_name": "ハッピーロード大山商店街・松本ビル前",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 8,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/1379f92f_1798539224947.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.701284,
-          35.748887
-        ]
-      },
-      "properties": {
-        "point_id": "no6yrmz",
-        "point_name": "ハッピーロード大山商店街・松本ビル前",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 8,
-        "remark": "里面不是卖衣服的，是柏青哥兑换商店，隔壁的服装店和楼上的牙科都是真实存在的",
-        "image_url": "https://w.junreimap.com/images/points/554779/no6yrmz_1798539244842.webp"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.698636,
-          35.749001
-        ]
-      },
-      "properties": {
-        "point_id": "4bdd8bbe",
-        "point_name": "ムライ靴店前",
-        "bangumi_id": 554779,
-        "bangumi_title": "学生会也有洞！",
-        "location": "",
-        "ep_cut": 8,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/554779/4bdd8bbe_1798539305164.webp"
       }
     },
     {
@@ -975599,646 +976259,6 @@
         "ep_cut": "",
         "remark": "ボーリング場の廃墟。2007年に解体（売土地）",
         "image_url": "https://w.junreimap.com/images/points/28230/q5vojavqe_1731952971897.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          137.027227,
-          36.75023
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrmn",
-        "point_name": "HACHI-HACHI(今川焼あいちゃん)",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": 3,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrmn_1730086563774.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          137.020186,
-          36.747254
-        ]
-      },
-      "properties": {
-        "point_id": "5fcjj67qs",
-        "point_name": "高岡古城公園 噴水と石碑",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": 4,
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/user/1012/bangumi/309/points/5fcjj67qs-1673452272585.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.895678,
-          36.506885
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrrq",
-        "point_name": "麦端高校",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": 3,
-        "remark": "原型为城端中学",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrrq_1730086601188.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          137.000912,
-          36.889575
-        ]
-      },
-      "properties": {
-        "point_id": "5fcjj672e",
-        "point_name": "薮田バス停",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": 13,
-        "remark": "13話",
-        "image_url": "https://w.junreimap.com/images/user/1012/bangumi/309/points/5fcjj672e-1673451915036.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          137.000005,
-          36.889579
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrzc",
-        "point_name": "薮田交差点",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "10話",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrzc_1729669549969.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.993127,
-          36.850828
-        ]
-      },
-      "properties": {
-        "point_id": "q4pp01ixx",
-        "point_name": "地蔵町地区の海岸線",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "４話",
-        "image_url": "https://w.junreimap.com/images/points/309/q4pp01ixx_1731861709014.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.992422,
-          36.86332
-        ]
-      },
-      "properties": {
-        "point_id": "q4q9lw49v",
-        "point_name": "氷見港北防波堤",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "11話",
-        "image_url": "https://w.junreimap.com/images/points/309/q4q9lw49v_1731862941708.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.985886,
-          36.861236
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrv3",
-        "point_name": "比美乃江大橋",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "比呂美、乃絵的名字由来",
-        "image_url": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          137.202802,
-          36.759318
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgre3",
-        "point_name": "八重津浜海水浴場",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgre3_1731859226309.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.900299,
-          36.516903
-        ]
-      },
-      "properties": {
-        "point_id": "q4qg9ird9",
-        "point_name": "西新田神明社",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "3、6、8、12話",
-        "image_url": "https://w.junreimap.com/images/points/309/q4qg9ird9_1731863138847.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.901574,
-          36.515138
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrej",
-        "point_name": "善徳寺会館",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "１話",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrej_1729670275872.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.90138,
-          36.512167
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrlw",
-        "point_name": "石動家",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "１話 公営住宅",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrlw_1731860772565.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.901643,
-          36.516553
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrem",
-        "point_name": "通学路",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "３話 御坊坂附近",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrem_1731862285485.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.902759,
-          36.515133
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrjt",
-        "point_name": "北陸銀行",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "４話 善徳寺前交差点附近",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrjt_1731860897869.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.897759,
-          36.518181
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrv1",
-        "point_name": "セフレ",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "４話",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrv1_1729669223704.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          137.171559,
-          36.662601
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgryy",
-        "point_name": "ファボーレ",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "４話",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgryy_1729670154363.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.873754,
-          36.559226
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgra6",
-        "point_name": "福光商店街",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "９話",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgra6_1729670034257.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.874602,
-          36.556958
-        ]
-      },
-      "properties": {
-        "point_id": "q4ph8r9h6",
-        "point_name": "小矢部川河川敷",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "６話",
-        "image_url": "https://w.junreimap.com/images/points/309/q4ph8r9h6_1731861117060.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.901815,
-          36.522234
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgryj",
-        "point_name": "城端駅",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.872743,
-          36.502144
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrqf",
-        "point_name": "P.A.WORKS",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.900393,
-          36.512516
-        ]
-      },
-      "properties": {
-        "point_id": "kpwsqgrda",
-        "point_name": "じょうはな座",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "",
-        "ep_cut": "",
-        "remark": "ここは「南砺市城端伝統芸能会館」と冠された多目的ホールのようでした。入ってすぐのところでは『true tears』の物販やポスターの展示がされていました。",
-        "image_url": "https://w.junreimap.com/images/points/309/kpwsqgrda_1731863311862.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.901705,
-          36.51517
-        ]
-      },
-      "properties": {
-        "point_id": "a0895737",
-        "point_name": "善徳寺会館 true tears 1・7話",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "善徳寺会館",
-        "image_url": "https://w.junreimap.com/images/points/309/a0895737_1730087239157.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.90168,
-          36.516738
-        ]
-      },
-      "properties": {
-        "point_id": "1550946e",
-        "point_name": "御坊坂 true tears 3話",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "御坊坂",
-        "image_url": "https://w.junreimap.com/images/points/309/1550946e_1730086820320.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.89768,
-          36.517986
-        ]
-      },
-      "properties": {
-        "point_id": "0ce2eb16",
-        "point_name": "Ａコープ なんとセフレ true tears 4話",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "Ａコープ なんとセフレ",
-        "image_url": "https://w.junreimap.com/images/points/309/0ce2eb16_1730087388138.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.902249,
-          36.514349
-        ]
-      },
-      "properties": {
-        "point_id": "pi2vkndu8",
-        "point_name": "イワキ​洋​菓子​工房 true tears 4話",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "",
-        "image_url": "https://w.junreimap.com/images/points/309/pi2vkndu8_1730087866373.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.902465,
-          36.515473
-        ]
-      },
-      "properties": {
-        "point_id": "pi2rrgl5m",
-        "point_name": "善徳寺前交差点 true tears 4話",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "善徳寺前交差点",
-        "image_url": "https://w.junreimap.com/images/points/309/pi2rrgl5m_1730087617606.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.900034,
-          36.517324
-        ]
-      },
-      "properties": {
-        "point_id": "d6e2a32d",
-        "point_name": "御坊下橋 true tears 7話",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "御坊下橋",
-        "image_url": "https://w.junreimap.com/images/points/309/d6e2a32d_1730086939525.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.902517,
-          36.515364
-        ]
-      },
-      "properties": {
-        "point_id": "pi2qlcy3e",
-        "point_name": "善徳寺前交差点から善徳寺方向 true tears 7話",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "善徳寺前交差点から善徳寺方向",
-        "image_url": "https://w.junreimap.com/images/points/309/pi2qlcy3e_1730087534283.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.901812,
-          36.515572
-        ]
-      },
-      "properties": {
-        "point_id": "574b7cb4",
-        "point_name": "善徳寺山門付近 true tears 8話",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "善徳寺山門付近",
-        "image_url": "https://w.junreimap.com/images/points/309/574b7cb4_1730086962909.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.873309,
-          36.559478
-        ]
-      },
-      "properties": {
-        "point_id": "36ae6c12",
-        "point_name": "福光商店街 true tears 9話",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "福光商店街",
-        "image_url": "https://w.junreimap.com/images/points/309/36ae6c12_1730087039730.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.901855,
-          36.513466
-        ]
-      },
-      "properties": {
-        "point_id": "9be3ab2c",
-        "point_name": "麦端祭 true tears OP・12話",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "动画中的麦端祭,其原型是城端曳山祭和城端祭典",
-        "image_url": "https://w.junreimap.com/images/points/309/9be3ab2c_1730087112750.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          136.901928,
-          36.515536
-        ]
-      },
-      "properties": {
-        "point_id": "2f9f2788",
-        "point_name": "善徳寺山門 アニ旅なんと 描き下ろし",
-        "bangumi_id": 309,
-        "bangumi_title": "真实之泪",
-        "location": "true tears",
-        "ep_cut": "",
-        "remark": "善徳寺山門",
-        "image_url": "https://w.junreimap.com/images/points/309/2f9f2788_1730087198845.jpg"
       }
     },
     {
