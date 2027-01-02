@@ -639,6 +639,146 @@
         "remark": "善徳寺山門"
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.699386,
+          35.692195
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "ep_cut": 13,
+        "image_url": "https://w.junreimap.com/images/points/309/dd685677_1798764719552.webp",
+        "location": "",
+        "point_id": "dd685677",
+        "point_name": "01 新宿站西口巴士总站",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          137.052523,
+          36.805419
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/309/96034293_1798764767325.webp",
+        "location": "",
+        "point_id": "96034293",
+        "point_name": "国分海岸",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.984711,
+          36.877012
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "ep_cut": 4,
+        "image_url": "https://w.junreimap.com/images/points/309/cfe95037_1798767773750.webp",
+        "location": "",
+        "point_id": "cfe95037",
+        "point_name": "阿尾海堤沿线",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.901634,
+          36.512769
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/309/400541cd_1798764870543.webp",
+        "location": "",
+        "point_id": "400541cd",
+        "point_name": "森崎摩托车行",
+        "remark": "石动纯打工的车行"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.901446,
+          36.511978
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/309/a8f08596_1798764879145.webp",
+        "location": "",
+        "point_id": "a8f08596",
+        "point_name": "城端屋顶街景",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.902135,
+          36.514638
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/309/80c3b471_1798764889612.webp",
+        "location": "",
+        "point_id": "80c3b471",
+        "point_name": "城端藏回廊与曳山会馆",
+        "remark": "会馆旁小路联动海报"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          137.214186,
+          36.701033
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 309,
+        "bangumi_title": "真实之泪",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/309/44c3bd7a_1798765330241.webp",
+        "location": "",
+        "point_id": "44c3bd7a",
+        "point_name": "きときと市場 とやマルシェ店 明輪町 1-220",
+        "remark": "爱酱烧的食物原型七越，圆饼表面印有「七」字，切开能看到内馅。"
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

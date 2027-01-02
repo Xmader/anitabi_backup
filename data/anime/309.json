@@ -79,7 +79,7 @@
       "remark": "10話",
       "status_code": 0,
       "user_id": 101,
-      "zoom": 3034
+      "zoom": 2198
     },
     {
       "ep_cut": "",
@@ -107,7 +107,7 @@
       "remark": "11話",
       "status_code": 1073,
       "user_id": 761,
-      "zoom": 7658
+      "zoom": 1745
     },
     {
       "ep_cut": "",
@@ -134,8 +134,8 @@
       "name": "八重津浜海水浴場",
       "remark": "镜像了，向东拍的",
       "status_code": 0,
-      "user_id": 11209,
-      "zoom": 11210
+      "user_id": 6781,
+      "zoom": 6781
     },
     {
       "ep_cut": "",
@@ -176,8 +176,8 @@
       "name": "石動家",
       "remark": "１話 公営住宅",
       "status_code": 0,
-      "user_id": 116,
-      "zoom": 117
+      "user_id": 22,
+      "zoom": 23
     },
     {
       "ep_cut": "",
@@ -232,8 +232,8 @@
       "name": "ファボーレ",
       "remark": "４話",
       "status_code": 0,
-      "user_id": 11209,
-      "zoom": 18792
+      "user_id": 6371,
+      "zoom": 6371
     },
     {
       "ep_cut": "",
@@ -303,7 +303,7 @@
       "remark": "ここは「南砺市城端伝統芸能会館」と冠された多目的ホールのようでした。入ってすぐのところでは『true tears』の物販やポスターの展示がされていました。",
       "status_code": 0,
       "user_id": 116,
-      "zoom": 194
+      "zoom": 132
     },
     {
       "ep_cut": "",
@@ -358,8 +358,8 @@
       "name": "イワキ​洋​菓子​工房 true tears 4話",
       "remark": "",
       "status_code": 1073,
-      "user_id": 104,
-      "zoom": 108
+      "user_id": 34,
+      "zoom": 35
     },
     {
       "ep_cut": "",
@@ -442,8 +442,8 @@
       "name": "麦端祭 true tears OP・12話",
       "remark": "动画中的麦端祭,其原型是城端曳山祭和城端祭典",
       "status_code": 0,
-      "user_id": 107,
-      "zoom": 230
+      "user_id": 81,
+      "zoom": 82
     },
     {
       "ep_cut": "",
@@ -457,15 +457,113 @@
       "remark": "善徳寺山門",
       "status_code": 0,
       "user_id": 13,
-      "zoom": 3547
+      "zoom": 103
+    },
+    {
+      "ep_cut": 13,
+      "id": "dd685677",
+      "image_path": "/images/points/309/dd685677_1798764719552.webp",
+      "image_url": "https://w.junreimap.com/images/points/309/dd685677_1798764719552.webp",
+      "lat": 35.692195,
+      "lng": 139.699386,
+      "location": "",
+      "name": "01 新宿站西口巴士总站",
+      "remark": "",
+      "status_code": 2176,
+      "user_id": 297720,
+      "zoom": 6
+    },
+    {
+      "ep_cut": "",
+      "id": "96034293",
+      "image_path": "/images/points/309/96034293_1798764767325.webp",
+      "image_url": "https://w.junreimap.com/images/points/309/96034293_1798764767325.webp",
+      "lat": 36.805419,
+      "lng": 137.052523,
+      "location": "",
+      "name": "国分海岸",
+      "remark": "",
+      "status_code": 2176,
+      "user_id": 6739,
+      "zoom": 1570
+    },
+    {
+      "ep_cut": 4,
+      "id": "cfe95037",
+      "image_path": "/images/points/309/cfe95037_1798767773750.webp",
+      "image_url": "https://w.junreimap.com/images/points/309/cfe95037_1798767773750.webp",
+      "lat": 36.877012,
+      "lng": 136.984711,
+      "location": "",
+      "name": "阿尾海堤沿线",
+      "remark": "",
+      "status_code": 2176,
+      "user_id": 1744,
+      "zoom": 9345
+    },
+    {
+      "ep_cut": "",
+      "id": "400541cd",
+      "image_path": "/images/points/309/400541cd_1798764870543.webp",
+      "image_url": "https://w.junreimap.com/images/points/309/400541cd_1798764870543.webp",
+      "lat": 36.512769,
+      "lng": 136.901634,
+      "location": "",
+      "name": "森崎摩托车行",
+      "remark": "石动纯打工的车行",
+      "status_code": 2176,
+      "user_id": 73,
+      "zoom": 91
+    },
+    {
+      "ep_cut": "",
+      "id": "a8f08596",
+      "image_path": "/images/points/309/a8f08596_1798764879145.webp",
+      "image_url": "https://w.junreimap.com/images/points/309/a8f08596_1798764879145.webp",
+      "lat": 36.511978,
+      "lng": 136.901446,
+      "location": "",
+      "name": "城端屋顶街景",
+      "remark": "",
+      "status_code": 2176,
+      "user_id": 22,
+      "zoom": 306
+    },
+    {
+      "ep_cut": "",
+      "id": "80c3b471",
+      "image_path": "/images/points/309/80c3b471_1798764889612.webp",
+      "image_url": "https://w.junreimap.com/images/points/309/80c3b471_1798764889612.webp",
+      "lat": 36.514638,
+      "lng": 136.902135,
+      "location": "",
+      "name": "城端藏回廊与曳山会馆",
+      "remark": "会馆旁小路联动海报",
+      "status_code": 2176,
+      "user_id": 34,
+      "zoom": 3532
+    },
+    {
+      "ep_cut": "",
+      "id": "44c3bd7a",
+      "image_path": "/images/points/309/44c3bd7a_1798765330241.webp",
+      "image_url": "https://w.junreimap.com/images/points/309/44c3bd7a_1798765330241.webp",
+      "lat": 36.701033,
+      "lng": 137.214186,
+      "location": "",
+      "name": "きときと市場 とやマルシェ店 明輪町 1-220",
+      "remark": "爱酱烧的食物原型七越，圆饼表面印有「七」字，切开能看到内馅。",
+      "status_code": 2176,
+      "user_id": 6371,
+      "zoom": 21866
     }
   ],
-  "points_count": 32,
+  "points_count": 39,
   "rating": 7.6,
   "region": "南砺市",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/309_100_76.webp?v=hujdt",
+    "/images/ptheme/309_100_76.webp?v=hukae",
     [
       "kpwsqgrmn",
       "5fcjj67qs",
@@ -495,9 +593,16 @@
       "574b7cb4",
       "36ae6c12",
       "9be3ab2c",
-      "2f9f2788"
+      "2f9f2788",
+      "dd685677",
+      "96034293",
+      "cfe95037",
+      "400541cd",
+      "a8f08596",
+      "80c3b471",
+      "44c3bd7a"
     ],
-    1798696416880,
+    1798766769982,
     100,
     76
   ],

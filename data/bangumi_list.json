@@ -1,5 +1,19 @@
 [
   {
+    "id": 503983,
+    "title_cn": "异环",
+    "title_jp": "NTE",
+    "title_en": "Neverness to Everness",
+    "region": "",
+    "type": "游戏",
+    "rating": 5.5,
+    "points_count": 3,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://w.junreimap.com/images/bangumi/503983.jpg",
+    "bgm_id": null
+  },
+  {
     "id": 554779,
     "title_cn": "学生会也有洞！",
     "title_jp": "生徒会にも穴はある！",
@@ -10,7 +24,119 @@
     "points_count": 63,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/17/c7/554779_oPitO.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/554779.webp",
+    "bgm_id": null
+  },
+  {
+    "id": 622934,
+    "title_cn": "三角圆舞曲 -Triple Pairing-",
+    "title_jp": "トリプルペアリング -Triple Pairing-",
+    "title_en": "Triple Pairing",
+    "region": "日本",
+    "type": "游戏",
+    "rating": 6.2,
+    "points_count": 5,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://w.junreimap.com/images/bangumi/622934_ntdg5yk.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 677288,
+    "title_cn": "一夜之后",
+    "title_jp": "ワンナイトアフター",
+    "title_en": "ONE NIGHT AFTER",
+    "region": "日本",
+    "type": "游戏",
+    "rating": 7.2,
+    "points_count": 4,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://w.junreimap.com/images/bangumi/677288_ntdgipu.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 336983,
+    "title_cn": "创作彼女的恋爱方程式",
+    "title_jp": "創作彼女の恋愛公式",
+    "title_en": "",
+    "region": "日本",
+    "type": "游戏",
+    "rating": 6,
+    "points_count": 21,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://w.junreimap.com/images/bangumi/336983_ns202ts.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 517057,
+    "title_cn": "【我推的孩子】 第三季",
+    "title_jp": "【推しの子】 第3期",
+    "title_en": "",
+    "region": "",
+    "type": "TV",
+    "rating": 7.1,
+    "points_count": 25,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/517057.webp",
+    "bgm_id": null
+  },
+  {
+    "id": 10639,
+    "title_cn": "Fate/Zero",
+    "title_jp": "Fate/Zero",
+    "title_en": "",
+    "region": "日本",
+    "type": "TV",
+    "rating": 8.1,
+    "points_count": 64,
+    "center_lat": 34.693712,
+    "center_lng": 135.190261,
+    "cover_url": "https://w.junreimap.com/images/bangumi/10639.jpg",
+    "bgm_id": 124
+  },
+  {
+    "id": 375817,
+    "title_cn": "契约之吻",
+    "title_jp": "Engage Kiss",
+    "title_en": "",
+    "region": "",
+    "type": "TV",
+    "rating": 6.9,
+    "points_count": 5,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/375817.webp",
+    "bgm_id": null
+  },
+  {
+    "id": 622206,
+    "title_cn": "尼古喵喵",
+    "title_jp": "ヤニねこ",
+    "title_en": "Yanineko",
+    "region": "相模原市",
+    "type": "TV",
+    "rating": 6.9,
+    "points_count": 49,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://w.junreimap.com/images/bangumi/622206.jpg",
+    "bgm_id": null
+  },
+  {
+    "id": 622288,
+    "title_cn": "FX战士久留美",
+    "title_jp": "FX戦士くるみちゃん",
+    "title_en": "",
+    "region": "",
+    "type": "TV",
+    "rating": 6.9,
+    "points_count": 4,
+    "center_lat": 0,
+    "center_lng": 0,
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/622288.webp",
     "bgm_id": null
   },
   {
@@ -21,7 +147,7 @@
     "region": "南砺市",
     "type": "TV",
     "rating": 7.6,
-    "points_count": 32,
+    "points_count": 39,
     "center_lat": 36.704785,
     "center_lng": 137.043832,
     "cover_url": "https://w.junreimap.com/images/bangumi/309.jpg",
@@ -95,7 +221,7 @@
     "center_lat": 35.323714,
     "center_lng": 139.555569,
     "cover_url": "https://w.junreimap.com/images/bangumi/624186.jpg",
-    "bgm_id": 2923
+    "bgm_id": 1482
   },
   {
     "id": 428735,
@@ -430,7 +556,7 @@
     "points_count": 51,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cc/5d/465493_e3A48.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/465493.webp",
     "bgm_id": null
   },
   {
@@ -444,8 +570,8 @@
     "points_count": 585,
     "center_lat": 35.607621,
     "center_lng": 139.668489,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b8/0d/513345_jv4wM.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/513345.webp",
+    "bgm_id": 3643
   },
   {
     "id": 521585,
@@ -458,7 +584,7 @@
     "points_count": 11,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/b0/1e/521585_8aXpi.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/521585.webp",
     "bgm_id": null
   },
   {
@@ -486,7 +612,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/8a/c5/537676_k0Q3d.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/537676.webp",
     "bgm_id": null
   },
   {
@@ -501,7 +627,7 @@
     "center_lat": 35.666837,
     "center_lng": 139.749995,
     "cover_url": "https://w.junreimap.com/images/bangumi/537738.jpg",
-    "bgm_id": 767
+    "bgm_id": 740
   },
   {
     "id": 54433,
@@ -528,7 +654,7 @@
     "points_count": 217,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f1/6c/548156_8DHwB.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/548156.webp",
     "bgm_id": null
   },
   {
@@ -543,7 +669,7 @@
     "center_lat": 34.64373,
     "center_lng": 135.126979,
     "cover_url": "https://w.junreimap.com/images/bangumi/569140.jpg",
-    "bgm_id": 20415
+    "bgm_id": 9682
   },
   {
     "id": 571483,
@@ -570,7 +696,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/18/a7/587222_5P2zk.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/587222.webp",
     "bgm_id": null
   },
   {
@@ -584,7 +710,7 @@
     "points_count": 60,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b6/e8/590553_JVft9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/590553.webp",
     "bgm_id": null
   },
   {
@@ -626,7 +752,7 @@
     "points_count": 24,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/fa/9b/638497_85455.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/638497.webp",
     "bgm_id": null
   },
   {
@@ -654,7 +780,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/50/9e/643973_RZSVS.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/643973.webp",
     "bgm_id": null
   },
   {
@@ -682,7 +808,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/41/27/697977_BtI22.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/697977.webp",
     "bgm_id": null
   },
   {
@@ -738,7 +864,7 @@
     "points_count": 30,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/32/ed/507820_nLOH8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/507820.webp",
     "bgm_id": null
   },
   {
@@ -752,7 +878,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/31/a5/87659_W1gYr.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/87659.webp",
     "bgm_id": null
   },
   {
@@ -780,8 +906,8 @@
     "points_count": 51,
     "center_lat": 35.677787,
     "center_lng": 139.77051,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8e/45/198098_g44Mz.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/198098.webp",
+    "bgm_id": 997
   },
   {
     "id": 823,
@@ -794,7 +920,7 @@
     "points_count": 28,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/63/2c/823_qlE5n.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/823.webp",
     "bgm_id": null
   },
   {
@@ -836,7 +962,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/15/75/101658_pPxrx.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/101658.webp",
     "bgm_id": null
   },
   {
@@ -907,7 +1033,7 @@
     "center_lat": 35.410342,
     "center_lng": 139.547083,
     "cover_url": "https://w.junreimap.com/images/bangumi/426239.jpg",
-    "bgm_id": 9662
+    "bgm_id": 6890
   },
   {
     "id": 253621,
@@ -963,7 +1089,7 @@
     "center_lat": 35.664893,
     "center_lng": 139.720913,
     "cover_url": "https://w.junreimap.com/images/bangumi/3128.jpg",
-    "bgm_id": 1815
+    "bgm_id": 1300
   },
   {
     "id": 90512,
@@ -976,7 +1102,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/0b/e4/90512_D8mqk.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/90512.webp",
     "bgm_id": null
   },
   {
@@ -1005,7 +1131,7 @@
     "center_lat": 35.666886,
     "center_lng": 139.755243,
     "cover_url": "https://w.junreimap.com/images/bangumi/11577.jpg",
-    "bgm_id": 564
+    "bgm_id": 401
   },
   {
     "id": 277954,
@@ -1019,7 +1145,7 @@
     "center_lat": 35.626733,
     "center_lng": 139.810412,
     "cover_url": "https://w.junreimap.com/images/bangumi/277954.jpg",
-    "bgm_id": 2976
+    "bgm_id": 1092
   },
   {
     "id": 583729,
@@ -1078,20 +1204,6 @@
     "bgm_id": 770
   },
   {
-    "id": 622288,
-    "title_cn": "FX战士久留美",
-    "title_jp": "FX戦士くるみちゃん",
-    "title_en": "",
-    "region": "",
-    "type": "TV",
-    "rating": 6.9,
-    "points_count": 2,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/d3/99/622288_nmbC3.jpg",
-    "bgm_id": null
-  },
-  {
     "id": 513,
     "title_cn": "听到涛声",
     "title_jp": "海がきこえる",
@@ -1130,7 +1242,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/29/24/235201_0F2Z8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/235201.webp",
     "bgm_id": null
   },
   {
@@ -1144,7 +1256,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/48/f3/184047_29n5L.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/184047.webp",
     "bgm_id": null
   },
   {
@@ -1158,7 +1270,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/ba/da/511943_a8PdB.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/511943.webp",
     "bgm_id": null
   },
   {
@@ -1228,8 +1340,8 @@
     "points_count": 30,
     "center_lat": 35.208626,
     "center_lng": 135.393454,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a8/e7/599997_BMcs8.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/599997.webp",
+    "bgm_id": 43752
   },
   {
     "id": 208559,
@@ -1242,7 +1354,7 @@
     "points_count": 113,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/56/33/208559_6jzc1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/208559.webp",
     "bgm_id": null
   },
   {
@@ -1284,7 +1396,7 @@
     "points_count": 36,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bb/dc/413567_2h5kq.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/413567.webp",
     "bgm_id": null
   },
   {
@@ -1312,7 +1424,7 @@
     "points_count": 89,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a7/db/148099_EPbSE.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/148099.webp",
     "bgm_id": null
   },
   {
@@ -1382,7 +1494,7 @@
     "points_count": 13,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/84/ae/338543_iKsip.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/338543.webp",
     "bgm_id": null
   },
   {
@@ -1396,7 +1508,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/34/fe/581920_33MXx.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/581920.webp",
     "bgm_id": null
   },
   {
@@ -1452,7 +1564,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/54/b2/194344_Z6N7N.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/194344.webp",
     "bgm_id": null
   },
   {
@@ -1635,7 +1747,7 @@
     "center_lat": 51.526778,
     "center_lng": -0.094452,
     "cover_url": "https://w.junreimap.com/images/bangumi/12426.jpg",
-    "bgm_id": 4412
+    "bgm_id": 2867
   },
   {
     "id": 545917,
@@ -1691,7 +1803,7 @@
     "center_lat": 34.999429,
     "center_lng": 135.78271,
     "cover_url": "https://w.junreimap.com/images/bangumi/431370.jpg",
-    "bgm_id": 1616
+    "bgm_id": 1098
   },
   {
     "id": 524263,
@@ -1719,7 +1831,7 @@
     "center_lat": 34.66914,
     "center_lng": 135.202784,
     "cover_url": "https://w.junreimap.com/images/bangumi/523964.jpg",
-    "bgm_id": 8875
+    "bgm_id": 3813
   },
   {
     "id": 556847,
@@ -1816,7 +1928,7 @@
     "points_count": 109,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7d/ae/281281_f2Y2T.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/281281.webp",
     "bgm_id": null
   },
   {
@@ -1872,7 +1984,7 @@
     "points_count": 29,
     "center_lat": 49.046957,
     "center_lng": 10.098055,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f0/15/280837_L6VeG.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/280837.webp",
     "bgm_id": null
   },
   {
@@ -1886,7 +1998,7 @@
     "points_count": 155,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/65/65/536_MKMkg.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/536.webp",
     "bgm_id": null
   },
   {
@@ -1914,7 +2026,7 @@
     "points_count": 18,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a1/ea/587454_1KdKJ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/587454.webp",
     "bgm_id": null
   },
   {
@@ -1943,7 +2055,7 @@
     "center_lat": 35.431385,
     "center_lng": 139.97493,
     "cover_url": "https://w.junreimap.com/images/bangumi/186515.jpg",
-    "bgm_id": 15540
+    "bgm_id": 12625
   },
   {
     "id": 195816,
@@ -1956,7 +2068,7 @@
     "points_count": 37,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c9/f3/195816_8fZHP.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/195816.webp",
     "bgm_id": null
   },
   {
@@ -2096,7 +2208,7 @@
     "points_count": 36,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/65/6e/353181_3ksLx.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/353181.webp",
     "bgm_id": null
   },
   {
@@ -2110,7 +2222,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/6d/6a/215171_680Q7.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/215171.webp",
     "bgm_id": null
   },
   {
@@ -2138,8 +2250,8 @@
     "points_count": 83,
     "center_lat": 35.663302,
     "center_lng": 139.755644,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/98/71/74628_8HHlL.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/74628.webp",
+    "bgm_id": 3126
   },
   {
     "id": 112151,
@@ -2152,7 +2264,7 @@
     "points_count": 125,
     "center_lat": 35.433428,
     "center_lng": 139.119285,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/3c/bd/112151_qJg8v.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/112151.webp",
     "bgm_id": null
   },
   {
@@ -2236,7 +2348,7 @@
     "points_count": 15,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/de/ad/360522_mg4d4.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/360522.webp",
     "bgm_id": null
   },
   {
@@ -2306,7 +2418,7 @@
     "points_count": 14,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/0c/cf/570583_d3QZD.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/570583.webp",
     "bgm_id": null
   },
   {
@@ -2349,20 +2461,6 @@
     "center_lat": 0,
     "center_lng": 0,
     "cover_url": "https://w.junreimap.com/images/bangumi/433578.jpg",
-    "bgm_id": null
-  },
-  {
-    "id": 622206,
-    "title_cn": "尼古喵喵",
-    "title_jp": "ヤニねこ",
-    "title_en": "Yanineko",
-    "region": "相模原市",
-    "type": "TV",
-    "rating": 6.9,
-    "points_count": 26,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "https://w.junreimap.com/images/bangumi/622206.jpg",
     "bgm_id": null
   },
   {
@@ -2558,8 +2656,8 @@
     "points_count": 111,
     "center_lat": 35.371955,
     "center_lng": 136.767936,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9e/fa/509297_8jQ62.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/509297.webp",
+    "bgm_id": 6505
   },
   {
     "id": 45213,
@@ -2656,7 +2754,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ac/62/309303_4Mob1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/309303.webp",
     "bgm_id": null
   },
   {
@@ -2671,7 +2769,7 @@
     "center_lat": 34.332656,
     "center_lng": 132.951945,
     "cover_url": "https://w.junreimap.com/images/bangumi/8452.jpg",
-    "bgm_id": 264228
+    "bgm_id": 252008
   },
   {
     "id": 454684,
@@ -2754,7 +2852,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/6f/42/571784_leRlL.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/571784.webp",
     "bgm_id": null
   },
   {
@@ -2768,8 +2866,8 @@
     "points_count": 266,
     "center_lat": 34.978141,
     "center_lng": 135.905931,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/18/af/495291_Qd97X.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/495291.webp",
+    "bgm_id": 613
   },
   {
     "id": 275265,
@@ -2867,7 +2965,7 @@
     "center_lat": 51.500762,
     "center_lng": -0.124493,
     "cover_url": "https://w.junreimap.com/images/bangumi/210864.jpg",
-    "bgm_id": 5759
+    "bgm_id": 1783
   },
   {
     "id": 52273,
@@ -2880,7 +2978,7 @@
     "points_count": 16,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/26/ec/52273_7My77.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/52273.webp",
     "bgm_id": null
   },
   {
@@ -2894,7 +2992,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/ef/bb/39345_s9sfr.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/39345.webp",
     "bgm_id": null
   },
   {
@@ -2908,7 +3006,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/9c/11/232329_7jKoD.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/232329.webp",
     "bgm_id": null
   },
   {
@@ -2922,7 +3020,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0c/f6/491519_KG9gB.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/491519.webp",
     "bgm_id": null
   },
   {
@@ -3006,8 +3104,8 @@
     "points_count": 7,
     "center_lat": 27.08134,
     "center_lng": 142.197947,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/df/f6/233197_ba0V0.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/233197.webp",
+    "bgm_id": 718939
   },
   {
     "id": 186677,
@@ -3021,7 +3119,7 @@
     "center_lat": 27.096156,
     "center_lng": 142.197009,
     "cover_url": "https://w.junreimap.com/images/bangumi/186677_iomg61h.jpg",
-    "bgm_id": 717372
+    "bgm_id": 1648
   },
   {
     "id": 545304,
@@ -3132,7 +3230,7 @@
     "points_count": 127,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/58/ef/17035_n33xd.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/17035.webp",
     "bgm_id": null
   },
   {
@@ -3146,7 +3244,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/92/91/223578_hU4UJ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/223578.webp",
     "bgm_id": null
   },
   {
@@ -3160,7 +3258,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/a3/86/401333_Yq1nL.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/401333.webp",
     "bgm_id": null
   },
   {
@@ -3217,7 +3315,7 @@
     "center_lat": 39.911665,
     "center_lng": 116.454179,
     "cover_url": "https://w.junreimap.com/images/bangumi/320871.jpg",
-    "bgm_id": 800426
+    "bgm_id": 4228
   },
   {
     "id": 141013,
@@ -3329,7 +3427,7 @@
     "center_lat": 35.707358,
     "center_lng": 139.733394,
     "cover_url": "https://w.junreimap.com/images/bangumi/269235.jpg",
-    "bgm_id": 1920
+    "bgm_id": 1713
   },
   {
     "id": 11536,
@@ -3398,8 +3496,8 @@
     "points_count": 44,
     "center_lat": 35.918347,
     "center_lng": 139.631004,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/38/44/398951_973Z3.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/398951.webp",
+    "bgm_id": 1818
   },
   {
     "id": 1608,
@@ -3440,7 +3538,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9d/d1/245665_5an54.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/245665.webp",
     "bgm_id": null
   },
   {
@@ -3454,7 +3552,7 @@
     "points_count": 17,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ca/70/305058_xeEEN.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/305058.webp",
     "bgm_id": null
   },
   {
@@ -3552,8 +3650,8 @@
     "points_count": 13,
     "center_lat": 39.946592,
     "center_lng": 116.469358,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/db/e8/92110_p8kZ1.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/92110.webp",
+    "bgm_id": 1074412
   },
   {
     "id": 407975,
@@ -3581,7 +3679,7 @@
     "center_lat": 35.653347,
     "center_lng": 139.823791,
     "cover_url": "https://w.junreimap.com/images/bangumi/617123.jpg",
-    "bgm_id": 8661
+    "bgm_id": 7645
   },
   {
     "id": 228378,
@@ -3636,7 +3734,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/8d/c7/606263_CN0mm.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/606263.webp",
     "bgm_id": null
   },
   {
@@ -3734,7 +3832,7 @@
     "points_count": 51,
     "center_lat": 36.366925,
     "center_lng": 136.696105,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/67/0d/280440_do0j5.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/280440.webp",
     "bgm_id": null
   },
   {
@@ -3748,8 +3846,8 @@
     "points_count": 15,
     "center_lat": 35.639587,
     "center_lng": 139.859474,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/74/46/224872_dG2sl.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/224872.webp",
+    "bgm_id": 4246
   },
   {
     "id": 312429,
@@ -3762,7 +3860,7 @@
     "points_count": 11,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/6e/87/312429_yKG6Y.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/312429.webp",
     "bgm_id": null
   },
   {
@@ -3790,8 +3888,8 @@
     "points_count": 25,
     "center_lat": 35.628298,
     "center_lng": 139.793532,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/0a/7b/268843_Q4SlE.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/268843.webp",
+    "bgm_id": 1126
   },
   {
     "id": 306339,
@@ -4015,7 +4113,7 @@
     "center_lat": 35.156907,
     "center_lng": 138.135135,
     "cover_url": "https://w.junreimap.com/images/bangumi/405785.jpg",
-    "bgm_id": 41683
+    "bgm_id": 37461
   },
   {
     "id": 207195,
@@ -4056,7 +4154,7 @@
     "points_count": 35,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1c/ba/343241_TWFSN.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/343241.webp",
     "bgm_id": null
   },
   {
@@ -4098,7 +4196,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/dc/56/804_OFF1z.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/804.webp",
     "bgm_id": null
   },
   {
@@ -4112,7 +4210,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/39/96/329114_mB55b.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/329114.webp",
     "bgm_id": null
   },
   {
@@ -4140,7 +4238,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/09/60/397481_T5Kw7.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/397481.webp",
     "bgm_id": null
   },
   {
@@ -4168,7 +4266,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/61/f8/292712_pACzh.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/292712.webp",
     "bgm_id": null
   },
   {
@@ -4183,7 +4281,7 @@
     "center_lat": 35.018713,
     "center_lng": 135.787343,
     "cover_url": "https://w.junreimap.com/images/bangumi/191398.jpg",
-    "bgm_id": 1795
+    "bgm_id": 630
   },
   {
     "id": 679547,
@@ -4210,7 +4308,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d8/f3/523664_dh2R9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/523664.webp",
     "bgm_id": null
   },
   {
@@ -4238,7 +4336,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/ee/ae/507819_OD5zd.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/507819.webp",
     "bgm_id": null
   },
   {
@@ -4266,7 +4364,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/4e/03/119187_pRjpn.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/119187.webp",
     "bgm_id": null
   },
   {
@@ -4294,7 +4392,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/64/a1/221020_52l25.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/221020.webp",
     "bgm_id": null
   },
   {
@@ -4308,7 +4406,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/9c/d2/394623_qErlO.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/394623.webp",
     "bgm_id": null
   },
   {
@@ -4336,7 +4434,7 @@
     "points_count": 16,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bc/25/538643_IY77Y.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/538643.webp",
     "bgm_id": null
   },
   {
@@ -4364,7 +4462,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/08/7b/23609_071Ld.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/23609.webp",
     "bgm_id": null
   },
   {
@@ -4378,7 +4476,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/3f/f3/348335_OPwHW.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/348335.webp",
     "bgm_id": null
   },
   {
@@ -4448,7 +4546,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/1c/08/655286_w5XWq.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/655286.webp",
     "bgm_id": null
   },
   {
@@ -4476,7 +4574,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4d/7e/490881_nWEi9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/490881.webp",
     "bgm_id": null
   },
   {
@@ -4491,7 +4589,7 @@
     "center_lat": 35.668036,
     "center_lng": 139.706602,
     "cover_url": "https://w.junreimap.com/images/bangumi/306742.jpg",
-    "bgm_id": 434
+    "bgm_id": 339
   },
   {
     "id": 539042,
@@ -4504,7 +4602,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/fa/a1/539042_rbzI9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/539042.webp",
     "bgm_id": null
   },
   {
@@ -4518,7 +4616,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a0/d5/41410_oc818.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/41410.webp",
     "bgm_id": null
   },
   {
@@ -4560,7 +4658,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f5/b1/110781_B3lD3.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/110781.webp",
     "bgm_id": null
   },
   {
@@ -4588,7 +4686,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/86/48/134443_jXcu5.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/134443.webp",
     "bgm_id": null
   },
   {
@@ -4603,7 +4701,7 @@
     "center_lat": 35.920851,
     "center_lng": 139.482663,
     "cover_url": "https://w.junreimap.com/images/bangumi/207573.jpg",
-    "bgm_id": 610
+    "bgm_id": 436
   },
   {
     "id": 238986,
@@ -4658,8 +4756,8 @@
     "points_count": 46,
     "center_lat": 34.991374,
     "center_lng": 135.78844,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4e/e3/478079_3s8Br.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/478079.webp",
+    "bgm_id": 2055
   },
   {
     "id": 366887,
@@ -4672,7 +4770,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/1a/12/366887_6e7e8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/366887.webp",
     "bgm_id": null
   },
   {
@@ -4742,7 +4840,7 @@
     "points_count": 10,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/d4/41/665326_fOrrW.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/665326.webp",
     "bgm_id": null
   },
   {
@@ -4756,7 +4854,7 @@
     "points_count": 2,
     "center_lat": 38.030814,
     "center_lng": 114.464453,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0d/28/345565_7F7kE.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/345565.webp",
     "bgm_id": null
   },
   {
@@ -4770,7 +4868,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/21/0f/883_9w87Y.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/883.webp",
     "bgm_id": null
   },
   {
@@ -4784,7 +4882,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1c/90/129844_NwzEg.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/129844.webp",
     "bgm_id": null
   },
   {
@@ -4798,7 +4896,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7f/b2/267615_Qio7E.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/267615.webp",
     "bgm_id": null
   },
   {
@@ -4812,7 +4910,7 @@
     "points_count": 102,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5d/5a/564289_b6sb7.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/564289.webp",
     "bgm_id": null
   },
   {
@@ -4840,7 +4938,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cc/46/276787_6C6E7.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/276787.webp",
     "bgm_id": null
   },
   {
@@ -4882,7 +4980,7 @@
     "points_count": 21,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/8e/05/415166_rCv5N.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/415166.webp",
     "bgm_id": null
   },
   {
@@ -4896,7 +4994,7 @@
     "points_count": 32,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/34/ff/283254_W6tM6.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/283254.webp",
     "bgm_id": null
   },
   {
@@ -4910,7 +5008,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/93/79/440095_HJh7H.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/440095.webp",
     "bgm_id": null
   },
   {
@@ -4925,7 +5023,7 @@
     "center_lat": 47.100562,
     "center_lng": 109.172731,
     "cover_url": "https://w.junreimap.com/images/bangumi/397211.jpg",
-    "bgm_id": 1686875
+    "bgm_id": 1134267
   },
   {
     "id": 627648,
@@ -4938,7 +5036,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/11/b7/627648_V00Vh.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/627648.webp",
     "bgm_id": null
   },
   {
@@ -5008,7 +5106,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/6d/0f/920_85mPM.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/920.webp",
     "bgm_id": null
   },
   {
@@ -5023,7 +5121,7 @@
     "center_lat": 35.857869,
     "center_lng": 139.312276,
     "cover_url": "https://w.junreimap.com/images/bangumi/41658.jpg",
-    "bgm_id": 17909
+    "bgm_id": 10326
   },
   {
     "id": 581284,
@@ -5036,7 +5134,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/18/a9/581284_8Kv7i.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/581284.webp",
     "bgm_id": null
   },
   {
@@ -5050,7 +5148,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/f8/a8/10393_Y12cM.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/10393.webp",
     "bgm_id": null
   },
   {
@@ -5064,7 +5162,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/65/cc/1020_L3HDr.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1020.webp",
     "bgm_id": null
   },
   {
@@ -5078,7 +5176,7 @@
     "points_count": 20,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/c5/d1/508455_6RoG6.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/508455.webp",
     "bgm_id": null
   },
   {
@@ -5106,7 +5204,7 @@
     "points_count": 47,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/dd/f3/123741_qrazI.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/123741.webp",
     "bgm_id": null
   },
   {
@@ -5120,7 +5218,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/24/50/385739_CPqIU.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/385739.webp",
     "bgm_id": null
   },
   {
@@ -5176,7 +5274,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/e5/cd/47764_sWoD9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/47764.webp",
     "bgm_id": null
   },
   {
@@ -5190,7 +5288,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f9/0f/290_6Qi5Q.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/290.webp",
     "bgm_id": null
   },
   {
@@ -5204,22 +5302,8 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b5/6a/911_9ZJq2.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/911.webp",
     "bgm_id": null
-  },
-  {
-    "id": 10639,
-    "title_cn": "Fate/Zero",
-    "title_jp": "Fate/Zero",
-    "title_en": "",
-    "region": "日本",
-    "type": "TV",
-    "rating": 8.1,
-    "points_count": 13,
-    "center_lat": 34.693712,
-    "center_lng": 135.190261,
-    "cover_url": "https://w.junreimap.com/images/bangumi/10639.jpg",
-    "bgm_id": 124
   },
   {
     "id": 935,
@@ -5232,8 +5316,8 @@
     "points_count": 3,
     "center_lat": 34.701781,
     "center_lng": 135.192079,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e8/20/935_dOCPc.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/935.webp",
+    "bgm_id": 198836
   },
   {
     "id": 512361,
@@ -5260,7 +5344,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e0/d8/470660_2JZaq.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/470660.webp",
     "bgm_id": null
   },
   {
@@ -5274,7 +5358,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/21/7d/9605_LpnL0.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/9605.webp",
     "bgm_id": null
   },
   {
@@ -5316,8 +5400,8 @@
     "points_count": 15,
     "center_lat": 35.660969,
     "center_lng": 139.668061,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/e2/ec/408209_9l105.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/408209.webp",
+    "bgm_id": 1425
   },
   {
     "id": 373779,
@@ -5358,7 +5442,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/19/43/402654_uo8T1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/402654.webp",
     "bgm_id": null
   },
   {
@@ -5404,20 +5488,6 @@
     "bgm_id": 1385
   },
   {
-    "id": 503983,
-    "title_cn": "异环",
-    "title_jp": "NTE",
-    "title_en": "Neverness to Everness",
-    "region": "",
-    "type": "游戏",
-    "rating": 5.5,
-    "points_count": 2,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "https://w.junreimap.com/images/bangumi/503983.jpg",
-    "bgm_id": null
-  },
-  {
     "id": 69214,
     "title_cn": "我不受欢迎，怎么想都是你们的错！",
     "title_jp": "私がモテないのはどう考えてもお前らが悪い!",
@@ -5442,7 +5512,7 @@
     "points_count": 9,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/ed/7f/336489_ybgjG.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/336489.webp",
     "bgm_id": null
   },
   {
@@ -5456,8 +5526,8 @@
     "points_count": 8,
     "center_lat": 23.538708,
     "center_lng": -106.226764,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/ad/c9/349330_55xvZ.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/349330.webp",
+    "bgm_id": 1780476
   },
   {
     "id": 228444,
@@ -5498,7 +5568,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/00/75/494341_KdwhE.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/494341.webp",
     "bgm_id": null
   },
   {
@@ -5554,8 +5624,8 @@
     "points_count": 163,
     "center_lat": 35.020009,
     "center_lng": 135.792863,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0d/e4/193042_So0pa.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/193042.webp",
+    "bgm_id": 2421
   },
   {
     "id": 68035,
@@ -5638,7 +5708,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/80/be/645903_lh9HI.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/645903.webp",
     "bgm_id": null
   },
   {
@@ -5666,8 +5736,8 @@
     "points_count": 149,
     "center_lat": 36.075648,
     "center_lng": 136.233719,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/78/8a/292902_97Zf3.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/292902.webp",
+    "bgm_id": 18134
   },
   {
     "id": 507634,
@@ -5680,7 +5750,7 @@
     "points_count": 201,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7a/e8/507634_8bPoR.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/507634.webp",
     "bgm_id": null
   },
   {
@@ -5736,7 +5806,7 @@
     "points_count": 36,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/17/1e/448655_z11A1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/448655.webp",
     "bgm_id": null
   },
   {
@@ -5750,8 +5820,8 @@
     "points_count": 31,
     "center_lat": 35.678321,
     "center_lng": 139.855328,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4a/27/300648_Hfr75.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/300648.webp",
+    "bgm_id": 4466
   },
   {
     "id": 14772,
@@ -5765,7 +5835,7 @@
     "center_lat": 35.634862,
     "center_lng": 139.805606,
     "cover_url": "https://w.junreimap.com/images/bangumi/14772.jpg",
-    "bgm_id": 1049
+    "bgm_id": 585
   },
   {
     "id": 604105,
@@ -5778,8 +5848,8 @@
     "points_count": 8,
     "center_lat": 67.505603,
     "center_lng": 64.366352,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9e/95/604105_Q5wRi.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/604105.webp",
+    "bgm_id": 5551579
   },
   {
     "id": 398943,
@@ -5793,7 +5863,7 @@
     "center_lat": 35.185215,
     "center_lng": 139.648354,
     "cover_url": "https://w.junreimap.com/images/bangumi/398943.jpg",
-    "bgm_id": 18505
+    "bgm_id": 17862
   },
   {
     "id": 100040,
@@ -5862,7 +5932,7 @@
     "points_count": 114,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/2f/bb/442615_ElcsS.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/442615.webp",
     "bgm_id": null
   },
   {
@@ -5904,7 +5974,7 @@
     "points_count": 21,
     "center_lat": 57.559504,
     "center_lng": 16.188098,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c2/07/283367_lG7eZ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/283367.webp",
     "bgm_id": null
   },
   {
@@ -5918,7 +5988,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/7e/0e/661734_Sg50u.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/661734.webp",
     "bgm_id": null
   },
   {
@@ -5946,8 +6016,8 @@
     "points_count": 17,
     "center_lat": 35.126395,
     "center_lng": 138.471236,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/6a/a4/537722_4SIF6.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/537722.webp",
+    "bgm_id": 12382
   },
   {
     "id": 306429,
@@ -6016,7 +6086,7 @@
     "points_count": 26,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/76/b8/362335_VhtRE.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/362335.webp",
     "bgm_id": null
   },
   {
@@ -6031,7 +6101,7 @@
     "center_lat": 51.500892,
     "center_lng": -0.176368,
     "cover_url": "https://w.junreimap.com/images/bangumi/253047.jpg",
-    "bgm_id": 242712
+    "bgm_id": 7478
   },
   {
     "id": 484623,
@@ -6044,7 +6114,7 @@
     "points_count": 134,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/15/5f/484623_6EWej.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/484623.webp",
     "bgm_id": null
   },
   {
@@ -6143,7 +6213,7 @@
     "center_lat": 26.145244,
     "center_lng": 127.794326,
     "cover_url": "https://w.junreimap.com/images/bangumi/325281.jpg",
-    "bgm_id": 26836
+    "bgm_id": 8516
   },
   {
     "id": 217249,
@@ -6241,7 +6311,7 @@
     "center_lat": 40.723038,
     "center_lng": -74.008781,
     "cover_url": "https://w.junreimap.com/images/bangumi/274234.jpg",
-    "bgm_id": 5419490
+    "bgm_id": 4053096
   },
   {
     "id": 305059,
@@ -6352,7 +6422,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c4/b5/504678_iCezc.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/504678.webp",
     "bgm_id": null
   },
   {
@@ -6394,7 +6464,7 @@
     "points_count": 24,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7a/46/489499_fw036.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/489499.webp",
     "bgm_id": null
   },
   {
@@ -6408,7 +6478,7 @@
     "points_count": 70,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/3e/f2/127573_HfPRJ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/127573.webp",
     "bgm_id": null
   },
   {
@@ -6422,7 +6492,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/99/4a/325638_CARan.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/325638.webp",
     "bgm_id": null
   },
   {
@@ -6464,7 +6534,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/b1/7b/221107_4r5TP.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/221107.webp",
     "bgm_id": null
   },
   {
@@ -6478,7 +6548,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/a3/5d/544004_jvDRj.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/544004.webp",
     "bgm_id": null
   },
   {
@@ -6492,7 +6562,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/4b/2f/323735_8E2N1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/323735.webp",
     "bgm_id": null
   },
   {
@@ -6506,7 +6576,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/96/1a/285813_mpzM4.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/285813.webp",
     "bgm_id": null
   },
   {
@@ -6534,7 +6604,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/af/e1/194343_91Jrj.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/194343.webp",
     "bgm_id": null
   },
   {
@@ -6548,7 +6618,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/42/b9/84495_96nzh.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/84495.webp",
     "bgm_id": null
   },
   {
@@ -6562,7 +6632,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9a/6a/82401_O2Oqi.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/82401.webp",
     "bgm_id": null
   },
   {
@@ -6576,7 +6646,7 @@
     "points_count": 19,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f2/9f/28900_PB3pC.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/28900.webp",
     "bgm_id": null
   },
   {
@@ -6632,7 +6702,7 @@
     "points_count": 15,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8e/28/23161_y2AEb.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/23161.webp",
     "bgm_id": null
   },
   {
@@ -6646,7 +6716,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/02/b1/2121_Et74Z.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/2121.webp",
     "bgm_id": null
   },
   {
@@ -6660,7 +6730,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9e/8a/227240_6ee3O.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/227240.webp",
     "bgm_id": null
   },
   {
@@ -6674,7 +6744,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e7/b9/525537_JQ2Xq.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/525537.webp",
     "bgm_id": null
   },
   {
@@ -6688,7 +6758,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/07/ec/169070_jp.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/169070.webp",
     "bgm_id": null
   },
   {
@@ -6702,7 +6772,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/2d/4c/45929_jp.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/45929.webp",
     "bgm_id": null
   },
   {
@@ -6730,8 +6800,8 @@
     "points_count": 50,
     "center_lat": 39.759615,
     "center_lng": 141.175681,
-    "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/2a/9a/338969_ZVL8v.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/338969.webp",
+    "bgm_id": 94919
   },
   {
     "id": 4829,
@@ -6758,8 +6828,8 @@
     "points_count": 17,
     "center_lat": 35.923307,
     "center_lng": 139.485724,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e4/85/340294_rEqeE.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/340294.webp",
+    "bgm_id": 528
   },
   {
     "id": 2482,
@@ -6800,7 +6870,7 @@
     "points_count": 146,
     "center_lat": 35.474464,
     "center_lng": 136.628716,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d1/65/277134_yrhyr.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/277134.webp",
     "bgm_id": null
   },
   {
@@ -6842,7 +6912,7 @@
     "points_count": 58,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/31/06/551918_xZf5d.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/551918.webp",
     "bgm_id": null
   },
   {
@@ -6870,7 +6940,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bd/85/4216_qvJdp.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/4216.webp",
     "bgm_id": null
   },
   {
@@ -6898,8 +6968,8 @@
     "points_count": 13,
     "center_lat": 35.864754,
     "center_lng": 139.405047,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d1/0d/420817_2HxHw.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/420817.webp",
+    "bgm_id": 11207
   },
   {
     "id": 349441,
@@ -6954,7 +7024,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/11/3e/259877_mhm0v.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/259877.webp",
     "bgm_id": null
   },
   {
@@ -6969,7 +7039,7 @@
     "center_lat": 51.381025,
     "center_lng": -2.359673,
     "cover_url": "https://w.junreimap.com/images/bangumi/297022.jpg",
-    "bgm_id": 288746
+    "bgm_id": 250189
   },
   {
     "id": 23686,
@@ -7010,7 +7080,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d2/54/2354_6QmTz.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/2354.webp",
     "bgm_id": null
   },
   {
@@ -7038,7 +7108,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/eb/9f/63130_b2700.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/63130.webp",
     "bgm_id": null
   },
   {
@@ -7052,7 +7122,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/66/c2/20799_f93pe.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/20799.webp",
     "bgm_id": null
   },
   {
@@ -7080,7 +7150,7 @@
     "points_count": 18,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d0/d5/150490_oAq4l.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/150490.webp",
     "bgm_id": null
   },
   {
@@ -7094,8 +7164,8 @@
     "points_count": 12,
     "center_lat": 35.61101,
     "center_lng": 139.173106,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/19/21/22660_4bb11.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/22660.webp",
+    "bgm_id": 9783
   },
   {
     "id": 497140,
@@ -7108,7 +7178,7 @@
     "points_count": 99,
     "center_lat": 34.039652,
     "center_lng": 115.01861,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/67/f5/497140_dtxx0.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/497140.webp",
     "bgm_id": null
   },
   {
@@ -7136,7 +7206,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/71/e5/486165_CtccO.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/486165.webp",
     "bgm_id": null
   },
   {
@@ -7150,7 +7220,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/97/c8/9622_2P229.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/2667.webp",
     "bgm_id": null
   },
   {
@@ -7164,7 +7234,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cd/f1/432932_tFsI8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/432932.webp",
     "bgm_id": null
   },
   {
@@ -7178,7 +7248,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a8/be/418367_20q9t.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/418367.webp",
     "bgm_id": null
   },
   {
@@ -7192,7 +7262,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/77/30/4442_cEnDe.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/4442.webp",
     "bgm_id": null
   },
   {
@@ -7206,7 +7276,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5f/a9/1894_u2H0r.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1894.webp",
     "bgm_id": null
   },
   {
@@ -7220,7 +7290,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f1/5f/10417_08V64.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/10417.webp",
     "bgm_id": null
   },
   {
@@ -7248,7 +7318,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/71/03/576121_sqqIH.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/576121.webp",
     "bgm_id": null
   },
   {
@@ -7276,7 +7346,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7d/04/486_821aj.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/486.webp",
     "bgm_id": null
   },
   {
@@ -7290,7 +7360,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e6/3e/208370_2LT6G.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/208370.webp",
     "bgm_id": null
   },
   {
@@ -7332,7 +7402,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/37/4a/212279_iG7S3.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/212279.webp",
     "bgm_id": null
   },
   {
@@ -7360,7 +7430,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/fd/4c/3631_ek0pS.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/3631.webp",
     "bgm_id": null
   },
   {
@@ -7374,7 +7444,7 @@
     "points_count": 80,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5f/ad/508146_gEGE5.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/508146.webp",
     "bgm_id": null
   },
   {
@@ -7403,7 +7473,7 @@
     "center_lat": 35.643363,
     "center_lng": 139.788728,
     "cover_url": "https://w.junreimap.com/images/bangumi/443428.jpg",
-    "bgm_id": 3241
+    "bgm_id": 2542
   },
   {
     "id": 484776,
@@ -7416,8 +7486,8 @@
     "points_count": 11,
     "center_lat": 35.317642,
     "center_lng": 139.550657,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/40/47/496833_I41WX.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/484776.webp",
+    "bgm_id": 650
   },
   {
     "id": 282372,
@@ -7458,7 +7528,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a7/39/195249_z2Uuu.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/195249.webp",
     "bgm_id": null
   },
   {
@@ -7500,8 +7570,8 @@
     "points_count": 49,
     "center_lat": 35.678294,
     "center_lng": 139.696462,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d9/f3/246429_L8TbT.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/246429.webp",
+    "bgm_id": 1102
   },
   {
     "id": 975,
@@ -7514,7 +7584,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/92/97/975_YKuWd.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/975.webp",
     "bgm_id": null
   },
   {
@@ -7528,7 +7598,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/13/2a/456079_4171E.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/456079.webp",
     "bgm_id": null
   },
   {
@@ -7556,8 +7626,8 @@
     "points_count": 26,
     "center_lat": 35.636562,
     "center_lng": 139.810594,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7d/3e/5418_VTRT4.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/5418.webp",
+    "bgm_id": 2371
   },
   {
     "id": 92382,
@@ -7612,7 +7682,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d6/0d/270739_55LdC.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/270739.webp",
     "bgm_id": null
   },
   {
@@ -7655,7 +7725,7 @@
     "center_lat": 26.338202,
     "center_lng": 127.939977,
     "cover_url": "https://w.junreimap.com/images/bangumi/443930.jpg",
-    "bgm_id": 703881
+    "bgm_id": 31328
   },
   {
     "id": 493048,
@@ -7668,7 +7738,7 @@
     "points_count": 14,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c9/2b/493048_3ZQqM.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/493048.webp",
     "bgm_id": null
   },
   {
@@ -7711,7 +7781,7 @@
     "center_lat": 35.814038,
     "center_lng": 139.468821,
     "cover_url": "https://w.junreimap.com/images/bangumi/404809.jpg",
-    "bgm_id": 10059
+    "bgm_id": 5376
   },
   {
     "id": 589611,
@@ -7724,7 +7794,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/95/69/589611_eWYyk.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/589611.webp",
     "bgm_id": null
   },
   {
@@ -7738,7 +7808,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ff/00/321744_YNk7k.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/321744.webp",
     "bgm_id": null
   },
   {
@@ -7781,7 +7851,7 @@
     "center_lat": 35.699134,
     "center_lng": 139.738114,
     "cover_url": "https://w.junreimap.com/images/bangumi/231497.jpg",
-    "bgm_id": 989
+    "bgm_id": 713
   },
   {
     "id": 382,
@@ -7794,7 +7864,7 @@
     "points_count": 17,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4f/6f/382_MjyM2.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/382.webp",
     "bgm_id": null
   },
   {
@@ -7823,7 +7893,7 @@
     "center_lat": 34.978491,
     "center_lng": 135.907115,
     "cover_url": "https://w.junreimap.com/images/bangumi/29648.jpg",
-    "bgm_id": 743
+    "bgm_id": 138
   },
   {
     "id": 559564,
@@ -7836,8 +7906,8 @@
     "points_count": 19,
     "center_lat": 29.350234,
     "center_lng": 104.746088,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/99/53/559564_7rZQO.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/559564.webp",
+    "bgm_id": 1072470
   },
   {
     "id": 627392,
@@ -7850,7 +7920,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a3/1d/627392_1s2LQ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/627392.webp",
     "bgm_id": null
   },
   {
@@ -7892,7 +7962,7 @@
     "points_count": 12,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/08/c6/635333_M0IyM.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/635333.webp",
     "bgm_id": null
   },
   {
@@ -7906,7 +7976,7 @@
     "points_count": 12,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c6/03/1120_sIQmO.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1120.webp",
     "bgm_id": null
   },
   {
@@ -7920,7 +7990,7 @@
     "points_count": 10,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/17/32/1261_FHud0.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1261.webp",
     "bgm_id": null
   },
   {
@@ -7962,7 +8032,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1b/3c/628184_VxsBc.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/628184.webp",
     "bgm_id": null
   },
   {
@@ -7976,8 +8046,8 @@
     "points_count": 11,
     "center_lat": 35.217193,
     "center_lng": 139.644826,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/57/73/107501_yfRR6.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/107501.webp",
+    "bgm_id": 3572
   },
   {
     "id": 193509,
@@ -7990,7 +8060,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f9/47/193509_qNFVS.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/193509.webp",
     "bgm_id": null
   },
   {
@@ -8032,7 +8102,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cf/2b/183877_KEYnn.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/183877.webp",
     "bgm_id": null
   },
   {
@@ -8046,7 +8116,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c8/50/1270_Yo7p2.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1270.webp",
     "bgm_id": null
   },
   {
@@ -8060,7 +8130,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5f/84/389156_J4gqQ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/389156.webp",
     "bgm_id": null
   },
   {
@@ -8074,7 +8144,7 @@
     "points_count": 96,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/64/12/10086_e981v.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/10086.webp",
     "bgm_id": null
   },
   {
@@ -8088,7 +8158,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0c/08/548818_iLSG6.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/548818.webp",
     "bgm_id": null
   },
   {
@@ -8102,7 +8172,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ec/99/4256_D17Cj.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/4256.webp",
     "bgm_id": null
   },
   {
@@ -8172,7 +8242,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a1/27/508386_nnGk8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/508386.webp",
     "bgm_id": null
   },
   {
@@ -8228,7 +8298,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d9/1d/472874_1mA2t.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/472874.webp",
     "bgm_id": null
   },
   {
@@ -8242,7 +8312,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d5/1f/617400_Ub5P3.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/617400.webp",
     "bgm_id": null
   },
   {
@@ -8256,7 +8326,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/71/aa/206925_NpRkA.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/206925.webp",
     "bgm_id": null
   },
   {
@@ -8298,7 +8368,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4b/90/316131_179OO.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/316131.webp",
     "bgm_id": null
   },
   {
@@ -8312,7 +8382,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/65/6e/570769_I0Fii.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/570769.webp",
     "bgm_id": null
   },
   {
@@ -8340,7 +8410,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8b/6b/101442_EM1Vg.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/101442.webp",
     "bgm_id": null
   },
   {
@@ -8396,7 +8466,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f5/ee/347140_40584.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/347140.webp",
     "bgm_id": null
   },
   {
@@ -8466,7 +8536,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/62/e8/338424_Po7AE.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/338424.webp",
     "bgm_id": null
   },
   {
@@ -8480,7 +8550,7 @@
     "points_count": 9,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f4/57/1260_8HbNR.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1260.webp",
     "bgm_id": null
   },
   {
@@ -8494,7 +8564,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/37/b7/456548_oxqxx.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/456548.webp",
     "bgm_id": null
   },
   {
@@ -8536,7 +8606,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/59/29/130234_11gjt.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/130234.webp",
     "bgm_id": null
   },
   {
@@ -8564,7 +8634,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ee/37/501576_M4kZl.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/501576.webp",
     "bgm_id": null
   },
   {
@@ -8578,7 +8648,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a0/5e/64056_ckg4c.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/64056.webp",
     "bgm_id": null
   },
   {
@@ -8606,7 +8676,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/86/e5/442114_nSSO1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/442114.webp",
     "bgm_id": null
   },
   {
@@ -8648,7 +8718,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/53/29/175596_Dp6j4.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/175596.webp",
     "bgm_id": null
   },
   {
@@ -8662,7 +8732,7 @@
     "points_count": 13,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/55/63/213816_y91Nb.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/213816.webp",
     "bgm_id": null
   },
   {
@@ -8676,7 +8746,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9b/f5/565802_PRfRL.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/565802.webp",
     "bgm_id": null
   },
   {
@@ -8690,7 +8760,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bc/42/463778_AEsHA.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/463778.webp",
     "bgm_id": null
   },
   {
@@ -8718,7 +8788,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/80/f2/195937_745wm.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/195937.webp",
     "bgm_id": null
   },
   {
@@ -8732,7 +8802,7 @@
     "points_count": 12,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9a/85/611077_P5Pi5.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/611077.webp",
     "bgm_id": null
   },
   {
@@ -8788,8 +8858,8 @@
     "points_count": 59,
     "center_lat": 35.668109,
     "center_lng": 139.709654,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4f/12/404480_OokoZ.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/404480.webp",
+    "bgm_id": 719
   },
   {
     "id": 902,
@@ -8817,7 +8887,7 @@
     "center_lat": 35.637429,
     "center_lng": 139.736477,
     "cover_url": "https://w.junreimap.com/images/bangumi/46874.jpg",
-    "bgm_id": 3593
+    "bgm_id": 3575
   },
   {
     "id": 144284,
@@ -8830,7 +8900,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/76/a6/144284_T3Th9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/144284.webp",
     "bgm_id": null
   },
   {
@@ -8872,7 +8942,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e5/b8/515869_048JP.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/515869.webp",
     "bgm_id": null
   },
   {
@@ -8918,20 +8988,6 @@
     "bgm_id": 1045
   },
   {
-    "id": 517057,
-    "title_cn": "【我推的孩子】 第三季",
-    "title_jp": "【推しの子】 第3期",
-    "title_en": "",
-    "region": "",
-    "type": "TV",
-    "rating": 7.1,
-    "points_count": 7,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/92/95/517057_257ad.jpg",
-    "bgm_id": null
-  },
-  {
     "id": 225784,
     "title_cn": "金辉恋曲四重奏",
     "title_jp": "金色ラブリッチェ",
@@ -8956,8 +9012,8 @@
     "points_count": 6,
     "center_lat": 35.58559,
     "center_lng": 139.709994,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b8/e7/81186_929Xl.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/81186.webp",
+    "bgm_id": 7681
   },
   {
     "id": 236103,
@@ -8998,7 +9054,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/98/a3/111468_o3VOG.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/111468.webp",
     "bgm_id": null
   },
   {
@@ -9040,7 +9096,7 @@
     "points_count": 18,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4d/17/40388_s2q21.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/40388.webp",
     "bgm_id": null
   },
   {
@@ -9054,7 +9110,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/65/ef/111231_r2L64.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/111231.webp",
     "bgm_id": null
   },
   {
@@ -9068,7 +9124,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/24/44/192428_rrRIT.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/192428.webp",
     "bgm_id": null
   },
   {
@@ -9082,7 +9138,7 @@
     "points_count": 37,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/24/f3/82322_pUPLZ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/82322.webp",
     "bgm_id": null
   },
   {
@@ -9110,7 +9166,7 @@
     "points_count": 9,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7f/03/332471_9I1I6.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/332471.webp",
     "bgm_id": null
   },
   {
@@ -9138,7 +9194,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/22/8c/286123_tUpT7.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/286123.webp",
     "bgm_id": null
   },
   {
@@ -9194,7 +9250,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/51/9c/1942_ZEhhi.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1942.webp",
     "bgm_id": null
   },
   {
@@ -9208,7 +9264,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/fc/3c/842_clVl2.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/842.webp",
     "bgm_id": null
   },
   {
@@ -9236,7 +9292,7 @@
     "points_count": 27,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0a/3d/16235_5GJQH.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/16235.webp",
     "bgm_id": null
   },
   {
@@ -9250,8 +9306,8 @@
     "points_count": 26,
     "center_lat": 38.2607,
     "center_lng": 140.881567,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5a/42/299498_PNyTT.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/299498.webp",
+    "bgm_id": 1585
   },
   {
     "id": 200704,
@@ -9278,7 +9334,7 @@
     "points_count": 18,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/10/27/566600_YNsPf.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/566600.webp",
     "bgm_id": null
   },
   {
@@ -9292,7 +9348,7 @@
     "points_count": 18,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/51/28/448657_r0ZYm.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/448657.webp",
     "bgm_id": null
   },
   {
@@ -9306,7 +9362,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/09/50/1925_p36w3.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1925.webp",
     "bgm_id": null
   },
   {
@@ -9320,8 +9376,8 @@
     "points_count": 19,
     "center_lat": 34.075912,
     "center_lng": -118.32053,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f0/51/443831_Zkz9E.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/443831.webp",
+    "bgm_id": 4609811
   },
   {
     "id": 355555,
@@ -9348,8 +9404,8 @@
     "points_count": 120,
     "center_lat": 35.495541,
     "center_lng": 135.357678,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b8/26/498934_KffF9.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/498934.webp",
+    "bgm_id": 32095
   },
   {
     "id": 500557,
@@ -9362,7 +9418,7 @@
     "points_count": 9,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/eb/53/500557_Ivpwg.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/500557.webp",
     "bgm_id": null
   },
   {
@@ -9376,7 +9432,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d7/89/311784_od8a8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/311784.webp",
     "bgm_id": null
   },
   {
@@ -9404,7 +9460,7 @@
     "points_count": 36,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/79/3a/14406_6y6y6.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/14406.webp",
     "bgm_id": null
   },
   {
@@ -9432,7 +9488,7 @@
     "points_count": 41,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a1/67/68812_4vgt1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/68812.webp",
     "bgm_id": null
   },
   {
@@ -9460,7 +9516,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b3/32/84873_8NvN2.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/84873.webp",
     "bgm_id": null
   },
   {
@@ -9502,7 +9558,7 @@
     "points_count": 26,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cb/c2/99796_NV7tq.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/99796.webp",
     "bgm_id": null
   },
   {
@@ -9516,7 +9572,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/6b/d7/136311_N51T6.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/136311.webp",
     "bgm_id": null
   },
   {
@@ -9544,7 +9600,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/be/24/504099_O1E8E.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/504099.webp",
     "bgm_id": null
   },
   {
@@ -9558,7 +9614,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/27/1c/443857_nY61Y.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/443857.webp",
     "bgm_id": null
   },
   {
@@ -9572,7 +9628,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1c/50/345825_CP6Fc.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/345825.webp",
     "bgm_id": null
   },
   {
@@ -9586,7 +9642,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/15/9d/447955_pS3f8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/447955.webp",
     "bgm_id": null
   },
   {
@@ -9614,7 +9670,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f4/bf/351835_5TdDG.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/351835.webp",
     "bgm_id": null
   },
   {
@@ -9642,7 +9698,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/98/f9/342558_r25RO.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/342558.webp",
     "bgm_id": null
   },
   {
@@ -9670,7 +9726,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ba/b7/344439_338Vu.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/344439.webp",
     "bgm_id": null
   },
   {
@@ -9726,7 +9782,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9c/1e/45842_ZF94F.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/45842.webp",
     "bgm_id": null
   },
   {
@@ -9754,7 +9810,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0b/2d/334402_7xI2F.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/334402.webp",
     "bgm_id": null
   },
   {
@@ -9768,7 +9824,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/28/15/580473_11B14.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/580473.webp",
     "bgm_id": null
   },
   {
@@ -9824,7 +9880,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/84/cd/216929_ltsIL.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/216929.webp",
     "bgm_id": null
   },
   {
@@ -9838,7 +9894,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ca/79/425211_bPbra.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/425211.webp",
     "bgm_id": null
   },
   {
@@ -9852,7 +9908,7 @@
     "points_count": 11,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/da/8c/793_3y432.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/793.webp",
     "bgm_id": null
   },
   {
@@ -9866,7 +9922,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e4/2a/250639_6S1ph.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/250639.webp",
     "bgm_id": null
   },
   {
@@ -9880,7 +9936,7 @@
     "points_count": 59,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/98/ec/539395_I5958.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/539395.webp",
     "bgm_id": null
   },
   {
@@ -9923,7 +9979,7 @@
     "center_lat": 34.601861,
     "center_lng": 134.008324,
     "cover_url": "https://w.junreimap.com/images/bangumi/12981.jpg",
-    "bgm_id": 18894
+    "bgm_id": 11985
   },
   {
     "id": 9756,
@@ -9950,7 +10006,7 @@
     "points_count": 13,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/11/c7/475663_1bGVv.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/475663.webp",
     "bgm_id": null
   },
   {
@@ -9978,7 +10034,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/70/c4/2464_ZwB1N.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/2464.webp",
     "bgm_id": null
   },
   {
@@ -9992,7 +10048,7 @@
     "points_count": 38,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/fe/5d/377769_e4pyy.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/377769.webp",
     "bgm_id": null
   },
   {
@@ -10020,7 +10076,7 @@
     "points_count": 25,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c6/a6/496086_2tPPi.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/496086.webp",
     "bgm_id": null
   },
   {
@@ -10048,7 +10104,7 @@
     "points_count": 24,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/84/d8/482719_40Qpd.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/482719.webp",
     "bgm_id": null
   },
   {
@@ -10062,7 +10118,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0e/76/13238_rjMP7.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/13238.webp",
     "bgm_id": null
   },
   {
@@ -10090,7 +10146,7 @@
     "points_count": 19,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0c/fd/428823_vuwNR.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/428823.webp",
     "bgm_id": null
   },
   {
@@ -10146,8 +10202,8 @@
     "points_count": 12,
     "center_lat": 25.086517,
     "center_lng": 121.473414,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e9/66/338819_DYkKs.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/338819.webp",
+    "bgm_id": 7348
   },
   {
     "id": 488177,
@@ -10188,7 +10244,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/3c/fb/3321_rrYJL.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/3321.webp",
     "bgm_id": null
   },
   {
@@ -10202,7 +10258,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1f/7b/583138_89e2Q.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/583138.webp",
     "bgm_id": null
   },
   {
@@ -10216,7 +10272,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f0/af/326910_xWAgX.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/326910.webp",
     "bgm_id": null
   },
   {
@@ -10230,7 +10286,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e6/92/298058_IdTMo.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/298058.webp",
     "bgm_id": null
   },
   {
@@ -10258,7 +10314,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b7/b5/233593_r0O3D.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/233593.webp",
     "bgm_id": null
   },
   {
@@ -10272,7 +10328,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/42/97/433072_z1pUT.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/433072.webp",
     "bgm_id": null
   },
   {
@@ -10287,7 +10343,7 @@
     "center_lat": 33.682823,
     "center_lng": -116.232412,
     "cover_url": "https://w.junreimap.com/images/bangumi/172502.jpg",
-    "bgm_id": 1688589
+    "bgm_id": 235853
   },
   {
     "id": 315456,
@@ -10300,7 +10356,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8b/0f/315456_29h6G.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/315456.webp",
     "bgm_id": null
   },
   {
@@ -10384,7 +10440,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/62/02/484585_MzMw3.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/484585.webp",
     "bgm_id": null
   },
   {
@@ -10412,7 +10468,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f7/bf/203526_q2P6P.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/203526.webp",
     "bgm_id": null
   },
   {
@@ -10440,7 +10496,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8b/a9/245671_vHT3U.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/245671.webp",
     "bgm_id": null
   },
   {
@@ -10468,8 +10524,8 @@
     "points_count": 21,
     "center_lat": 35.710624,
     "center_lng": 139.57176,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/03/72/165972_bY6dY.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/165972.webp",
+    "bgm_id": 1731
   },
   {
     "id": 462994,
@@ -10482,7 +10538,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/34/17/462994_819rl.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/462994.webp",
     "bgm_id": null
   },
   {
@@ -10496,7 +10552,7 @@
     "points_count": 10,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/96/8e/543189_UdZaU.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/543189.webp",
     "bgm_id": null
   },
   {
@@ -10510,7 +10566,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b4/60/605701_DMC0c.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/605701.webp",
     "bgm_id": null
   },
   {
@@ -10538,7 +10594,7 @@
     "points_count": 13,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/55/d5/510256_dedeo.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/510256.webp",
     "bgm_id": null
   },
   {
@@ -10552,7 +10608,7 @@
     "points_count": 16,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b4/c1/14724_jp.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/14724.webp",
     "bgm_id": null
   },
   {
@@ -10581,7 +10637,7 @@
     "center_lat": 26.661986,
     "center_lng": 108.294524,
     "cover_url": "https://w.junreimap.com/images/bangumi/312310.jpg",
-    "bgm_id": 676667
+    "bgm_id": 494145
   },
   {
     "id": 340678,
@@ -10594,7 +10650,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/39/50/340678_Pgp6z.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/340678.webp",
     "bgm_id": null
   },
   {
@@ -10608,7 +10664,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ca/22/472661_hjrMm.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/472661.webp",
     "bgm_id": null
   },
   {
@@ -10622,7 +10678,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ac/ba/375735_AR8Al.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/375735.webp",
     "bgm_id": null
   },
   {
@@ -10651,7 +10707,7 @@
     "center_lat": 35.713149,
     "center_lng": 139.587148,
     "cover_url": "https://w.junreimap.com/images/bangumi/309670.jpg",
-    "bgm_id": 5556
+    "bgm_id": 3565
   },
   {
     "id": 137720,
@@ -10664,7 +10720,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d0/e6/137720_fKjWK.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/137720.webp",
     "bgm_id": null
   },
   {
@@ -10678,7 +10734,7 @@
     "points_count": 65,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7d/e6/392757_8LcvZ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/392757.webp",
     "bgm_id": null
   },
   {
@@ -10692,7 +10748,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/dd/e0/405223_qoOXy.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/405223.webp",
     "bgm_id": null
   },
   {
@@ -10762,7 +10818,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/af/b8/50495_90sZq.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/50495.webp",
     "bgm_id": null
   },
   {
@@ -10818,7 +10874,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b0/55/10376_Ws30G.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/10376.webp",
     "bgm_id": null
   },
   {
@@ -10888,7 +10944,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b6/fb/150746_AAL5A.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/150746.webp",
     "bgm_id": null
   },
   {
@@ -10916,7 +10972,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b6/15/148037_RGxYY.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/148037.webp",
     "bgm_id": null
   },
   {
@@ -10930,7 +10986,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/24/19/148036_2rP88.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/148036.webp",
     "bgm_id": null
   },
   {
@@ -10958,7 +11014,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b0/4d/138829_QtBqr.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/138829.webp",
     "bgm_id": null
   },
   {
@@ -10986,7 +11042,7 @@
     "points_count": 44,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9d/73/1988_8sNsc.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1988.webp",
     "bgm_id": null
   },
   {
@@ -11000,7 +11056,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/12/aa/405589_F1Hu3.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/405589.webp",
     "bgm_id": null
   },
   {
@@ -11014,7 +11070,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4a/fa/162846_r2828.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/162846.webp",
     "bgm_id": null
   },
   {
@@ -11042,7 +11098,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/16/73/320493_mMG4Z.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/320493.webp",
     "bgm_id": null
   },
   {
@@ -11057,7 +11113,7 @@
     "center_lat": 35.373261,
     "center_lng": 136.769186,
     "cover_url": "https://w.junreimap.com/images/bangumi/323196.jpg",
-    "bgm_id": 6348
+    "bgm_id": 201
   },
   {
     "id": 29883,
@@ -11084,7 +11140,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d8/40/765_9bM2A.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/765.webp",
     "bgm_id": null
   },
   {
@@ -11140,7 +11196,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/11/5e/81281_onKQt.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/81281.webp",
     "bgm_id": null
   },
   {
@@ -11154,7 +11210,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a2/61/103692_qtCq2.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/103692.webp",
     "bgm_id": null
   },
   {
@@ -11182,7 +11238,7 @@
     "points_count": 25,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/39/b3/295862_zls1R.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/295862.webp",
     "bgm_id": null
   },
   {
@@ -11196,7 +11252,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/54/13/403379_D2ICB.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/403379.webp",
     "bgm_id": null
   },
   {
@@ -11211,7 +11267,7 @@
     "center_lat": 35.583122,
     "center_lng": 139.835138,
     "cover_url": "https://w.junreimap.com/images/bangumi/448478.jpg",
-    "bgm_id": 7897
+    "bgm_id": 6528
   },
   {
     "id": 6016,
@@ -11238,8 +11294,8 @@
     "points_count": 23,
     "center_lat": 26.21447,
     "center_lng": 127.686316,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/93/55/85204_oK33O.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/85204.webp",
+    "bgm_id": 885679
   },
   {
     "id": 5649,
@@ -11266,7 +11322,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/3e/b8/254208_RgeC4.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/254208.webp",
     "bgm_id": null
   },
   {
@@ -11280,7 +11336,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/df/1b/501614_SzXy2.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/501614.webp",
     "bgm_id": null
   },
   {
@@ -11308,7 +11364,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/17/48/588364_jxJor.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/588364.webp",
     "bgm_id": null
   },
   {
@@ -11322,7 +11378,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/57/51/535122_0z2a4.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/535122.webp",
     "bgm_id": null
   },
   {
@@ -11336,7 +11392,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8d/91/7843_KPkpp.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/7843.webp",
     "bgm_id": null
   },
   {
@@ -11350,8 +11406,8 @@
     "points_count": 55,
     "center_lat": 35.669089,
     "center_lng": 139.784482,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5c/49/211567_pGm5Q.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/211567.webp",
+    "bgm_id": 1129
   },
   {
     "id": 404998,
@@ -11364,7 +11420,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ac/3b/404998_IHZeC.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/404998.webp",
     "bgm_id": null
   },
   {
@@ -11378,7 +11434,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8c/a2/127563_nl66u.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/127563.webp",
     "bgm_id": null
   },
   {
@@ -11420,7 +11476,7 @@
     "points_count": 17,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/fc/4d/1902_yfG4q.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1902.webp",
     "bgm_id": null
   },
   {
@@ -11434,7 +11490,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/2c/d5/524801_1q5FJ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/524801.webp",
     "bgm_id": null
   },
   {
@@ -11448,7 +11504,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/19/39/501844_Lh308.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/501844.webp",
     "bgm_id": null
   },
   {
@@ -11476,7 +11532,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0c/9b/272785_z04Pl.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/272785.webp",
     "bgm_id": null
   },
   {
@@ -11490,7 +11546,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bc/0b/545133_GEGJ5.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/545133.webp",
     "bgm_id": null
   },
   {
@@ -11560,8 +11616,8 @@
     "points_count": 31,
     "center_lat": 35.714173,
     "center_lng": 139.555049,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ea/c4/479788_mcfeN.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/479788.webp",
+    "bgm_id": 2308
   },
   {
     "id": 23685,
@@ -11589,7 +11645,7 @@
     "center_lat": 38.263138,
     "center_lng": 140.875257,
     "cover_url": "https://w.junreimap.com/images/bangumi/116461.jpg",
-    "bgm_id": 803
+    "bgm_id": 751
   },
   {
     "id": 333664,
@@ -11630,7 +11686,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b5/34/225878_ox8Ax.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/225878.webp",
     "bgm_id": null
   },
   {
@@ -11644,8 +11700,8 @@
     "points_count": 53,
     "center_lat": 35.434802,
     "center_lng": 139.374496,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/99/ef/446185_e2ehh.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/446185.webp",
+    "bgm_id": 5191
   },
   {
     "id": 429305,
@@ -11672,7 +11728,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/75/94/509062_mC4D1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/509062.webp",
     "bgm_id": null
   },
   {
@@ -11700,7 +11756,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a0/09/524123_5Pwit.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/524123.webp",
     "bgm_id": null
   },
   {
@@ -11714,7 +11770,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0d/e8/370560_sgCDF.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/370560.webp",
     "bgm_id": null
   },
   {
@@ -11728,7 +11784,7 @@
     "points_count": 32,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c1/ff/326278_JQZGY.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/326278.webp",
     "bgm_id": null
   },
   {
@@ -11742,7 +11798,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8c/9f/2453_D8D33.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/2453.webp",
     "bgm_id": null
   },
   {
@@ -11770,7 +11826,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4c/ca/294873_IQm5d.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/294873.webp",
     "bgm_id": null
   },
   {
@@ -11784,8 +11840,8 @@
     "points_count": 170,
     "center_lat": 35.844934,
     "center_lng": 139.647223,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/dd/cd/356774_zOW55.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/356774.webp",
+    "bgm_id": 3088
   },
   {
     "id": 148732,
@@ -11798,7 +11854,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d6/72/148732_45Q47.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/148732.webp",
     "bgm_id": null
   },
   {
@@ -11826,7 +11882,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c4/89/193870_bNXNC.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/193870.webp",
     "bgm_id": null
   },
   {
@@ -11854,7 +11910,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/32/64/112978_9n9bC.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/112978.webp",
     "bgm_id": null
   },
   {
@@ -11896,7 +11952,7 @@
     "points_count": 11,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b3/65/490427_rEbO5.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/490427.webp",
     "bgm_id": null
   },
   {
@@ -11910,7 +11966,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ce/1c/235397_X9ajA.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/235397.webp",
     "bgm_id": null
   },
   {
@@ -11980,7 +12036,7 @@
     "points_count": 10,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ea/df/138886_NKCyC.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/138886.webp",
     "bgm_id": null
   },
   {
@@ -12023,7 +12079,7 @@
     "center_lat": 34.693859,
     "center_lng": 135.191364,
     "cover_url": "https://w.junreimap.com/images/bangumi/491513_3xytx2t.jpg",
-    "bgm_id": 3023
+    "bgm_id": 883
   },
   {
     "id": 376703,
@@ -12050,7 +12106,7 @@
     "points_count": 1,
     "center_lat": 31.219899,
     "center_lng": 121.411585,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/eb/c4/226613_YWmWy.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/226613.webp",
     "bgm_id": null
   },
   {
@@ -12064,7 +12120,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/6d/be/442555_ZJ0Yj.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/442555.webp",
     "bgm_id": null
   },
   {
@@ -12092,8 +12148,8 @@
     "points_count": 27,
     "center_lat": 38.162474,
     "center_lng": 140.895699,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0d/5b/528438_cyCPQ.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/528438.webp",
+    "bgm_id": 18540
   },
   {
     "id": 66760,
@@ -12120,7 +12176,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a2/ed/311759_x0GRw.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/311759.webp",
     "bgm_id": null
   },
   {
@@ -12134,7 +12190,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5e/2d/482314_p2UWW.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/482314.webp",
     "bgm_id": null
   },
   {
@@ -12176,7 +12232,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/36/ed/513603_MywwV.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/513603.webp",
     "bgm_id": null
   },
   {
@@ -12191,7 +12247,7 @@
     "center_lat": 35.955001,
     "center_lng": 139.695944,
     "cover_url": "https://w.junreimap.com/images/bangumi/333158.jpg",
-    "bgm_id": 9983
+    "bgm_id": 8278
   },
   {
     "id": 5658,
@@ -12204,7 +12260,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8c/96/5658_xXJX8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/5658.webp",
     "bgm_id": null
   },
   {
@@ -12246,7 +12302,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8a/d2/338567_1ByR6.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/338567.webp",
     "bgm_id": null
   },
   {
@@ -12288,7 +12344,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ea/2a/204483_3Q7dd.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/204483.webp",
     "bgm_id": null
   },
   {
@@ -12302,7 +12358,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5b/40/108558_RDJ9k.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/108558.webp",
     "bgm_id": null
   },
   {
@@ -12330,7 +12386,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8d/55/1935_k599x.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1935.webp",
     "bgm_id": null
   },
   {
@@ -12358,7 +12414,7 @@
     "points_count": 14,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d8/c9/198675_3wQ9q.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/198675.webp",
     "bgm_id": null
   },
   {
@@ -12372,7 +12428,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5b/66/127063_uWaUt.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/127063.webp",
     "bgm_id": null
   },
   {
@@ -12414,7 +12470,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0a/ad/496973_kUlKl.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/496973.webp",
     "bgm_id": null
   },
   {
@@ -12429,7 +12485,7 @@
     "center_lat": 35.2988,
     "center_lng": 139.509776,
     "cover_url": "https://w.junreimap.com/images/bangumi/105045.jpg",
-    "bgm_id": 1679
+    "bgm_id": 1575
   },
   {
     "id": 84256,
@@ -12442,7 +12498,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/58/e5/84256_IbYzv.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/84256.webp",
     "bgm_id": null
   },
   {
@@ -12512,7 +12568,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a0/20/100449_d101j.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/100449.webp",
     "bgm_id": null
   },
   {
@@ -12526,7 +12582,7 @@
     "points_count": 18,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a1/d5/1147_DzZQ5.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1147.webp",
     "bgm_id": null
   },
   {
@@ -12540,7 +12596,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ad/b7/532962_10wj1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/532962.webp",
     "bgm_id": null
   },
   {
@@ -12555,7 +12611,7 @@
     "center_lat": 35.310477,
     "center_lng": 139.522434,
     "cover_url": "https://w.junreimap.com/images/bangumi/143205.jpg",
-    "bgm_id": 1104
+    "bgm_id": 636
   },
   {
     "id": 3190,
@@ -12582,8 +12638,8 @@
     "points_count": 53,
     "center_lat": 35.765538,
     "center_lng": 139.692698,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0d/2e/279059_NNOnk.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/279059.webp",
+    "bgm_id": 2924
   },
   {
     "id": 1804,
@@ -12597,7 +12653,7 @@
     "center_lat": 43.211617,
     "center_lng": 141.752632,
     "cover_url": "https://w.junreimap.com/images/bangumi/1804.jpg",
-    "bgm_id": 46088
+    "bgm_id": 38940
   },
   {
     "id": 69944,
@@ -12624,7 +12680,7 @@
     "points_count": 21,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4e/ae/523994_Glced.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/523994.webp",
     "bgm_id": null
   },
   {
@@ -12638,7 +12694,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cd/ad/13552_80asQ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/13552.webp",
     "bgm_id": null
   },
   {
@@ -12680,7 +12736,7 @@
     "points_count": 11,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/fb/c8/507209_aoBek.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/507209.webp",
     "bgm_id": null
   },
   {
@@ -12694,7 +12750,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d7/c1/8484_K4VAE.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/8484.webp",
     "bgm_id": null
   },
   {
@@ -12723,7 +12779,7 @@
     "center_lat": 44.364534,
     "center_lng": 141.707248,
     "cover_url": "https://w.junreimap.com/images/bangumi/2790.jpg",
-    "bgm_id": 149158
+    "bgm_id": 115226
   },
   {
     "id": 226750,
@@ -12876,7 +12932,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cd/63/1849_aI2w2.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1849.webp",
     "bgm_id": null
   },
   {
@@ -12932,7 +12988,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/32/08/48702_2MGdF.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/48702.webp",
     "bgm_id": null
   },
   {
@@ -12974,7 +13030,7 @@
     "points_count": 53,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f2/fa/46728_E2s1U.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/46728.webp",
     "bgm_id": null
   },
   {
@@ -13016,7 +13072,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/50/20/169917_6U6fj.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/169917.webp",
     "bgm_id": null
   },
   {
@@ -13058,7 +13114,7 @@
     "points_count": 16,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/2a/2b/117558_HTw6N.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/117558.webp",
     "bgm_id": null
   },
   {
@@ -13100,7 +13156,7 @@
     "points_count": 9,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c8/7e/80778_3UZ00.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/80778.webp",
     "bgm_id": null
   },
   {
@@ -13114,7 +13170,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1b/cb/63927_IOhHR.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/63927.webp",
     "bgm_id": null
   },
   {
@@ -13129,7 +13185,7 @@
     "center_lat": 35.763032,
     "center_lng": 139.676119,
     "cover_url": "https://w.junreimap.com/images/bangumi/176478.jpg",
-    "bgm_id": 4711
+    "bgm_id": 1862
   },
   {
     "id": 165553,
@@ -13156,7 +13212,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f8/45/64172_8MujB.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/64172.webp",
     "bgm_id": null
   },
   {
@@ -13170,7 +13226,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/11/36/267055_lXJeQ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/267055.webp",
     "bgm_id": null
   },
   {
@@ -13184,7 +13240,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/28/db/14667_FznyN.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/14667.webp",
     "bgm_id": null
   },
   {
@@ -13198,7 +13254,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9d/3d/9781_Kkik8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/9781.webp",
     "bgm_id": null
   },
   {
@@ -13212,7 +13268,7 @@
     "points_count": 9,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/07/94/70983_Z5uTt.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/70983.webp",
     "bgm_id": null
   },
   {
@@ -13226,7 +13282,7 @@
     "points_count": 10,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bd/63/80548_2Hjhy.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/80548.webp",
     "bgm_id": null
   },
   {
@@ -13254,7 +13310,7 @@
     "points_count": 51,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/de/ad/311615_ROY0R.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/311615.webp",
     "bgm_id": null
   },
   {
@@ -13296,7 +13352,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d2/c9/360097_z4dYA.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/360097.webp",
     "bgm_id": null
   },
   {
@@ -13310,7 +13366,7 @@
     "points_count": 12,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8f/4d/318227_ad6A1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/318227.webp",
     "bgm_id": null
   },
   {
@@ -13367,7 +13423,7 @@
     "center_lat": 35.671933,
     "center_lng": 139.754661,
     "cover_url": "https://w.junreimap.com/images/bangumi/59825.jpg",
-    "bgm_id": 2171
+    "bgm_id": 965
   },
   {
     "id": 101518,
@@ -13381,7 +13437,7 @@
     "center_lat": 34.705679,
     "center_lng": 135.195708,
     "cover_url": "https://w.junreimap.com/images/bangumi/101518.jpg",
-    "bgm_id": 1398
+    "bgm_id": 592
   },
   {
     "id": 298010,
@@ -13436,7 +13492,7 @@
     "points_count": 20,
     "center_lat": 34.89959,
     "center_lng": 135.81192,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c5/2f/254_PLvyV.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/254.webp",
     "bgm_id": null
   },
   {
@@ -13464,8 +13520,8 @@
     "points_count": 12,
     "center_lat": 35.407089,
     "center_lng": 139.863825,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/42/9f/246430_BpvBB.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/246430.webp",
+    "bgm_id": 7494
   },
   {
     "id": 287553,
@@ -13478,7 +13534,7 @@
     "points_count": 10,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/3f/c4/287553_LP7aI.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/287553.webp",
     "bgm_id": null
   },
   {
@@ -13506,7 +13562,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5b/81/211114_Dq8HL.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/211114.webp",
     "bgm_id": null
   },
   {
@@ -13520,7 +13576,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b7/2e/38668_QJcRP.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/38668.webp",
     "bgm_id": null
   },
   {
@@ -13534,7 +13590,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/3e/9b/77171_i4TC4.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/77171.webp",
     "bgm_id": null
   },
   {
@@ -13548,7 +13604,7 @@
     "points_count": 19,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c2/69/295090_pTyK7.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/295090.webp",
     "bgm_id": null
   },
   {
@@ -13562,7 +13618,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/80/0f/285130_brGSR.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/285130.webp",
     "bgm_id": null
   },
   {
@@ -13576,7 +13632,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/27/7b/110630_h3pUH.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/110630.webp",
     "bgm_id": null
   },
   {
@@ -13590,7 +13646,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ee/c6/61238_U33d3.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/27513.webp",
     "bgm_id": null
   },
   {
@@ -13604,7 +13660,7 @@
     "points_count": 2,
     "center_lat": 35.443673,
     "center_lng": 139.637963,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b1/e8/567684_qbYrH.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/567684.webp",
     "bgm_id": null
   },
   {
@@ -13618,7 +13674,7 @@
     "points_count": 10,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c8/6e/64718_Wv9I9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/64718.webp",
     "bgm_id": null
   },
   {
@@ -13674,7 +13730,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/95/e6/1940_o9Lto.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1940.webp",
     "bgm_id": null
   },
   {
@@ -13688,7 +13744,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/84/ec/303068_R79G0.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/303068.webp",
     "bgm_id": null
   },
   {
@@ -13702,7 +13758,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/41/ab/557825_3gr85.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/557825.webp",
     "bgm_id": null
   },
   {
@@ -13716,7 +13772,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/48/c8/480545_gGwa0.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/480545.webp",
     "bgm_id": null
   },
   {
@@ -13744,7 +13800,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/2c/bf/175600_4wcTq.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/175600.webp",
     "bgm_id": null
   },
   {
@@ -13772,7 +13828,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b5/82/208773_6kGK1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/208773.webp",
     "bgm_id": null
   },
   {
@@ -13801,7 +13857,7 @@
     "center_lat": 35.029753,
     "center_lng": 135.772275,
     "cover_url": "https://w.junreimap.com/images/bangumi/90880.jpg",
-    "bgm_id": 138143
+    "bgm_id": 73980
   },
   {
     "id": 8018,
@@ -13814,7 +13870,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ba/63/8018_zg14s.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/8018.webp",
     "bgm_id": null
   },
   {
@@ -13828,8 +13884,8 @@
     "points_count": 10,
     "center_lat": 43.386968,
     "center_lng": 142.056473,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e9/78/297254_kdK52.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/297254.webp",
+    "bgm_id": 86235
   },
   {
     "id": 1707,
@@ -13856,7 +13912,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/07/c3/38655_Kr0G9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/38655.webp",
     "bgm_id": null
   },
   {
@@ -13912,7 +13968,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/99/92/236074_shlLQ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/236074.webp",
     "bgm_id": null
   },
   {
@@ -13926,7 +13982,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/34/25/418527_q9XqP.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/418527.webp",
     "bgm_id": null
   },
   {
@@ -13940,8 +13996,8 @@
     "points_count": 62,
     "center_lat": 51.505551,
     "center_lng": -0.109166,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/14/39/445826_id8dk.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/445826.webp",
+    "bgm_id": 911441
   },
   {
     "id": 181958,
@@ -13954,7 +14010,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ee/aa/181958_zXxf2.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/181958.webp",
     "bgm_id": null
   },
   {
@@ -13968,7 +14024,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e6/2d/246818_8WeVe.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/246818.webp",
     "bgm_id": null
   },
   {
@@ -13982,7 +14038,7 @@
     "points_count": 9,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/3e/81/222694_JZ3s7.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/222694.webp",
     "bgm_id": null
   },
   {
@@ -14038,7 +14094,7 @@
     "points_count": 10,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b0/71/3478_1LJKF.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/3478.webp",
     "bgm_id": null
   },
   {
@@ -14052,7 +14108,7 @@
     "points_count": 19,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/36/83/1966_gSCg8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1966.webp",
     "bgm_id": null
   },
   {
@@ -14080,7 +14136,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/2f/6a/290986_Z3vj9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/290986.webp",
     "bgm_id": null
   },
   {
@@ -14094,7 +14150,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cb/cb/565_pWWbW.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/565.webp",
     "bgm_id": null
   },
   {
@@ -14136,7 +14192,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/fa/1d/25833_kZIjD.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/25833.webp",
     "bgm_id": null
   },
   {
@@ -14164,7 +14220,7 @@
     "points_count": 10,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ed/47/315490_oowWP.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/315490.webp",
     "bgm_id": null
   },
   {
@@ -14178,8 +14234,8 @@
     "points_count": 6,
     "center_lat": 35.407205,
     "center_lng": 139.485094,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1f/8e/526043_BzVh4.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/526043.webp",
+    "bgm_id": 10735
   },
   {
     "id": 425605,
@@ -14220,7 +14276,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/13/f3/443_8yZla.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/443.webp",
     "bgm_id": null
   },
   {
@@ -14234,7 +14290,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/29/22/446296_rRM5n.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/446296.webp",
     "bgm_id": null
   },
   {
@@ -14262,7 +14318,7 @@
     "points_count": 13,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a6/8d/239565_A2Uq9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/239565.webp",
     "bgm_id": null
   },
   {
@@ -14276,7 +14332,7 @@
     "points_count": 15,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f6/16/104614_icTTi.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/104614.webp",
     "bgm_id": null
   },
   {
@@ -14290,7 +14346,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/be/26/502002_7jywq.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/502002.webp",
     "bgm_id": null
   },
   {
@@ -14304,7 +14360,7 @@
     "points_count": 14,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/6f/f5/389189_6zNvd.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/389189.webp",
     "bgm_id": null
   },
   {
@@ -14318,7 +14374,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/6a/43/338953_4S4Kn.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/338953.webp",
     "bgm_id": null
   },
   {
@@ -14361,7 +14417,7 @@
     "center_lat": 35.608296,
     "center_lng": 139.713017,
     "cover_url": "https://w.junreimap.com/images/bangumi/424883.jpg",
-    "bgm_id": 4152
+    "bgm_id": 2543
   },
   {
     "id": 431325,
@@ -14374,7 +14430,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/93/4d/431325_B6vPB.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/431325.webp",
     "bgm_id": null
   },
   {
@@ -14388,7 +14444,7 @@
     "points_count": 71,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0e/3a/1369_3wLIL.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1369.webp",
     "bgm_id": null
   },
   {
@@ -14430,7 +14486,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a7/49/8402_Q9mLv.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/8402.webp",
     "bgm_id": null
   },
   {
@@ -14444,7 +14500,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c1/53/73955_nZkv3.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/73955.webp",
     "bgm_id": null
   },
   {
@@ -14472,7 +14528,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b3/37/481945_AZ1W9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/481945.webp",
     "bgm_id": null
   },
   {
@@ -14501,7 +14557,7 @@
     "center_lat": 22.683977,
     "center_lng": 120.297113,
     "cover_url": "https://w.junreimap.com/images/bangumi/79802.jpg",
-    "bgm_id": 958795
+    "bgm_id": 909013
   },
   {
     "id": 343656,
@@ -14528,7 +14584,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ec/94/63919_7WyYZ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/23455.webp",
     "bgm_id": null
   },
   {
@@ -14542,7 +14598,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/88/a8/2170_jtcRa.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/2170.webp",
     "bgm_id": null
   },
   {
@@ -14613,7 +14669,7 @@
     "center_lat": 35.662568,
     "center_lng": 139.761248,
     "cover_url": "https://w.junreimap.com/images/bangumi/262939.jpg",
-    "bgm_id": 982
+    "bgm_id": 628
   },
   {
     "id": 154340,
@@ -14682,7 +14738,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/93/4c/302175_G0g65.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/302175.webp",
     "bgm_id": null
   },
   {
@@ -14696,7 +14752,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c1/e2/81373_4cZux.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/81373.webp",
     "bgm_id": null
   },
   {
@@ -14724,7 +14780,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/87/5b/38126_U5F5T.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/38126.webp",
     "bgm_id": null
   },
   {
@@ -14752,7 +14808,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/96/97/10844_1GJ7V.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/10844.webp",
     "bgm_id": null
   },
   {
@@ -14781,7 +14837,7 @@
     "center_lat": 53.139138,
     "center_lng": -4.27693,
     "cover_url": "https://w.junreimap.com/images/bangumi/298.jpg",
-    "bgm_id": 875451
+    "bgm_id": 496890
   },
   {
     "id": 812,
@@ -14808,8 +14864,8 @@
     "points_count": 22,
     "center_lat": 35.660901,
     "center_lng": 139.721263,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cf/3b/13938_Ys7ZI.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/13938.webp",
+    "bgm_id": 445
   },
   {
     "id": 13812,
@@ -14822,7 +14878,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f5/c8/13812_zuZzj.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/13812.webp",
     "bgm_id": null
   },
   {
@@ -14836,7 +14892,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/27/34/2331_gyKLz.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/2331.webp",
     "bgm_id": null
   },
   {
@@ -14865,7 +14921,7 @@
     "center_lat": 34.685586,
     "center_lng": 135.306063,
     "cover_url": "https://w.junreimap.com/images/bangumi/90815.jpg",
-    "bgm_id": 64323
+    "bgm_id": 12780
   },
   {
     "id": 40651,
@@ -14878,8 +14934,8 @@
     "points_count": 15,
     "center_lat": 35.7743,
     "center_lng": 139.496502,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/10/4a/40651_4F4gX.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/40651.webp",
+    "bgm_id": 4695
   },
   {
     "id": 7868,
@@ -14892,7 +14948,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/2b/85/7868_RlKwS.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/7868.webp",
     "bgm_id": null
   },
   {
@@ -14920,7 +14976,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cd/cb/2741_GPGN2.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/2741.webp",
     "bgm_id": null
   },
   {
@@ -14962,7 +15018,7 @@
     "points_count": 32,
     "center_lat": 35.676191,
     "center_lng": 139.65031,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a4/1d/492881_Gk7O7.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/492881.webp",
     "bgm_id": null
   },
   {
@@ -14977,7 +15033,7 @@
     "center_lat": 26.30869,
     "center_lng": 126.999868,
     "cover_url": "https://w.junreimap.com/images/bangumi/356983.jpg",
-    "bgm_id": 99068
+    "bgm_id": 76911
   },
   {
     "id": 514353,
@@ -14990,7 +15046,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f1/22/514353_s8BfX.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/514353.webp",
     "bgm_id": null
   },
   {
@@ -15004,7 +15060,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/15/a3/491569_R42i0.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/491569.webp",
     "bgm_id": null
   },
   {
@@ -15074,7 +15130,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1d/5c/222145_s4Zqm.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/222145.webp",
     "bgm_id": null
   },
   {
@@ -15088,7 +15144,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8d/9b/189739_n3YFN.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/189739.webp",
     "bgm_id": null
   },
   {
@@ -15102,7 +15158,7 @@
     "points_count": 9,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e4/dd/1959_W3w23.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1959.webp",
     "bgm_id": null
   },
   {
@@ -15172,7 +15228,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/37/03/424379_UfMuk.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/424379.webp",
     "bgm_id": null
   },
   {
@@ -15186,7 +15242,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e0/72/433729_ZxFiS.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/433729.webp",
     "bgm_id": null
   },
   {
@@ -15326,7 +15382,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/fe/8d/526055_wwb9z.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/526055.webp",
     "bgm_id": null
   },
   {
@@ -15410,8 +15466,8 @@
     "points_count": 12,
     "center_lat": 35.560394,
     "center_lng": 139.709697,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/18/bd/205180_KFHq1.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/205180.webp",
+    "bgm_id": 1777
   },
   {
     "id": 143120,
@@ -15424,8 +15480,8 @@
     "points_count": 12,
     "center_lat": 35.703133,
     "center_lng": 139.64833,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ef/3f/143120_78d9q.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/143120.webp",
+    "bgm_id": 858
   },
   {
     "id": 8692,
@@ -15438,8 +15494,8 @@
     "points_count": 13,
     "center_lat": 35.311969,
     "center_lng": 139.54922,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7b/d8/8692_Ncqc1.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/8692.webp",
+    "bgm_id": 1876
   },
   {
     "id": 1733,
@@ -15452,8 +15508,8 @@
     "points_count": 22,
     "center_lat": 35.311157,
     "center_lng": 139.516749,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4f/a5/1733_TH86i.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1733.webp",
+    "bgm_id": 1576
   },
   {
     "id": 1130,
@@ -15480,8 +15536,8 @@
     "points_count": 25,
     "center_lat": 35.609484,
     "center_lng": 139.726516,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/98/10/142812_2W42f.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/142812.webp",
+    "bgm_id": 1167
   },
   {
     "id": 176086,
@@ -15494,8 +15550,8 @@
     "points_count": 28,
     "center_lat": 35.436552,
     "center_lng": 136.783628,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/99/7d/176086_RJ0J1.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/176086.webp",
+    "bgm_id": 1291
   },
   {
     "id": 66186,
@@ -15522,8 +15578,8 @@
     "points_count": 31,
     "center_lat": 34.365384,
     "center_lng": 133.143164,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/91/eb/437206_HTdmD.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/437206.webp",
+    "bgm_id": 7115
   },
   {
     "id": 62202,
@@ -15536,8 +15592,8 @@
     "points_count": 50,
     "center_lat": 35.464151,
     "center_lng": 139.827752,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1b/d1/62202_5C6VN.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/62202.webp",
+    "bgm_id": 3228
   },
   {
     "id": 144719,
@@ -15550,8 +15606,8 @@
     "points_count": 73,
     "center_lat": 34.662574,
     "center_lng": 133.919046,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/6e/d1/144719_TBzr0.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/144719.webp",
+    "bgm_id": 28161
   },
   {
     "id": 1977,
@@ -15579,7 +15635,7 @@
     "center_lat": 35.689755,
     "center_lng": 139.567794,
     "cover_url": "https://w.junreimap.com/images/bangumi/185762.jpg",
-    "bgm_id": 3371
+    "bgm_id": 3058
   },
   {
     "id": 202419,
@@ -15624,20 +15680,6 @@
     "bgm_id": null
   },
   {
-    "id": 375817,
-    "title_cn": "契约之吻",
-    "title_jp": "Engage Kiss",
-    "title_en": "",
-    "region": "",
-    "type": "TV",
-    "rating": 6.9,
-    "points_count": 1,
-    "center_lat": 0,
-    "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/25/cd/375817_O7LGk.jpg",
-    "bgm_id": null
-  },
-  {
     "id": 218711,
     "title_cn": "DARLING in the FRANXX",
     "title_jp": "ダーリン・イン・ザ・フランキス",
@@ -15648,7 +15690,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/77/dd/218711_5Z5t1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/218711.webp",
     "bgm_id": null
   },
   {
@@ -15662,7 +15704,7 @@
     "points_count": 8,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bb/87/363329_gZH5z.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/363329.webp",
     "bgm_id": null
   },
   {
@@ -15676,7 +15718,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/20/e5/324273_xSbRp.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/324273.webp",
     "bgm_id": null
   },
   {
@@ -15690,7 +15732,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b3/3d/266663_PyYNW.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/266663.webp",
     "bgm_id": null
   },
   {
@@ -15704,7 +15746,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/70/6d/230465_Jif6F.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/230465.webp",
     "bgm_id": null
   },
   {
@@ -15732,7 +15774,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b4/2b/297198_PV6GN.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/297198.webp",
     "bgm_id": null
   },
   {
@@ -15746,7 +15788,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/03/b3/205013_8RHKH.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/205013.webp",
     "bgm_id": null
   },
   {
@@ -15760,7 +15802,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e4/c6/194191_RBQMW.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/194191.webp",
     "bgm_id": null
   },
   {
@@ -15774,7 +15816,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d9/9c/160547_7uszJ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/160547.webp",
     "bgm_id": null
   },
   {
@@ -15788,7 +15830,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e7/65/321224_72r4G.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/321224.webp",
     "bgm_id": null
   },
   {
@@ -15816,7 +15858,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bd/bc/167343_D88M8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/167343.webp",
     "bgm_id": null
   },
   {
@@ -15830,7 +15872,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ad/f7/4795_D31Bk.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/4795.webp",
     "bgm_id": null
   },
   {
@@ -15844,8 +15886,8 @@
     "points_count": 86,
     "center_lat": 26.169825,
     "center_lng": 127.721659,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/68/eb/442614_o0v1j.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/442614.webp",
+    "bgm_id": 6321
   },
   {
     "id": 35310,
@@ -15858,7 +15900,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/dd/09/35310_1FBbZ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/35310.webp",
     "bgm_id": null
   },
   {
@@ -15872,8 +15914,8 @@
     "points_count": 9,
     "center_lat": 35.045142,
     "center_lng": 135.727381,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/75/b2/425992_kV5CF.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/425992.webp",
+    "bgm_id": 3372
   },
   {
     "id": 2734,
@@ -15886,7 +15928,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7f/7c/2734_QoV4j.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/2734.webp",
     "bgm_id": null
   },
   {
@@ -15900,8 +15942,8 @@
     "points_count": 9,
     "center_lat": 35.452201,
     "center_lng": 139.638336,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7c/ce/1048_3JCz0.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1048.webp",
+    "bgm_id": 143
   },
   {
     "id": 1650,
@@ -15928,8 +15970,8 @@
     "points_count": 10,
     "center_lat": 34.750412,
     "center_lng": 137.672006,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/34/17/408351_R44A4.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/408351.webp",
+    "bgm_id": 31834
   },
   {
     "id": 315069,
@@ -15942,8 +15984,8 @@
     "points_count": 12,
     "center_lat": 35.624327,
     "center_lng": 139.571906,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/23/a2/315069_2zYW6.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/315069.webp",
+    "bgm_id": 2857
   },
   {
     "id": 208930,
@@ -15971,7 +16013,7 @@
     "center_lat": 35.27663,
     "center_lng": 139.577925,
     "cover_url": "https://w.junreimap.com/images/bangumi/309753.jpg",
-    "bgm_id": 5786
+    "bgm_id": 5054
   },
   {
     "id": 15237,
@@ -16040,7 +16082,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4d/e3/159159_rSKms.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/159159.webp",
     "bgm_id": null
   },
   {
@@ -16082,7 +16124,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/35/7a/337_WzSea.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/337.webp",
     "bgm_id": null
   },
   {
@@ -16110,7 +16152,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7f/c6/279834_1sh0u.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/279834.webp",
     "bgm_id": null
   },
   {
@@ -16124,7 +16166,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ae/07/515103_ut8Ek.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/515103.webp",
     "bgm_id": null
   },
   {
@@ -16138,7 +16180,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/90/f4/5944_xzZ7z.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/5944.webp",
     "bgm_id": null
   },
   {
@@ -16180,7 +16222,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b5/50/115661_f2yzy.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/115661.webp",
     "bgm_id": null
   },
   {
@@ -16222,7 +16264,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b9/e4/8082_YO58N.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/8082.webp",
     "bgm_id": null
   },
   {
@@ -16250,7 +16292,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/67/62/122847_F53e1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/122847.webp",
     "bgm_id": null
   },
   {
@@ -16264,7 +16306,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d4/8e/405136_fsHga.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/405136.webp",
     "bgm_id": null
   },
   {
@@ -16278,7 +16320,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bc/05/8560_zxx9X.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/8560.webp",
     "bgm_id": null
   },
   {
@@ -16306,7 +16348,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/81/68/334498_L5XC0.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/334498.webp",
     "bgm_id": null
   },
   {
@@ -16321,7 +16363,7 @@
     "center_lat": 26.288886,
     "center_lng": 127.77944,
     "cover_url": "https://w.junreimap.com/images/bangumi/220375.jpg",
-    "bgm_id": 16030
+    "bgm_id": 13232
   },
   {
     "id": 822,
@@ -16334,7 +16376,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/af/da/822_9y55j.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/822.webp",
     "bgm_id": null
   },
   {
@@ -16377,7 +16419,7 @@
     "center_lat": 47.613535,
     "center_lng": -122.344346,
     "cover_url": "https://w.junreimap.com/images/bangumi/4035.jpg",
-    "bgm_id": 4905096
+    "bgm_id": 1567650
   },
   {
     "id": 491915,
@@ -16390,7 +16432,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a3/79/491915_54hL9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/491915.webp",
     "bgm_id": null
   },
   {
@@ -16418,7 +16460,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bb/04/1275_53DJl.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1275.webp",
     "bgm_id": null
   },
   {
@@ -16446,7 +16488,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/09/89/137941_7w9Wz.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/137941.webp",
     "bgm_id": null
   },
   {
@@ -16460,7 +16502,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ab/29/366359_aSfqD.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/366359.webp",
     "bgm_id": null
   },
   {
@@ -16475,7 +16517,7 @@
     "center_lat": 35.385141,
     "center_lng": 139.505676,
     "cover_url": "https://w.junreimap.com/images/bangumi/120187.jpg",
-    "bgm_id": 5368
+    "bgm_id": 3350
   },
   {
     "id": 146093,
@@ -16488,7 +16530,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0b/17/146093_zg1gi.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/146093.webp",
     "bgm_id": null
   },
   {
@@ -16502,7 +16544,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/eb/5d/488539_f6O3D.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/488539.webp",
     "bgm_id": null
   },
   {
@@ -16516,7 +16558,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/39/ba/17111_lHJFb.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/17111.webp",
     "bgm_id": null
   },
   {
@@ -16530,7 +16572,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d7/15/32253_r1d6d.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/32253.webp",
     "bgm_id": null
   },
   {
@@ -16544,7 +16586,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c2/e4/465932_Y9q7d.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/465932.webp",
     "bgm_id": null
   },
   {
@@ -16558,7 +16600,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/db/7b/181395_gA73w.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/181395.webp",
     "bgm_id": null
   },
   {
@@ -16600,7 +16642,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b9/26/227724_o3cmo.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/227724.webp",
     "bgm_id": null
   },
   {
@@ -16684,7 +16726,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/eb/1e/1852_8b66L.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1852.webp",
     "bgm_id": null
   },
   {
@@ -16698,7 +16740,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b7/88/128801_GYrTv.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/128801.webp",
     "bgm_id": null
   },
   {
@@ -16796,7 +16838,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ba/ce/74663_V1vk8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/74663.webp",
     "bgm_id": null
   },
   {
@@ -16810,7 +16852,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/22/06/237159_FnJBH.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/237159.webp",
     "bgm_id": null
   },
   {
@@ -16824,7 +16866,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ee/de/82572_PNW44.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/82572.webp",
     "bgm_id": null
   },
   {
@@ -16838,7 +16880,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b4/d3/131427_l4d7e.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/131427.webp",
     "bgm_id": null
   },
   {
@@ -16880,7 +16922,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/96/11/272440_Bz5Pu.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/272440.webp",
     "bgm_id": null
   },
   {
@@ -16908,7 +16950,7 @@
     "points_count": 4,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/55/9c/491_r0MnB.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/491.webp",
     "bgm_id": null
   },
   {
@@ -16922,7 +16964,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/56/47/18631_j5o2m.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/18631.webp",
     "bgm_id": null
   },
   {
@@ -16937,7 +16979,7 @@
     "center_lat": 38.207516,
     "center_lng": 140.399977,
     "cover_url": "https://w.junreimap.com/images/bangumi/512.jpg",
-    "bgm_id": 58251
+    "bgm_id": 55252
   },
   {
     "id": 444334,
@@ -16964,7 +17006,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d3/39/20851_V4eXe.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/20851.webp",
     "bgm_id": null
   },
   {
@@ -16992,8 +17034,8 @@
     "points_count": 19,
     "center_lat": 38.25631,
     "center_lng": 140.863769,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e8/77/181857_x58Zk.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/181857.webp",
+    "bgm_id": 1461
   },
   {
     "id": 1848,
@@ -17020,7 +17062,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/3f/98/185181_J11NM.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/185181.webp",
     "bgm_id": null
   },
   {
@@ -17118,7 +17160,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/07/04/284644_7Fz0v.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/284644.webp",
     "bgm_id": null
   },
   {
@@ -17132,7 +17174,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bf/a0/309807_927A1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/309807.webp",
     "bgm_id": null
   },
   {
@@ -17174,7 +17216,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/32/73/115292_RnE82.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/115292.webp",
     "bgm_id": null
   },
   {
@@ -17188,7 +17230,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/dc/c7/278898_AzLA1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/278898.webp",
     "bgm_id": null
   },
   {
@@ -17230,7 +17272,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/38/53/493453_5wfTY.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/493453.webp",
     "bgm_id": null
   },
   {
@@ -17244,7 +17286,7 @@
     "points_count": 9,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/03/f8/476808_U4Hmm.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/476808.webp",
     "bgm_id": null
   },
   {
@@ -17258,8 +17300,8 @@
     "points_count": 27,
     "center_lat": 36.752783,
     "center_lng": 139.613025,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/7e/aa/322193_YTenb.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/322193.webp",
+    "bgm_id": 45051
   },
   {
     "id": 318543,
@@ -17272,7 +17314,7 @@
     "points_count": 7,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/da/f3/318543_O1507.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/318543.webp",
     "bgm_id": null
   },
   {
@@ -17286,7 +17328,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9f/fd/467641_q40fo.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/467641.webp",
     "bgm_id": null
   },
   {
@@ -17412,7 +17454,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c3/80/39416_R2Fkr.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/39416.webp",
     "bgm_id": null
   },
   {
@@ -17426,7 +17468,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/0f/f8/238887_mohh8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/238887.webp",
     "bgm_id": null
   },
   {
@@ -17454,7 +17496,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8d/d1/469033_Nzf2l.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/469033.webp",
     "bgm_id": null
   },
   {
@@ -17468,7 +17510,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/6f/6e/123281_t7gSM.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/123281.webp",
     "bgm_id": null
   },
   {
@@ -17482,7 +17524,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f5/21/16437_3fT1P.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/16437.webp",
     "bgm_id": null
   },
   {
@@ -17510,7 +17552,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e4/cf/190111_sEqef.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/190111.webp",
     "bgm_id": null
   },
   {
@@ -17524,7 +17566,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/87/95/96918_l2HJN.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/96918.webp",
     "bgm_id": null
   },
   {
@@ -17539,7 +17581,7 @@
     "center_lat": 35.567073,
     "center_lng": 139.687815,
     "cover_url": "https://w.junreimap.com/images/bangumi/7883.jpg",
-    "bgm_id": 6211
+    "bgm_id": 3208
   },
   {
     "id": 3393,
@@ -17552,7 +17594,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/47/7b/3393_n3v0V.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/3393.webp",
     "bgm_id": null
   },
   {
@@ -17594,7 +17636,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/56/9a/332250_XmrMI.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/332250.webp",
     "bgm_id": null
   },
   {
@@ -17609,7 +17651,7 @@
     "center_lat": 35.424197,
     "center_lng": 139.420037,
     "cover_url": "https://w.junreimap.com/images/bangumi/513793.jpg",
-    "bgm_id": 12418
+    "bgm_id": 7464
   },
   {
     "id": 12192,
@@ -17650,8 +17692,8 @@
     "points_count": 27,
     "center_lat": 33.273488,
     "center_lng": 133.278924,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ff/67/333826_ufe72.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/333826.webp",
+    "bgm_id": 43052
   },
   {
     "id": 200187,
@@ -17664,7 +17706,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8f/59/200187_t8u5U.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/200187.webp",
     "bgm_id": null
   },
   {
@@ -17692,7 +17734,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/81/c4/54338_9Esnu.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/54338.webp",
     "bgm_id": null
   },
   {
@@ -17706,7 +17748,7 @@
     "points_count": 5,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/14/c2/299651_8aund.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/299651.webp",
     "bgm_id": null
   },
   {
@@ -17735,7 +17777,7 @@
     "center_lat": 35.668606,
     "center_lng": 139.70816,
     "cover_url": "https://w.junreimap.com/images/bangumi/236196.jpg",
-    "bgm_id": 185
+    "bgm_id": 175
   },
   {
     "id": 333813,
@@ -17748,8 +17790,8 @@
     "points_count": 4,
     "center_lat": 35.651698,
     "center_lng": 136.821329,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a5/af/333813_T11Gd.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/333813.webp",
+    "bgm_id": 22551
   },
   {
     "id": 170261,
@@ -17804,8 +17846,8 @@
     "points_count": 60,
     "center_lat": 35.692713,
     "center_lng": 139.738249,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bc/6b/330973_HpbMw.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/330973.webp",
+    "bgm_id": 320
   },
   {
     "id": 96130,
@@ -17818,7 +17860,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/09/28/96130_Ds7UN.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/96130.webp",
     "bgm_id": null
   },
   {
@@ -17846,7 +17888,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/34/73/1174_DNdJr.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1174.webp",
     "bgm_id": null
   },
   {
@@ -17860,7 +17902,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/84/f7/846_xUyQU.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/846.webp",
     "bgm_id": null
   },
   {
@@ -17874,7 +17916,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8b/98/126606_S6mvh.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/126606.webp",
     "bgm_id": null
   },
   {
@@ -17889,7 +17931,7 @@
     "center_lat": 35.832993,
     "center_lng": 139.37164,
     "cover_url": "https://w.junreimap.com/images/bangumi/143834.jpg",
-    "bgm_id": 7145
+    "bgm_id": 5117
   },
   {
     "id": 10119,
@@ -17916,7 +17958,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9e/44/70981_yffxt.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/70981.webp",
     "bgm_id": null
   },
   {
@@ -18042,7 +18084,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/2f/60/426124_0JIJq.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/426124.webp",
     "bgm_id": null
   },
   {
@@ -18070,7 +18112,7 @@
     "points_count": 12,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4d/0f/207431_1t82k.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/207431.webp",
     "bgm_id": null
   },
   {
@@ -18084,7 +18126,7 @@
     "points_count": 32,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/32/b8/56621_EEtrP.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/56621.webp",
     "bgm_id": null
   },
   {
@@ -18182,7 +18224,7 @@
     "points_count": 11,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/fb/b2/16777_AKF84.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/16777.webp",
     "bgm_id": null
   },
   {
@@ -18196,7 +18238,7 @@
     "points_count": 17,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5c/6b/103302_ZLpi8.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/103302.webp",
     "bgm_id": null
   },
   {
@@ -18210,7 +18252,7 @@
     "points_count": 6,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/a3/11/19175_TzPnt.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/19175.webp",
     "bgm_id": null
   },
   {
@@ -18267,7 +18309,7 @@
     "center_lat": 35.654568,
     "center_lng": 139.651611,
     "cover_url": "https://w.junreimap.com/images/bangumi/356756.jpg",
-    "bgm_id": 2848
+    "bgm_id": 1960
   },
   {
     "id": 3304,
@@ -18294,7 +18336,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b0/b6/293610_rjY8V.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/293610.webp",
     "bgm_id": null
   },
   {
@@ -18308,8 +18350,8 @@
     "points_count": 38,
     "center_lat": 36.716707,
     "center_lng": 137.831512,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ad/10/14761_oKoyO.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/14761.webp",
+    "bgm_id": 17528
   },
   {
     "id": 2074,
@@ -18336,7 +18378,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/96/44/474801_F0Bl1.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/474801.webp",
     "bgm_id": null
   },
   {
@@ -18350,7 +18392,7 @@
     "points_count": 1,
     "center_lat": 34.803522,
     "center_lng": 48.5198,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9b/bf/116871_TEaP5.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/116871.webp",
     "bgm_id": null
   },
   {
@@ -18435,7 +18477,7 @@
     "center_lat": 35.55449,
     "center_lng": 139.724571,
     "cover_url": "https://w.junreimap.com/images/bangumi/410346.jpg",
-    "bgm_id": 3959
+    "bgm_id": 3813
   },
   {
     "id": 73083,
@@ -18589,7 +18631,7 @@
     "center_lat": 35.427648,
     "center_lng": 139.467341,
     "cover_url": "https://w.junreimap.com/images/bangumi/335225.jpg",
-    "bgm_id": 5265
+    "bgm_id": 3006
   },
   {
     "id": 319577,
@@ -18672,7 +18714,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/df/0a/1148_0DcU9.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1148.webp",
     "bgm_id": null
   },
   {
@@ -18686,7 +18728,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d7/85/12696_z01kz.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/12696.webp",
     "bgm_id": null
   },
   {
@@ -18700,7 +18742,7 @@
     "points_count": 14,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b5/23/338446_ZPK2Q.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/338446.webp",
     "bgm_id": null
   },
   {
@@ -18714,7 +18756,7 @@
     "points_count": 14,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/66/6e/289173_UC7d6.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/289173.webp",
     "bgm_id": null
   },
   {
@@ -18728,7 +18770,7 @@
     "points_count": 12,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/d8/9c/74240_FkSsC.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/74240.webp",
     "bgm_id": null
   },
   {
@@ -18742,7 +18784,7 @@
     "points_count": 12,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c5/78/49124_1rJ1b.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/49124.webp",
     "bgm_id": null
   },
   {
@@ -18757,7 +18799,7 @@
     "center_lat": 41.797106,
     "center_lng": 123.414368,
     "cover_url": "https://w.junreimap.com/images/bangumi/449341.jpg",
-    "bgm_id": 1085819
+    "bgm_id": 797793
   },
   {
     "id": 320239,
@@ -18813,7 +18855,7 @@
     "center_lat": 34.706201,
     "center_lng": 137.692012,
     "cover_url": "https://w.junreimap.com/images/bangumi/284.jpg",
-    "bgm_id": 34582
+    "bgm_id": 5387
   },
   {
     "id": 186180,
@@ -18841,7 +18883,7 @@
     "center_lat": 43.16166,
     "center_lng": 142.569779,
     "cover_url": "https://w.junreimap.com/images/bangumi/119967.jpg",
-    "bgm_id": 73544
+    "bgm_id": 62225
   },
   {
     "id": 8474,
@@ -18883,7 +18925,7 @@
     "center_lat": 48.844769,
     "center_lng": 2.338376,
     "cover_url": "https://w.junreimap.com/images/bangumi/331692.jpg",
-    "bgm_id": 563024
+    "bgm_id": 401296
   },
   {
     "id": 12703,
@@ -19191,7 +19233,7 @@
     "center_lat": 40.076101,
     "center_lng": -2.139115,
     "cover_url": "https://w.junreimap.com/images/bangumi/3477.jpg",
-    "bgm_id": 1377989
+    "bgm_id": 1288524
   },
   {
     "id": 1773,
@@ -19456,7 +19498,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/f2/2e/1939_rs1e7.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/1939.webp",
     "bgm_id": null
   },
   {
@@ -19485,7 +19527,7 @@
     "center_lat": 35.856668,
     "center_lng": 139.654918,
     "cover_url": "https://w.junreimap.com/images/bangumi/115339.jpg",
-    "bgm_id": 2910
+    "bgm_id": 1558
   },
   {
     "id": 363242,
@@ -19498,7 +19540,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bc/0d/363242_0tZ06.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/363242.webp",
     "bgm_id": null
   },
   {
@@ -19639,7 +19681,7 @@
     "center_lat": 27.873515,
     "center_lng": 86.808223,
     "cover_url": "https://w.junreimap.com/images/bangumi/348598.jpg",
-    "bgm_id": 2982559
+    "bgm_id": 1997839
   },
   {
     "id": 955,
@@ -19751,7 +19793,7 @@
     "center_lat": 35.649413,
     "center_lng": 140.012859,
     "cover_url": "https://w.junreimap.com/images/bangumi/62212.jpg",
-    "bgm_id": 28923
+    "bgm_id": 8296
   },
   {
     "id": 62214,
@@ -19764,8 +19806,8 @@
     "points_count": 41,
     "center_lat": 35.631678,
     "center_lng": 139.940261,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/5d/d5/62214_6hTRh.jpg",
-    "bgm_id": null
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/62214.webp",
+    "bgm_id": 20791
   },
   {
     "id": 4828,
@@ -19891,7 +19933,7 @@
     "center_lat": 35.512742,
     "center_lng": 134.312519,
     "cover_url": "https://w.junreimap.com/images/bangumi/72109.jpg",
-    "bgm_id": 143501
+    "bgm_id": 132797
   },
   {
     "id": 208826,
@@ -19960,7 +20002,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c9/68/78319_fnJ4h.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/78319.webp",
     "bgm_id": null
   },
   {
@@ -19974,7 +20016,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bd/85/120369_gdGxh.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/120369.webp",
     "bgm_id": null
   },
   {
@@ -19988,7 +20030,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/13/3c/304421_q5b77.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/304421.webp",
     "bgm_id": null
   },
   {
@@ -20016,7 +20058,7 @@
     "points_count": 3,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/97/af/294202_XJkjk.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/294202.webp",
     "bgm_id": null
   },
   {
@@ -20030,7 +20072,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/b7/3f/105649_14rgc.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/105649.webp",
     "bgm_id": null
   },
   {
@@ -20044,7 +20086,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/02/24/4843_ol9aY.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/4843.webp",
     "bgm_id": null
   },
   {
@@ -20128,7 +20170,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/8e/4f/316519_fd470.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/316519.webp",
     "bgm_id": null
   },
   {
@@ -20226,7 +20268,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/96/55/426983_w3PtL.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/426983.webp",
     "bgm_id": null
   },
   {
@@ -20240,7 +20282,7 @@
     "points_count": 43,
     "center_lat": 35.691444,
     "center_lng": 139.663689,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/bf/2a/312979_WR7kZ.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/312979.webp",
     "bgm_id": null
   },
   {
@@ -20464,7 +20506,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/4e/6a/105267_CJI77.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/105267.webp",
     "bgm_id": null
   },
   {
@@ -20604,7 +20646,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ca/e3/78799_f9bqW.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/78799.webp",
     "bgm_id": null
   },
   {
@@ -20632,7 +20674,7 @@
     "points_count": 1,
     "center_lat": 35.170752,
     "center_lng": 136.881045,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/cb/ee/18871_aJ7Aa.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/18871.webp",
     "bgm_id": null
   },
   {
@@ -20674,7 +20716,7 @@
     "points_count": 2,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/6f/87/221041_fal2D.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/221041.webp",
     "bgm_id": null
   },
   {
@@ -20688,7 +20730,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/c6/ec/95010_jE29x.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/95010.webp",
     "bgm_id": null
   },
   {
@@ -20772,7 +20814,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/e2/68/240828_H4uLo.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/240828.webp",
     "bgm_id": null
   },
   {
@@ -20800,7 +20842,7 @@
     "points_count": 1,
     "center_lat": 0,
     "center_lng": 0,
-    "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/ab/fd/211934_HHeOH.jpg",
+    "cover_url": "https://img-tc-cos.anitabi.cn/covers/211934.webp",
     "bgm_id": null
   },
   {
@@ -21039,7 +21081,7 @@
     "center_lat": 35.775692,
     "center_lng": 139.463225,
     "cover_url": "https://w.junreimap.com/images/bangumi/355254.jpg",
-    "bgm_id": 4302
+    "bgm_id": 3697
   },
   {
     "id": 321,
@@ -21543,7 +21585,7 @@
     "center_lat": 34.275116,
     "center_lng": 133.119174,
     "cover_url": "https://w.junreimap.com/images/bangumi/253674.jpg",
-    "bgm_id": 16603
+    "bgm_id": 10368
   },
   {
     "id": 358741,
@@ -21725,7 +21767,7 @@
     "center_lat": 29.558072,
     "center_lng": 106.572674,
     "cover_url": "https://w.junreimap.com/images/bangumi/229182.jpg",
-    "bgm_id": 373991
+    "bgm_id": 204060
   },
   {
     "id": 827,

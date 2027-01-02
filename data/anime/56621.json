@@ -5,8 +5,8 @@
   "center_lng": 0,
   "center_zoom": 0,
   "color": "#9c4042",
-  "cover_path": "http://bgm-api.anitabi.cn/pic/cover/l/32/b8/56621_EEtrP.jpg",
-  "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/32/b8/56621_EEtrP.jpg",
+  "cover_path": "https://img-tc-cos.anitabi.cn/covers/56621.webp",
+  "cover_url": "https://img-tc-cos.anitabi.cn/covers/56621.webp",
   "icon_path": "",
   "icon_url": "",
   "id": 56621,
@@ -289,7 +289,7 @@
       "remark": "description: 名前: 説明: 第十の噂 裏側の街吉祥寺サンロード商店街",
       "status_code": 0,
       "user_id": 60,
-      "zoom": 6
+      "zoom": 5
     },
     {
       "ep_cut": "",

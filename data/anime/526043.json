@@ -1,12 +1,12 @@
 {
   "abbreviation": "",
-  "bgm_id": null,
+  "bgm_id": 10735,
   "center_lat": 35.407205,
   "center_lng": 139.485094,
   "center_zoom": 8.6,
   "color": "#24cea6",
-  "cover_path": "http://bgm-api.anitabi.cn/pic/cover/l/1f/8e/526043_BzVh4.jpg",
-  "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1f/8e/526043_BzVh4.jpg",
+  "cover_path": "https://img-tc-cos.anitabi.cn/covers/526043.webp",
+  "cover_url": "https://img-tc-cos.anitabi.cn/covers/526043.webp",
   "icon_path": "",
   "icon_url": "",
   "id": 526043,
@@ -51,7 +51,7 @@
       "remark": "OP",
       "status_code": 1073,
       "user_id": 322,
-      "zoom": 487
+      "zoom": 55
     },
     {
       "ep_cut": 1,
@@ -65,7 +65,7 @@
       "remark": "不完全相同",
       "status_code": 1073,
       "user_id": 2514,
-      "zoom": 2946
+      "zoom": 1771
     },
     {
       "ep_cut": 1,

@@ -83,26 +83,6 @@
     {
       "geometry": {
         "coordinates": [
-          139.477135,
-          35.298753
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "bangumi_id": 622206,
-        "bangumi_title": "尼古喵喵",
-        "ep_cut": 6,
-        "image_url": "https://w.junreimap.com/images/points/622206/i4f8dzz_1786459919241.webp",
-        "location": "",
-        "point_id": "i4f8dzz",
-        "point_name": "龍恋の鐘",
-        "remark": ""
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
           139.381481,
           35.591804
         ],
@@ -517,6 +497,486 @@
         "point_id": "klitrdx",
         "point_name": "京都駅前",
         "remark": "具体点位待确定。可以从黄色砖结构建筑看到后面京都塔下建筑标志的位置"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.699554,
+          35.659824
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 5,
+        "image_url": "https://w.junreimap.com/images/points/622206/01cbc41e_1798768190943.webp",
+        "location": "",
+        "point_id": "01cbc41e",
+        "point_name": "ヴィレッジヴァンガード 渋谷本店",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.511588,
+          35.304943
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/622206/98cfd478_1798768220784.webp",
+        "location": "",
+        "point_id": "98cfd478",
+        "point_name": "七里ヶ浜海岸駐車場",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.502073,
+          35.306936
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/622206/f1654a28_1798768239524.webp",
+        "location": "",
+        "point_id": "f1654a28",
+        "point_name": "鎌倉高校前1号踏切",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.480356,
+          35.300594
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/622206/9033bb70_1798768254498.webp",
+        "location": "",
+        "point_id": "9033bb70",
+        "point_name": "江の島エスカー",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.477135,
+          35.298753
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/622206/i4f8dzz_1786459919241.webp",
+        "location": "",
+        "point_id": "i4f8dzz",
+        "point_name": "龍恋の鐘",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.569236,
+          35.294473
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/622206/89070e5d_1798768326016.webp",
+        "location": "",
+        "point_id": "89070e5d",
+        "point_name": "逗子海岸",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.560272,
+          35.294281
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/622206/c47f0647_1798768352826.webp",
+        "location": "",
+        "point_id": "c47f0647",
+        "point_name": "伊勢山トンネル",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.36097,
+          35.52294
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/622206/cf4c4e10_1798768378145.webp",
+        "location": "",
+        "point_id": "cf4c4e10",
+        "point_name": "新昭和橋",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.478425,
+          35.299742
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 6,
+        "image_url": "https://w.junreimap.com/images/points/622206/a64ea07c_1798768401957.webp",
+        "location": "",
+        "point_id": "a64ea07c",
+        "point_name": "江の島シーキャンドル",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.36915,
+          35.578479
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 7,
+        "image_url": "https://w.junreimap.com/images/points/622206/081b13e5_1798768470816.webp",
+        "location": "",
+        "point_id": "081b13e5",
+        "point_name": "さがみ夢大通り郵便局 所在楼",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.448804,
+          35.541064
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/points/622206/299b5705_1798768509755.webp",
+        "location": "",
+        "point_id": "299b5705",
+        "point_name": "もんじゃ酒場 だしや 町田店",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.44877,
+          35.541066
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 8,
+        "image_url": "https://w.junreimap.com/images/points/622206/nrzh72j_1798768522508.webp",
+        "location": "",
+        "point_id": "nrzh72j",
+        "point_name": "もんじゃ酒場 だしや 町田店",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.365928,
+          35.567299
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 9,
+        "image_url": "https://w.junreimap.com/images/points/622206/9f662a54_1798770043507.webp",
+        "location": "",
+        "point_id": "9f662a54",
+        "point_name": "神奈川県立相模原高等学校",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.118412,
+          35.326156
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/points/622206/d14cc328_1798768595135.webp",
+        "location": "",
+        "point_id": "d14cc328",
+        "point_name": "道の駅 足柄・金太郎のふるさと",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.118382,
+          35.326089
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/points/622206/nrzizmn_1798768605816.webp",
+        "location": "",
+        "point_id": "nrzizmn",
+        "point_name": "道の駅 足柄・金太郎のふるさと",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.07001,
+          35.35461
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/points/622206/b730e05c_1798768624720.webp",
+        "location": "",
+        "point_id": "b730e05c",
+        "point_name": "松田警察署 平山駐在所",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.376849,
+          35.574988
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 10,
+        "image_url": "https://w.junreimap.com/images/points/622206/7432615d_1798768648954.webp",
+        "location": "",
+        "point_id": "7432615d",
+        "point_name": "岡本太郎《呼ぶ 赤い手・青い手》",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.839742,
+          34.684155
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 11,
+        "image_url": "https://w.junreimap.com/images/points/622206/cf94c5b3_1798768671909.webp",
+        "location": "",
+        "point_id": "cf94c5b3",
+        "point_name": "東京庵 本店",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          135.840791,
+          34.685141
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 11,
+        "image_url": "https://w.junreimap.com/images/points/622206/2a04aecf_1798768690438.webp",
+        "location": "",
+        "point_id": "2a04aecf",
+        "point_name": "三社託宣池",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.641557,
+          35.531634
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 12,
+        "image_url": "https://w.junreimap.com/images/points/622206/bde5ebde_1798770078374.webp",
+        "location": "",
+        "point_id": "bde5ebde",
+        "point_name": "BOOKOFF SUPER BAZAAR 綱島樽町店",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.641763,
+          35.53161
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 12,
+        "image_url": "https://w.junreimap.com/images/points/622206/nrzx27v_1798769320248.webp",
+        "location": "",
+        "point_id": "nrzx27v",
+        "point_name": "BOOKOFF SUPER BAZAAR 綱島樽町店",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.452869,
+          35.542794
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 1,
+        "image_url": "https://w.junreimap.com/images/points/622206/697d748a_1798768871773.webp",
+        "location": "",
+        "point_id": "697d748a",
+        "point_name": "ァミリーマート 版画美術館入口店",
+        "remark": "推测位置"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.455113,
+          35.544147
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 1,
+        "image_url": "https://w.junreimap.com/images/points/622206/0cd6b89c_1798769019268.webp",
+        "location": "",
+        "point_id": "0cd6b89c",
+        "point_name": "町田市立国際版画美術館 喫茶けやき",
+        "remark": "推测位置，相似度不够高"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.731715,
+          35.774471
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622206,
+        "bangumi_title": "尼古喵喵",
+        "ep_cut": 5,
+        "image_url": "https://w.junreimap.com/images/points/622206/e8b8af62_1798768947341.webp",
+        "location": "",
+        "point_id": "e8b8af62",
+        "point_name": "ドムドムハンバーガー イオンスタイル赤羽店",
+        "remark": "推测位置"
       },
       "type": "Feature"
     }

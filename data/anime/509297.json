@@ -1,12 +1,12 @@
 {
   "abbreviation": "ウマ娘CG",
-  "bgm_id": null,
+  "bgm_id": 6505,
   "center_lat": 35.371955,
   "center_lng": 136.767936,
   "center_zoom": 16.5,
   "color": "#645a67",
-  "cover_path": "http://bgm-api.anitabi.cn/pic/cover/l/9e/fa/509297_8jQ62.jpg",
-  "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/9e/fa/509297_8jQ62.jpg",
+  "cover_path": "https://img-tc-cos.anitabi.cn/covers/509297.webp",
+  "cover_url": "https://img-tc-cos.anitabi.cn/covers/509297.webp",
   "icon_path": "/images/icon/509297_uf61nt4pz.jpg",
   "icon_url": "https://w.junreimap.com/images/icon/509297_uf61nt4pz.jpg",
   "id": 509297,
@@ -1521,7 +1521,7 @@
       "remark": "",
       "status_code": 2192,
       "user_id": 116,
-      "zoom": 5449
+      "zoom": 3852
     },
     {
       "ep_cut": 23,

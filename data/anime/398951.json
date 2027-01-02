@@ -1,12 +1,12 @@
 {
   "abbreviation": "着せ恋2",
-  "bgm_id": null,
+  "bgm_id": 1818,
   "center_lat": 35.918347,
   "center_lng": 139.631004,
   "center_zoom": 15.3,
   "color": "#f193b5",
-  "cover_path": "http://bgm-api.anitabi.cn/pic/cover/l/38/44/398951_973Z3.jpg",
-  "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/38/44/398951_973Z3.jpg",
+  "cover_path": "https://img-tc-cos.anitabi.cn/covers/398951.webp",
+  "cover_url": "https://img-tc-cos.anitabi.cn/covers/398951.webp",
   "icon_path": "",
   "icon_url": "",
   "id": 398951,
@@ -191,7 +191,7 @@
       "remark": "19話",
       "status_code": 1073,
       "user_id": 1459,
-      "zoom": 213
+      "zoom": 167
     },
     {
       "ep_cut": 7,
@@ -555,7 +555,7 @@
       "remark": "24話",
       "status_code": 1073,
       "user_id": 273,
-      "zoom": 4079
+      "zoom": 3580
     },
     {
       "ep_cut": 12,

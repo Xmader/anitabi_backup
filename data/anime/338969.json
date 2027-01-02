@@ -1,12 +1,12 @@
 {
   "abbreviation": "",
-  "bgm_id": null,
+  "bgm_id": 94919,
   "center_lat": 39.759615,
   "center_lng": 141.175681,
   "center_zoom": 14.7,
   "color": "#dc66a1",
-  "cover_path": "https://bgm-api.anitabi.cn/img/pic/cover/l/2a/9a/338969_ZVL8v.jpg",
-  "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/2a/9a/338969_ZVL8v.jpg",
+  "cover_path": "https://img-tc-cos.anitabi.cn/covers/338969.webp",
+  "cover_url": "https://img-tc-cos.anitabi.cn/covers/338969.webp",
   "icon_path": "",
   "icon_url": "",
   "id": 338969,
@@ -443,7 +443,7 @@
       "remark": "本页复用了舞台设定为船桥市的《我和嫂嫂的同居生活》的背景素材。",
       "status_code": 1057,
       "user_id": 462521,
-      "zoom": 1372
+      "zoom": 1203
     },
     {
       "ep_cut": 12,

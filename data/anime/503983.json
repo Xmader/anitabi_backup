@@ -38,19 +38,34 @@
       "status_code": 2198,
       "user_id": 67,
       "zoom": 18445
+    },
+    {
+      "ep_cut": "",
+      "id": "ntgufs0",
+      "image_path": "/images/points/503983/ntgufs0_1798858189040_c16v9.webp",
+      "image_url": "https://w.junreimap.com/images/points/503983/ntgufs0_1798858189040_c16v9.webp",
+      "lat": 35.66058,
+      "lng": 139.739447,
+      "location": "",
+      "name": "東京タワー",
+      "remark": "姑且是本人找到的最像的角度，若有更加符合的欢迎指正。\n图中是从马路中央看过去的视角。在道路左侧时塔会被建筑物挡住，在道路右侧时塔会被树挡住。巡礼时请注意交通安全。\n这条路上的树应该是没有灯饰的，画面中带灯的树应该是取景自六本木けやき坂通り的冬季illumination。",
+      "status_code": 2198,
+      "user_id": 24428224,
+      "zoom": 456
     }
   ],
-  "points_count": 2,
+  "points_count": 3,
   "rating": 5.5,
   "region": "",
   "short_name": "",
   "theme_meta": [
-    "/images/ptheme/503983_100_76.webp?v=hopc9",
+    "/images/ptheme/503983_100_76.webp?v=hulgz",
     [
       "g4o744b",
-      "g8o9qro"
+      "g8o9qro",
+      "ntgufs0"
     ],
-    1782363435596,
+    1798858754889,
     100,
     76
   ],

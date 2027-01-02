@@ -1,12 +1,12 @@
 {
   "abbreviation": "踊る劇場版",
-  "bgm_id": null,
+  "bgm_id": 3228,
   "center_lat": 35.464151,
   "center_lng": 139.827752,
   "center_zoom": 8.5,
   "color": "#007a18",
-  "cover_path": "http://bgm-api.anitabi.cn/pic/cover/l/1b/d1/62202_5C6VN.jpg",
-  "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/1b/d1/62202_5C6VN.jpg",
+  "cover_path": "https://img-tc-cos.anitabi.cn/covers/62202.webp",
+  "cover_url": "https://img-tc-cos.anitabi.cn/covers/62202.webp",
   "icon_path": "",
   "icon_url": "",
   "id": 62202,
@@ -51,7 +51,7 @@
       "remark": "旧名鷹彦スリーカントリークラブ。",
       "status_code": 1057,
       "user_id": 137084,
-      "zoom": 50094
+      "zoom": 46303
     },
     {
       "ep_cut": "",

@@ -1,12 +1,12 @@
 {
   "abbreviation": "ステラ",
-  "bgm_id": null,
+  "bgm_id": 1731,
   "center_lat": 35.710624,
   "center_lng": 139.57176,
   "center_zoom": 13,
   "color": "#98d6a2",
-  "cover_path": "http://bgm-api.anitabi.cn/pic/cover/l/03/72/165972_bY6dY.jpg",
-  "cover_url": "http://bgm-api.anitabi.cn/pic/cover/l/03/72/165972_bY6dY.jpg",
+  "cover_path": "https://img-tc-cos.anitabi.cn/covers/165972.webp",
+  "cover_url": "https://img-tc-cos.anitabi.cn/covers/165972.webp",
   "icon_path": "",
   "icon_url": "",
   "id": 165972,
@@ -191,7 +191,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": 31,
-      "zoom": 3
+      "zoom": 2
     },
     {
       "ep_cut": "OVA2",

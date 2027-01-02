@@ -1,0 +1,105 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          140.041608,
+          35.648074
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622934,
+        "bangumi_title": "三角圆舞曲 -Triple Pairing-",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/622934/aad530fd_1798852570480.webp",
+        "location": "",
+        "point_id": "aad530fd",
+        "point_name": "三井アウトレットパーク 幕張 A-SITE",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          140.25409,
+          36.385805
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622934,
+        "bangumi_title": "三角圆舞曲 -Triple Pairing-",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/622934/4914d128_1798852629187.webp",
+        "location": "",
+        "point_id": "4914d128",
+        "point_name": "笠間稲荷神社 拝殿",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          131.035536,
+          33.137486
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622934,
+        "bangumi_title": "三角圆舞曲 -Triple Pairing-",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/622934/646fa9ef_1798852635146.webp",
+        "location": "",
+        "point_id": "646fa9ef",
+        "point_name": "鍋ヶ滝",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          103.861147,
+          1.28522
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622934,
+        "bangumi_title": "三角圆舞曲 -Triple Pairing-",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/622934/789fb921_1798852641656.webp",
+        "location": "",
+        "point_id": "789fb921",
+        "point_name": "Marina Bay Sands · SkyPark Observation Deck",
+        "remark": "实景中此处未见画面里的三台望远镜。"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.834798,
+          34.493086
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622934,
+        "bangumi_title": "三角圆舞曲 -Triple Pairing-",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/622934/9e481c88_1798852647375.webp",
+        "location": "",
+        "point_id": "9e481c88",
+        "point_name": "鳥羽温泉郷 胡蝶蘭 渚の露天風呂",
+        "remark": "略有差异。"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

@@ -11,7 +11,7 @@
       "properties": {
         "bangumi_id": 622288,
         "bangumi_title": "FX战士久留美",
-        "ep_cut": "3",
+        "ep_cut": 3,
         "image_url": "https://w.junreimap.com/images/user/0/bangumi/622288/points/l0fbui0-1792748570137.webp",
         "location": "",
         "point_id": "l0fbui0",
@@ -31,12 +31,52 @@
       "properties": {
         "bangumi_id": 622288,
         "bangumi_title": "FX战士久留美",
-        "ep_cut": "11",
+        "ep_cut": 11,
         "image_url": "https://w.junreimap.com/images/user/2264/bangumi/622288/points/my2pqsc-1796960111911.webp",
         "location": "",
         "point_id": "my2pqsc",
         "point_name": "東京ビッグサイト エントランスプラザ",
         "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.708789,
+          35.730758
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622288,
+        "bangumi_title": "FX战士久留美",
+        "ep_cut": 5,
+        "image_url": "https://w.junreimap.com/images/points/622288/30240258_1798768047344.webp",
+        "location": "",
+        "point_id": "30240258",
+        "point_name": "池袋站西口  Bic Camera",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.984481,
+          35.700574
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 622288,
+        "bangumi_title": "FX战士久留美",
+        "ep_cut": 5,
+        "image_url": "https://w.junreimap.com/images/points/622288/35e1f391_1798768063667.webp",
+        "location": "",
+        "point_id": "35e1f391",
+        "point_name": "船桥站南口  ADORES",
+        "remark": "EP 05　待用户验收アドアーズ船橋店千葉県船橋市本町1-31-26 セブン船橋紧接池袋街景出现的 Play Game! 转角楼动画截图同侧街角 · ADORES 店铺官网对照绿色斜顶下的成组小窗、顶端红色灯箱、转角两根红柱和右后方的百货楼。动画将店名改为 Play Game!，窗数和灯光有简化。从路口斜对面朝楼角看，坐标标在店铺。@shun9112 指出船桥，本次根据店方外观照比对到 ADORES 船桥店。原帖　分集汇编　设施官网　坐标出处打开地图　动画截图　实景出处"
       },
       "type": "Feature"
     }

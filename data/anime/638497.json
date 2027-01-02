@@ -5,8 +5,8 @@
   "center_lng": 0,
   "center_zoom": 0,
   "color": "",
-  "cover_path": "https://bgm-api.anitabi.cn/img/pic/cover/l/fa/9b/638497_85455.jpg",
-  "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/fa/9b/638497_85455.jpg",
+  "cover_path": "https://img-tc-cos.anitabi.cn/covers/638497.webp",
+  "cover_url": "https://img-tc-cos.anitabi.cn/covers/638497.webp",
   "icon_path": "",
   "icon_url": "",
   "id": 638497,
@@ -261,7 +261,7 @@
       "remark": "",
       "status_code": 2205,
       "user_id": 5,
-      "zoom": 68
+      "zoom": 11
     },
     {
       "ep_cut": 5,
@@ -289,7 +289,7 @@
       "remark": "",
       "status_code": 2205,
       "user_id": 2,
-      "zoom": 222
+      "zoom": 69
     },
     {
       "ep_cut": "4",

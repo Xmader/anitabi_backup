@@ -5,8 +5,8 @@
   "center_lng": 0,
   "center_zoom": 0,
   "color": "",
-  "cover_path": "https://bgm-api.anitabi.cn/img/pic/cover/l/9c/11/232329_7jKoD.jpg",
-  "cover_url": "https://bgm-api.anitabi.cn/img/pic/cover/l/9c/11/232329_7jKoD.jpg",
+  "cover_path": "https://img-tc-cos.anitabi.cn/covers/232329.webp",
+  "cover_url": "https://img-tc-cos.anitabi.cn/covers/232329.webp",
   "icon_path": "",
   "icon_url": "",
   "id": 232329,
@@ -23,7 +23,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": null,
-      "zoom": 305
+      "zoom": 90
     },
     {
       "ep_cut": "游戏背景图",
@@ -37,7 +37,7 @@
       "remark": "",
       "status_code": 0,
       "user_id": null,
-      "zoom": 116
+      "zoom": 111
     }
   ],
   "points_count": 2,

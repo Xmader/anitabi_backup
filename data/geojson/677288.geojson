@@ -1,0 +1,85 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          135.780847,
+          34.99821
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 677288,
+        "bangumi_title": "一夜之后",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/677288/65d7979b_1798852652793.webp",
+        "location": "",
+        "point_id": "65d7979b",
+        "point_name": "二寧坂",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.704782,
+          35.691055
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 677288,
+        "bangumi_title": "一夜之后",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/677288/a0cbd42e_1798852657524.webp",
+        "location": "",
+        "point_id": "a0cbd42e",
+        "point_name": "伊勢丹新宿店 本館",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.70221,
+          35.68264
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 677288,
+        "bangumi_title": "一夜之后",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/677288/b9211c94_1798852662442.webp",
+        "location": "",
+        "point_id": "b9211c94",
+        "point_name": "代々木街道架道橋",
+        "remark": ""
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          143.20355,
+          42.92265
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "bangumi_id": 677288,
+        "bangumi_title": "一夜之后",
+        "ep_cut": "",
+        "image_url": "https://w.junreimap.com/images/points/677288/764ad352_1798852666681.webp",
+        "location": "",
+        "point_id": "764ad352",
+        "point_name": "帯広広小路商店街",
+        "remark": ""
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}
